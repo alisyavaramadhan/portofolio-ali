@@ -1,6 +1,7 @@
 ---
 title: Siren
 summary: Klasifikasi kerusakan mesin dari audio.
+cover: /uploads/work/siren.svg
 sample: true
 flagship: false
 year: "2026"

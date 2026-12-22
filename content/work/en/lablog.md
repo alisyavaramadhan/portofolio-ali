@@ -1,6 +1,7 @@
 ---
 title: LabLog
 summary: Inventory tracking for the lab.
+cover: /uploads/work/lablog.svg
 sample: true
 flagship: false
 year: "2026"

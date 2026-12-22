@@ -1,6 +1,7 @@
 ---
 title: CrackScan
 summary: Concrete crack detection from phone photos.
+cover: /uploads/work/crackscan.svg
 sample: true
 flagship: true
 year: "2026"

@@ -3,7 +3,7 @@ name: Ali Syava Ramadhan
 role: Sistem computer vision dan audio
 metaDescription: Portofolio Ali Syava Ramadhan, mahasiswa Informatika UNESA dan peneliti junior di Camel LAB. Studi kasus computer vision, audio, dan full-stack ML.
 email: alisyavaramadhan@gmail.com
-github: https://github.com/alisyava
+github: https://github.com/alisyavaramadhan
 linkedin: https://linkedin.com/in/ali-syava-ramadhan
 cv: /cv/Ali-Syava-Ramadhan-CV.pdf
 hero:

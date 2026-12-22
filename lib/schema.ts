@@ -13,6 +13,7 @@ export const metricSchema = z.object({
 export const workSchema = z.object({
   title: z.string(),
   summary: z.string(),
+  cover: z.string().optional(),
   sample: z.boolean().default(false),
   flagship: z.boolean().default(false),
   year: z.string(),

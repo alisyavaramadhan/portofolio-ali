@@ -54,6 +54,7 @@ Di sidebar CMS ada empat koleksi:
 Setiap proyek punya:
 
 - **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda dan di kepala halaman studi kasus.
+- **Gambar kartu**: gambar landscape untuk kartu beranda. Gunakan rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan tampil lebar penuh di beranda, proyek lain tampil sebagai thumbnail. Kalau dikosongkan, kartu tampil tanpa gambar.
 - **Metrik**: tabel perbandingan baseline dan hasil proyek (label, baseline, hasil, selisih). Semua metrik di sini dipakai di tabel halaman studi kasus.
 - **URL repository dan URL demo**: opsional, boleh dikosongkan.
 - **Visual 3D**: pilih pola heatmap, waveform, atau grid untuk gambar di atas studi kasus.
@@ -86,7 +87,8 @@ Langkah menggantinya:
 4. Ganti **URL repository** dan **URL demo** dengan tautan asli. Kosongkan demo kalau tidak ada.
 5. Isi **Metrik** dengan angka nyata: baseline, hasil proyek, dan selisih. Kalau mau menambah atau mengurangi baris metrik, silakan, minimal satu.
 6. Untuk proyek unggulan yang tampil paling besar di beranda, nyalakan **Proyek unggulan** di satu proyek saja dan matikan di yang lain.
-7. Ganti **Caption visual** agar sesuai data.
+7. Ganti **Gambar kartu** dengan tangkapan layar atau foto proyek asli (rasio 3:2, lebar minimal 1200 px). Proyek contoh saat ini memakai gambar ilustrasi di `public/uploads/work/`.
+8. Ganti **Caption visual** agar sesuai data.
 
 Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titik tiga di editor.
 
@@ -96,7 +98,9 @@ Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titi
 
 ## 5. Gambar dan file
 
-Sampul proyek saat ini berupa visual 3D yang digambar langsung oleh browser, jadi belum ada field gambar yang perlu diisi. Jika nanti kamu menambahkan field gambar di CMS, file yang diunggah masuk ke `public/uploads/` dan rujukannya ditulis `/uploads/nama-file`.
+Gambar kartu proyek diisi lewat field **Gambar kartu** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai gambar landscape rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
+
+Sampul di halaman studi kasus tetap memakai visual 3D yang digambar browser (field **Visual 3D**), bukan gambar kartu. Tiga proyek contoh memakai ilustrasi contoh di `public/uploads/work/`; ganti dengan gambar proyek asli saat sudah siap.
 
 CV ada di `public/cv/Ali-Syava-Ramadhan-CV.pdf`. Untuk menggantinya, timpa file itu dengan nama yang sama. Jika nama file berubah, ubah field **Path CV** di Halaman.
 

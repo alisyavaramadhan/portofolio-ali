@@ -1,6 +1,7 @@
 ---
 title: CrackScan
 summary: Deteksi retak beton dari foto ponsel.
+cover: /uploads/work/crackscan.svg
 sample: true
 flagship: true
 year: "2026"

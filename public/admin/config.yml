@@ -36,6 +36,12 @@ collections:
         label: Ringkasan satu kalimat
         widget: string
         i18n: true
+      - name: cover
+        label: Gambar kartu
+        hint: Tampil di kartu beranda. Gunakan gambar landscape 3:2, lebar minimal 1200 px. Kosongkan untuk kartu tanpa gambar.
+        widget: image
+        required: false
+        i18n: duplicate
       - name: sample
         label: Proyek contoh
         hint: Tampilkan label Sample/Contoh. Matikan setelah diganti proyek asli.

@@ -30,79 +30,119 @@ export default function WorkIndex({
         </header>
 
         <article className="work-feature">
-          <div className="work-feature__copy">
-            <div className="work__title-row">
-              <h3>
-                <Link
-                  className="work__title-link"
-                  href={`/${locale}/work/${flagship.slug}`}
-                >
-                  {flagship.title}
-                </Link>
-              </h3>
-              {flagship.sample ? (
-                <span className="tag">{t.sample}</span>
-              ) : null}
-            </div>
-            <p className="work-feature__summary">{flagship.summary}</p>
-            <dl className="meta-row">
-              <div>
-                <dt>{t.year}</dt>
-                <dd className="num">{flagship.year}</dd>
-              </div>
-              <div>
-                <dt>{t.role}</dt>
-                <dd>{flagship.role}</dd>
-              </div>
-              <div>
-                <dt>{t.timeline}</dt>
-                <dd>{flagship.timeline}</dd>
-              </div>
-            </dl>
+          {flagship.cover ? (
             <Link
-              className="text-link"
+              className="work-feature__media"
               href={`/${locale}/work/${flagship.slug}`}
+              tabIndex={-1}
+              aria-hidden="true"
             >
-              {t.readCasePrefix} {flagship.title}
+              <img
+                src={flagship.cover}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </Link>
-          </div>
+          ) : null}
 
-          <div className="work-feature__figure">
-            <span className="figure work-feature__value">
-              {leadMetric.mine}
-            </span>
-            <span className="work-feature__label">{leadMetric.label}</span>
-            <span className="work-feature__baseline">
-              {t.baseline} {leadMetric.baseline}
-            </span>
+          <div className="work-feature__body">
+            <div className="work-feature__copy">
+              <div className="work__title-row">
+                <h3>
+                  <Link
+                    className="work__title-link"
+                    href={`/${locale}/work/${flagship.slug}`}
+                  >
+                    {flagship.title}
+                  </Link>
+                </h3>
+                {flagship.sample ? (
+                  <span className="tag">{t.sample}</span>
+                ) : null}
+              </div>
+              <p className="work-feature__summary">{flagship.summary}</p>
+              <dl className="meta-row">
+                <div>
+                  <dt>{t.year}</dt>
+                  <dd className="num">{flagship.year}</dd>
+                </div>
+                <div>
+                  <dt>{t.role}</dt>
+                  <dd>{flagship.role}</dd>
+                </div>
+                <div>
+                  <dt>{t.timeline}</dt>
+                  <dd>{flagship.timeline}</dd>
+                </div>
+              </dl>
+              <Link
+                className="text-link"
+                href={`/${locale}/work/${flagship.slug}`}
+              >
+                {t.readCasePrefix} {flagship.title}
+              </Link>
+            </div>
+
+            <div className="work-feature__figure">
+              <span className="figure work-feature__value">
+                {leadMetric.mine}
+              </span>
+              <span className="work-feature__label">{leadMetric.label}</span>
+              <span className="work-feature__baseline">
+                {t.baseline} {leadMetric.baseline}
+              </span>
+            </div>
           </div>
         </article>
 
         {rest.length > 0 ? (
           <div className="work-list">
             {rest.map((item) => (
-              <article className="work-row" key={item.slug}>
-                <div className="work__title-row">
-                  <h3>
-                    <Link
-                      className="work__title-link"
-                      href={`/${locale}/work/${item.slug}`}
-                    >
-                      {item.title}
-                    </Link>
-                  </h3>
-                  {item.sample ? (
-                    <span className="tag">{t.sample}</span>
-                  ) : null}
+              <article
+                className={
+                  item.cover ? "work-row" : "work-row work-row--no-media"
+                }
+                key={item.slug}
+              >
+                {item.cover ? (
+                  <Link
+                    className="work-row__media"
+                    href={`/${locale}/work/${item.slug}`}
+                    tabIndex={-1}
+                    aria-hidden="true"
+                  >
+                    <img
+                      src={item.cover}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </Link>
+                ) : null}
+                <div className="work-row__body">
+                  <div className="work__title-row">
+                    <h3>
+                      <Link
+                        className="work__title-link"
+                        href={`/${locale}/work/${item.slug}`}
+                      >
+                        {item.title}
+                      </Link>
+                    </h3>
+                    {item.sample ? (
+                      <span className="tag">{t.sample}</span>
+                    ) : null}
+                  </div>
+                  <p className="work-row__summary">{item.summary}</p>
+                  <p className="work-row__result">{item.result}</p>
+                  <Link
+                    className="text-link"
+                    href={`/${locale}/work/${item.slug}`}
+                  >
+                    {t.readCasePrefix} {item.title}
+                  </Link>
                 </div>
-                <p className="work-row__summary">{item.summary}</p>
-                <p className="work-row__result">{item.result}</p>
-                <Link
-                  className="text-link"
-                  href={`/${locale}/work/${item.slug}`}
-                >
-                  {t.readCasePrefix} {item.title}
-                </Link>
               </article>
             ))}
           </div>
