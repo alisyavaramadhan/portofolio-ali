@@ -4,6 +4,9 @@ Situs portofolio dua bahasa untuk Ali Syava Ramadhan, mahasiswa Informatika UNES
 
 Dibangun dengan Next.js 16 (App Router, TypeScript), Three.js lewat React Three Fiber, dan CSS tokens bertema Midnight. Konten dikelola lewat Sveltia CMS di `/admin`.
 
+- **Situs live:** https://portofolio-ali-jet.vercel.app
+- **Repo GitHub:** https://github.com/alisyavaramadhan/portofolio-ali
+
 ## Menjalankan
 
 Butuh Node.js 20 atau lebih baru.
@@ -52,7 +55,7 @@ Konfigurasi ada di `public/admin/config.yml` dan memakai backend GitHub dengan m
 2. Buka `http://localhost:3000/admin` di Chrome atau Edge.
 3. Klik **Work with Local Repository**, lalu pilih folder proyek ini.
 
-Sebelum CMS online dipakai, ganti `repo` di `public/admin/config.yml` dengan `username/nama-repo` GitHub kamu.
+Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyavaramadhan/portofolio-ali`. Di produksi, buka `/admin` lalu pilih **Sign In Using Access Token** dengan GitHub Personal Access Token yang punya izin tulis ke repo (atau pasang OAuth GitHub App seperti dijelaskan di `CARA-INPUT.md`).
 
 ## Visual 3D
 
@@ -63,6 +66,6 @@ Sebelum CMS online dipakai, ganti `repo` di `public/admin/config.yml` dengan `us
 ## Sebelum menerbitkan
 
 - Ganti tiga studi kasus contoh (CrackScan, Siren, LabLog) dengan proyek nyata, lalu matikan sakelar **Proyek contoh** di CMS. Saat ini ketiganya bertanda `sample: true`, berlabel Sample/Contoh, dan tautan `repo`/`demo` mengarah ke `example.com`.
-- Isi `repo` di `public/admin/config.yml` dan tambahkan `NEXT_PUBLIC_SITE_URL` (misalnya `https://domain-kamu.vercel.app`) di Vercel untuk sitemap, canonical, dan metadata.
+- `NEXT_PUBLIC_SITE_URL` di Vercel sudah diset ke `https://portofolio-ali-jet.vercel.app`; perbarui bila memakai domain kustom, lalu deploy ulang.
 - Ganti CV di `public/cv/Ali-Syava-Ramadhan-CV.pdf` bila sudah ada versi baru.
 - Periksa kembali email, GitHub, dan LinkedIn di `content/pages/{en,id}/site.md`.
