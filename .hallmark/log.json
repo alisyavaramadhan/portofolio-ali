@@ -1,0 +1,22 @@
+[
+ {
+  "shape": "Marquee Hero",
+  "theme": "Midnight",
+  "axes": "dark/geometric-sans/cool",
+  "hero": "Poster, copy low-left over absolute three.js point field, facts low-right",
+  "nav": "overlay, name left, links right",
+  "footer": "masthead on paper-2",
+  "imagery": "three.js live point field behind home sections (wave, drift, lattice, orbit, helix, bloom); fullscreen shader canvases on case pages (heatmap, waveform, grid); no photographs",
+  "photos": [],
+  "entry": "draw 468d27; theme by request",
+  "fingerprint": "midnight deep-blue paper; Mona Sans 300 expanded display + 400 body; one azure signal; square corners; hairline grids; Poster low-left over point field",
+  "sections": "Hero, Selected Work, Capabilities, About, Experience and Education, Contact, Footer; case: cover, results, narrative (4 blocks), foot",
+  "signature": "live point field reshaping per chapter plus the display figure 0.74 inside a paper-2 well",
+  "waived": "44a (hero Poster posture low over point field)",
+  "prompt": "Bilingual EN/ID portfolio for Ali Syava Ramadhan, Informatics student at UNESA seeking internships: Next.js 16 + Three.js + Sveltia CMS, Midnight theme, sample projects CrackScan, Siren, LabLog, custom 404, CARA-INPUT.md",
+  "review": "hero-review ship (3 notes kept); finish-review subagent fix, 5 findings, 5 resolved",
+  "outcome": "Floor 0 FAIL, 1 WAIVED (44a), Reflex 0, WARN 0; finish-review 5 resolved",
+  "date": "2026-12-22",
+  "mode": "build"
+ }
+]

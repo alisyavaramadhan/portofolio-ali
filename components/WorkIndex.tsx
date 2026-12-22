@@ -1,0 +1,115 @@
+import Link from "next/link";
+import { ui, type Locale } from "@/lib/i18n";
+import type { Site, Work } from "@/lib/schema";
+
+export default function WorkIndex({
+  locale,
+  site,
+  work,
+}: {
+  locale: Locale;
+  site: Site;
+  work: Work[];
+}) {
+  const t = ui[locale];
+  const flagship = work.find((item) => item.flagship) ?? work[0];
+  const rest = work.filter((item) => item.slug !== flagship.slug);
+  const leadMetric = flagship.metrics[0];
+
+  return (
+    <section
+      className="section work"
+      id="work"
+      data-chapter="work"
+      aria-labelledby="work-title"
+    >
+      <div className="container">
+        <header className="section__head">
+          <h2 id="work-title">{site.work.head}</h2>
+          <p className="section__line">{site.work.line}</p>
+        </header>
+
+        <article className="work-feature">
+          <div className="work-feature__copy">
+            <div className="work__title-row">
+              <h3>
+                <Link
+                  className="work__title-link"
+                  href={`/${locale}/work/${flagship.slug}`}
+                >
+                  {flagship.title}
+                </Link>
+              </h3>
+              {flagship.sample ? (
+                <span className="tag">{t.sample}</span>
+              ) : null}
+            </div>
+            <p className="work-feature__summary">{flagship.summary}</p>
+            <dl className="meta-row">
+              <div>
+                <dt>{t.year}</dt>
+                <dd className="num">{flagship.year}</dd>
+              </div>
+              <div>
+                <dt>{t.role}</dt>
+                <dd>{flagship.role}</dd>
+              </div>
+              <div>
+                <dt>{t.timeline}</dt>
+                <dd>{flagship.timeline}</dd>
+              </div>
+            </dl>
+            <Link
+              className="text-link"
+              href={`/${locale}/work/${flagship.slug}`}
+            >
+              {t.readCasePrefix} {flagship.title}
+            </Link>
+          </div>
+
+          <div className="work-feature__figure">
+            <span className="figure work-feature__value">
+              {leadMetric.mine}
+            </span>
+            <span className="work-feature__label">{leadMetric.label}</span>
+            <span className="work-feature__baseline">
+              {t.baseline} {leadMetric.baseline}
+            </span>
+          </div>
+        </article>
+
+        {rest.length > 0 ? (
+          <div className="work-list">
+            {rest.map((item) => (
+              <article className="work-row" key={item.slug}>
+                <div className="work__title-row">
+                  <h3>
+                    <Link
+                      className="work__title-link"
+                      href={`/${locale}/work/${item.slug}`}
+                    >
+                      {item.title}
+                    </Link>
+                  </h3>
+                  {item.sample ? (
+                    <span className="tag">{t.sample}</span>
+                  ) : null}
+                </div>
+                <p className="work-row__summary">{item.summary}</p>
+                <p className="work-row__result">{item.result}</p>
+                <Link
+                  className="text-link"
+                  href={`/${locale}/work/${item.slug}`}
+                >
+                  {t.readCasePrefix} {item.title}
+                </Link>
+              </article>
+            ))}
+          </div>
+        ) : null}
+
+        <p className="work__note">{site.work.note}</p>
+      </div>
+    </section>
+  );
+}

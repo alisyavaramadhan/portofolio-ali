@@ -1,0 +1,430 @@
+# Sveltia CMS · Ali Syava Ramadhan
+# Repo: alisyavaramadhan/portofolio-ali
+# Selama development, CMS tetap bisa dipakai lewat "Work with Local Repository".
+
+backend:
+  name: github
+  repo: alisyavaramadhan/portofolio-ali
+  branch: main
+
+media_folder: public/uploads
+public_folder: /uploads
+
+i18n:
+  structure: multiple_folders
+  locales:
+    - en
+    - id
+  default_locale: en
+
+collections:
+  - name: work
+    label: Proyek
+    label_singular: Proyek
+    folder: content/work
+    extension: md
+    format: frontmatter
+    i18n: true
+    identifier_field: title
+    summary: "{{title}} ({{year}})"
+    fields:
+      - name: title
+        label: Judul
+        widget: string
+        i18n: true
+      - name: summary
+        label: Ringkasan satu kalimat
+        widget: string
+        i18n: true
+      - name: sample
+        label: Proyek contoh
+        hint: Tampilkan label Sample/Contoh. Matikan setelah diganti proyek asli.
+        widget: boolean
+        default: true
+        i18n: duplicate
+      - name: flagship
+        label: Proyek unggulan
+        hint: Hanya satu proyek yang sebaiknya menyala.
+        widget: boolean
+        default: false
+        i18n: duplicate
+      - name: year
+        label: Tahun
+        widget: string
+        i18n: duplicate
+      - name: role
+        label: Peran
+        widget: string
+        i18n: true
+      - name: timeline
+        label: Durasi
+        widget: string
+        i18n: true
+      - name: stack
+        label: Tech stack
+        widget: list
+        i18n: duplicate
+        min: 1
+      - name: result
+        label: Hasil utama
+        hint: Satu kalimat hasil, dipakai di kartu dan halaman.
+        widget: string
+        i18n: true
+      - name: metrics
+        label: Metrik
+        label_singular: Metrik
+        widget: list
+        i18n: true
+        min: 1
+        fields:
+          - name: label
+            label: Nama metrik
+            widget: string
+            i18n: true
+          - name: baseline
+            label: Baseline
+            widget: string
+            i18n: true
+          - name: mine
+            label: Hasil proyek
+            widget: string
+            i18n: true
+          - name: delta
+            label: Selisih
+            widget: string
+            i18n: true
+      - name: repo
+        label: URL repository
+        hint: Opsional. Isi URL asli saat proyek sudah nyata.
+        widget: string
+        required: false
+        i18n: duplicate
+      - name: demo
+        label: URL demo
+        hint: Opsional. Kosongkan kalau tidak ada demo.
+        widget: string
+        required: false
+        i18n: duplicate
+      - name: scene
+        label: Visual 3D
+        hint: Pola yang muncul di atas studi kasus.
+        widget: select
+        options:
+          - label: Heatmap (deteksi)
+            value: heatmap
+          - label: Waveform (audio)
+            value: waveform
+          - label: Grid (inventaris)
+            value: grid
+        i18n: duplicate
+      - name: sceneCaption
+        label: Caption visual
+        widget: string
+        required: false
+        i18n: true
+      - name: order
+        label: Urutan
+        hint: Angka kecil tampil lebih dulu.
+        widget: number
+        value_type: int
+        i18n: duplicate
+      - name: body
+        label: Isi studi kasus
+        hint: Tulis dengan heading, paragraf, dan daftar. Hasil metrik di atas tabel sudah otomatis.
+        widget: markdown
+        i18n: true
+
+  - name: experience
+    label: Pengalaman
+    label_singular: Pengalaman
+    folder: content/experience
+    extension: md
+    format: frontmatter
+    i18n: true
+    identifier_field: org
+    summary: "{{org}} · {{role}}"
+    fields:
+      - name: org
+        label: Organisasi
+        widget: string
+        i18n: true
+      - name: role
+        label: Peran
+        widget: string
+        i18n: true
+      - name: period
+        label: Periode
+        widget: string
+        i18n: true
+      - name: location
+        label: Lokasi
+        widget: string
+        i18n: true
+      - name: order
+        label: Urutan
+        widget: number
+        value_type: int
+        i18n: duplicate
+      - name: bullets
+        label: Poin pekerjaan
+        hint: Opsional. Kosongkan kalau tidak perlu daftar.
+        widget: list
+        required: false
+        i18n: true
+
+  - name: credentials
+    label: Kursus dan penghargaan
+    label_singular: Kredensial
+    folder: content/credentials
+    extension: md
+    format: frontmatter
+    i18n: true
+    identifier_field: title
+    summary: "{{title}} ({{year}})"
+    fields:
+      - name: title
+        label: Nama
+        widget: string
+        i18n: true
+      - name: detail
+        label: Keterangan
+        hint: Contoh, Mentored atau 3rd place.
+        widget: string
+        i18n: true
+      - name: year
+        label: Tahun
+        widget: string
+        i18n: duplicate
+      - name: order
+        label: Urutan
+        widget: number
+        value_type: int
+        i18n: duplicate
+
+  - name: pages
+    label: Halaman
+    format: frontmatter
+    i18n: true
+    files:
+      - name: site
+        label: Situs dan beranda
+        file: content/pages/{{locale}}/site.md
+        i18n: true
+        fields:
+          - name: name
+            label: Nama lengkap
+            widget: string
+            i18n: duplicate
+          - name: role
+            label: Peran singkat
+            widget: string
+            i18n: true
+          - name: metaDescription
+            label: Deskripsi untuk mesin pencari
+            widget: text
+            i18n: true
+          - name: email
+            label: Email
+            widget: string
+            i18n: duplicate
+          - name: github
+            label: URL GitHub
+            widget: string
+            i18n: duplicate
+          - name: linkedin
+            label: URL LinkedIn
+            widget: string
+            i18n: duplicate
+          - name: cv
+            label: Path CV
+            widget: string
+            i18n: duplicate
+          - name: hero
+            label: Hero
+            widget: object
+            i18n: true
+            fields:
+              - name: headline
+                label: Judul besar
+                hint: Maksimal tujuh kata.
+                widget: string
+                i18n: true
+              - name: sentence
+                label: Kalimat pendukung
+                hint: Maksimal dua belas kata.
+                widget: string
+                i18n: true
+              - name: primaryLabel
+                label: Label tombol utama
+                widget: string
+                i18n: true
+              - name: primaryHref
+                label: Tautan tombol utama
+                hint: Gunakan /en/... untuk English dan /id/... untuk Indonesia.
+                widget: string
+                i18n: true
+              - name: secondaryLabel
+                label: Label tombol kedua
+                widget: string
+                i18n: true
+              - name: secondaryHref
+                label: Tautan tombol kedua
+                widget: string
+                i18n: duplicate
+              - name: facts
+                label: Fakta singkat
+                hint: Tiga baris, tampil di kanan bawah hero.
+                widget: list
+                i18n: true
+                min: 3
+                max: 3
+                fields:
+                  - name: label
+                    label: Label
+                    widget: string
+                    i18n: true
+                  - name: value
+                    label: Isi
+                    widget: string
+                    i18n: true
+          - name: work
+            label: Bagian karya
+            widget: object
+            i18n: true
+            fields:
+              - name: head
+                label: Judul bagian
+                widget: string
+                i18n: true
+              - name: line
+                label: Kalimat pengantar
+                widget: string
+                i18n: true
+              - name: note
+                label: Catatan kecil
+                widget: string
+                i18n: true
+          - name: capabilities
+            label: Bagian kemampuan
+            widget: object
+            i18n: true
+            fields:
+              - name: head
+                label: Judul bagian
+                widget: string
+                i18n: true
+              - name: line
+                label: Kalimat pengantar
+                widget: string
+                i18n: true
+              - name: items
+                label: Kemampuan
+                hint: Empat area.
+                widget: list
+                i18n: true
+                min: 4
+                max: 4
+                fields:
+                  - name: name
+                    label: Nama
+                    widget: string
+                    i18n: true
+                  - name: body
+                    label: Penjelasan
+                    widget: string
+                    i18n: true
+                  - name: evidence
+                    label: Bukti
+                    hint: Nama proyek yang relevan.
+                    widget: string
+                    i18n: true
+          - name: about
+            label: Bagian tentang
+            widget: object
+            i18n: true
+            fields:
+              - name: head
+                label: Judul bagian
+                widget: string
+                i18n: true
+              - name: principles
+                label: Prinsip kerja
+                hint: Tampil paling atas di bagian Tentang. Minimal tiga.
+                widget: list
+                i18n: true
+                min: 3
+              - name: paragraphs
+                label: Paragraf pendukung
+                hint: Satu paragraf pendukung di bawah prinsip. Jangan ulangi isi hero.
+                widget: list
+                i18n: true
+                min: 1
+                max: 1
+          - name: education
+            label: Pendidikan
+            widget: object
+            i18n: true
+            fields:
+              - name: school
+                label: Kampus
+                widget: string
+                i18n: true
+              - name: degree
+                label: Program studi
+                widget: string
+                i18n: true
+              - name: period
+                label: Periode
+                widget: string
+                i18n: true
+              - name: grade
+                label: IPK
+                widget: string
+                i18n: true
+          - name: experience
+            label: Judul bagian pengalaman
+            widget: object
+            i18n: true
+            fields:
+              - name: head
+                label: Judul pengalaman
+                widget: string
+                i18n: true
+              - name: line
+                label: Kalimat pengantar
+                widget: string
+                i18n: true
+              - name: educationHead
+                label: Judul pendidikan
+                widget: string
+                i18n: true
+              - name: credentialsHead
+                label: Judul kursus dan penghargaan
+                widget: string
+                i18n: true
+          - name: contact
+            label: Bagian kontak
+            widget: object
+            i18n: true
+            fields:
+              - name: head
+                label: Judul bagian
+                widget: string
+                i18n: true
+              - name: body
+                label: Kalimat pengantar
+                widget: text
+                i18n: true
+              - name: note
+                label: Catatan kecil
+                widget: string
+                i18n: true
+          - name: footer
+            label: Footer
+            widget: object
+            i18n: true
+            fields:
+              - name: line
+                label: Satu baris footer
+                widget: string
+                i18n: true

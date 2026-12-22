@@ -1,0 +1,18 @@
+Kita akan membangun website portofolio. Sebelum menulis kode atau mendesain komponen apa pun, bantu saya merumuskan strategi konten, struktur section, dan copywriting khusus untuk mengunci target audiens dan tujuan konversi berikut:
+
+**Profil Singkat Saya:**
+- Nama & Status: Ali Syava Ramadhan, mahasiswa aktif S1 di State University of Surabaya (target lulus 2027), mencari peluang magang.
+- Fokus Teknis: Computer Vision, Machine Learning, Audio Signal Processing, dan Full-Stack Web Engineering.
+
+**Target Pembaca (Audiens):**
+- Audiens Utama: Technical Recruiter / Engineering Manager di bidang AI & Computer Vision / Full-Stack Engineering
+- Konteks Pembaca: Mereka punya waktu kurang dari 30 detik di kunjungan pertama untuk menilai apakah saya punya kemampuan teknis nyata (bukan sekadar tutorial) dan layak dipanggil wawancara magang.
+
+**Tujuan & Aksi Utama (Conversion Goal):**
+- Aksi Utama (Primary CTA): Membuka halaman detail Case Study / Menghubungi via Email untuk peluang magang
+- Aksi Sekunder (Secondary CTA): Misal: Mengunduh CV PDF
+
+**Tugas Kamu Sekarang:**
+1. Tentukan urutan *information architecture* (hierarki section dari atas ke bawah) yang paling efektif untuk audiens di atas.
+2. Buat 3 opsi *headline* dan *sub-headline* untuk bagian Hero (above-the-fold) yang jujur dengan status mahasiswa S1 aktif, tanpa terdengar seperti *fresh graduate* atau berlebihan, namun langsung menonjolkan nilai teknis.
+3. Jelaskan rasionalisasi singkat mengapa urutan section dan copywriting tersebut paling optimal untuk mendorong mereka melakukan Aksi Utama.

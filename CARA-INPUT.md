@@ -1,0 +1,173 @@
+# Cara Mengisi Konten Lewat CMS
+
+Panduan singkat untuk mengubah teks, proyek, dan pengalaman di situs ini tanpa menyentuh kode. CMS yang dipakai adalah **Sveltia CMS** (gratis, open source) dan sudah terpasang di `/admin`.
+
+> Situs ini dua bahasa: **English** di `/en` dan **Indonesia** di `/id`. Hampir semua teks punya dua versi. Di CMS, kamu bisa berpindah bahasa lewat menu bahasa di bagian atas editor.
+
+---
+
+## 1. Jalankan situs di komputer
+
+Butuh Node.js 20 atau lebih baru dan browser Chrome atau Edge.
+
+```bash
+npm install
+npm run dev
+```
+
+Lalu buka:
+
+- Situs English: http://localhost:3000/en
+- Situs Indonesia: http://localhost:3000/id
+- CMS: http://localhost:3000/admin
+
+Hentikan server dengan `Ctrl + C`.
+
+---
+
+## 2. Pertama kali membuka CMS (mode lokal)
+
+1. Buka `http://localhost:3000/admin` di **Chrome atau Edge**. Firefox dan Safari belum mendukung mode edit lokal. Jangan buka lewat `file:///...` atau IP jaringan (`http://172.x.x.x:3000`); harus lewat `localhost`. Kalau port 3000 terpakai aplikasi lain, lihat baris `Local:` di terminal `npm run dev` dan pakai port itu (misalnya `http://localhost:3001/admin`).
+2. Kamu akan melihat layar **Sveltia CMS** dengan tiga tombol. Klik tombol biru **Work with Local Repository**. Jangan klik **Sign In with GitHub** atau **Sign In Using Access Token** dulu: dua tombol itu untuk CMS online dan baru bisa dipakai setelah repo GitHub serta autentikasi diatur (lihat bagian 7).
+3. Browser akan meminta izin dan membuka pemilih folder. Pilih folder root proyek ini, yaitu folder `7. Web Porto` yang berisi `package.json`, `content`, `public`, dan `.git` (bukan subfoldernya).
+4. Jika muncul permintaan izin baca/tulis, klik **Allow** / **Izinkan**. Bisa juga klik ikon gembok di kiri address bar → izin File editing → Allow.
+
+Setelah itu CMS langsung terbuka dan setiap perubahan disimpan ke file di folder `content/`. Halaman di `localhost:3000` akan otomatis memuat ulang.
+
+> CMS hanya menulis file. Ia tidak melakukan `git commit` kecuali kamu menyalakannya di **Settings → Developer → Commit Changes to Git**. Biasanya lebih aman commit sendiri lewat Git setelah mengecek perubahan.
+
+---
+
+## 3. Apa yang bisa diubah
+
+Di sidebar CMS ada empat koleksi:
+
+| Koleksi | Isi | File di proyek |
+| --- | --- | --- |
+| **Proyek** | Studi kasus: CrackScan, Siren, LabLog | `content/work/<bahasa>/<slug>.md` |
+| **Pengalaman** | Pekerjaan, riset, magang | `content/experience/<bahasa>/<slug>.md` |
+| **Kursus dan penghargaan** | Kursus dan lomba | `content/credentials/<bahasa>/<slug>.md` |
+| **Halaman → Situs dan beranda** | Judul hero, fakta singkat, bagian-bagian beranda, kontak, footer | `content/pages/<bahasa>/site.md` |
+
+### Proyek
+
+Setiap proyek punya:
+
+- **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda dan di kepala halaman studi kasus.
+- **Metrik**: tabel perbandingan baseline dan hasil proyek (label, baseline, hasil, selisih). Semua metrik di sini dipakai di tabel halaman studi kasus.
+- **URL repository dan URL demo**: opsional, boleh dikosongkan.
+- **Visual 3D**: pilih pola heatmap, waveform, atau grid untuk gambar di atas studi kasus.
+- **Caption visual**: satu kalimat di bawah visual.
+- **Urutan**: angka kecil tampil lebih dulu.
+- **Isi studi kasus**: paragraf lengkap dengan heading, daftar, dan penekanan. Format Markdown.
+
+### Halaman
+
+Semua teks beranda ada di satu file, dibagi per bagian: Hero, Karya, Kemampuan, Tentang, Pengalaman, Pendidikan, Kontak, Footer. Perhatikan *hint* di tiap field. Beberapa aturan supaya desain tetap rapi:
+
+- **Judul hero**: maksimal 7 kata.
+- **Kalimat di bawah judul hero**: maksimal 12 kata.
+- **Fakta singkat**: harus pas 3 baris.
+- **Kemampuan**: harus pas 4 area.
+- **Tentang**: tulis 3 sampai 4 prinsip kerja; satu paragraf pendukung tampil di bawahnya. Jangan ulangi kalimat hero atau fakta singkat di sini.
+- **Tautan tombol hero**: gunakan `/en/...` untuk versi English dan `/id/...` untuk versi Indonesia. Jangan tukar.
+
+---
+
+## 4. Mengganti proyek contoh dengan proyek asli
+
+Ketiga proyek saat ini adalah **contoh** (CrackScan, Siren, LabLog). Di situs, kata "Sample"/"Contoh" muncul di kartu dan di halaman studi kasus. Semua tautan mengarah ke `example.com`.
+
+Langkah menggantinya:
+
+1. Buka **Proyek → CrackScan**.
+2. Matikan sakelar **Proyek contoh**. Label "Sample"/"Contoh" dan catatan bahwa proyek ini contoh akan hilang.
+3. Ganti judul, ringkasan, peran, durasi, stack, hasil, dan isi studi kasus dengan data nyata. Lakukan di bahasa English dan Indonesia.
+4. Ganti **URL repository** dan **URL demo** dengan tautan asli. Kosongkan demo kalau tidak ada.
+5. Isi **Metrik** dengan angka nyata: baseline, hasil proyek, dan selisih. Kalau mau menambah atau mengurangi baris metrik, silakan, minimal satu.
+6. Untuk proyek unggulan yang tampil paling besar di beranda, nyalakan **Proyek unggulan** di satu proyek saja dan matikan di yang lain.
+7. Ganti **Caption visual** agar sesuai data.
+
+Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titik tiga di editor.
+
+> **Penting:** nama file adalah slug di URL. Mengubah judul tidak mengubah nama file yang sudah ada. Kalau membuat proyek baru, gunakan nama file huruf kecil tanpa spasi, misalnya `inventory-app`.
+
+---
+
+## 5. Gambar dan file
+
+Sampul proyek saat ini berupa visual 3D yang digambar langsung oleh browser, jadi belum ada field gambar yang perlu diisi. Jika nanti kamu menambahkan field gambar di CMS, file yang diunggah masuk ke `public/uploads/` dan rujukannya ditulis `/uploads/nama-file`.
+
+CV ada di `public/cv/Ali-Syava-Ramadhan-CV.pdf`. Untuk menggantinya, timpa file itu dengan nama yang sama. Jika nama file berubah, ubah field **Path CV** di Halaman.
+
+---
+
+## 6. Cek hasil sebelum lanjut
+
+1. Simpan perubahan di CMS.
+2. Buka `http://localhost:3000/en` dan `http://localhost:3000/id`, cek juga halaman studi kasus.
+3. Pastikan tidak ada error saat build:
+
+   ```bash
+   npm run typecheck
+   npm run build
+   ```
+
+Build akan gagal jika ada field wajib yang kosong atau formatnya salah, dan pesan errornya menyebut nama field.
+
+---
+
+## 7. Menerbitkan ke internet (nanti)
+
+Situs ini dirancang untuk di-hosting di Vercel.
+
+### a. Taruh kode di GitHub
+
+```bash
+git add .
+git commit -m "Ganti konten contoh dengan data asli"
+git branch -M main
+git remote add origin https://github.com/USERNAME/NAMA-REPO.git
+git push -u origin main
+```
+
+### b. Hubungkan sistem ke GitHub
+
+1. Buka `public/admin/config.yml`.
+2. Ganti baris berikut sesuai repo kamu:
+
+   ```yaml
+   backend:
+     name: github
+     repo: USERNAME/NAMA-REPO
+     branch: main
+   ```
+
+3. Commit dan push lagi.
+
+### c. Deploy ke Vercel
+
+1. Buat akun di [vercel.com](https://vercel.com), klik **Add New → Project**, lalu pilih repo tadi.
+2. Tambahkan environment variable `NEXT_PUBLIC_SITE_URL` berisi alamat produksi, misalnya `https://nama-domain-kamu.vercel.app`. Ini dipakai untuk sitemap, canonical, dan metadata.
+3. Klik **Deploy**.
+
+### d. Masuk ke CMS online
+
+Buka `https://domain-kamu/admin`. Kamu bisa masuk dengan dua cara:
+
+- **Cara tercepat:** klik **Sign In with Token**, lalu tempel GitHub Personal Access Token dengan izin tulis ke repo tersebut. Cocok kalau hanya kamu yang mengedit.
+- **Untuk beberapa editor:** daftarkan GitHub App dan deploy [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) ke Cloudflare Workers, lalu tambahkan `base_url: URL_WORKER_KAMU` di bawah `backend` pada `config.yml`.
+
+Setelah masuk, setiap perubahan di CMS akan di-commit ke GitHub dan Vercel otomatis menerbitkan ulang situs.
+
+---
+
+## 8. Masalah yang sering muncul
+
+- **Halaman `localhost:3000/admin` tidak bisa dibuka / "This site can't be reached"** — server dev belum berjalan. Jalankan `npm run dev` di folder proyek, tunggu sampai muncul `Ready`, biarkan terminal itu terbuka, lalu buka `http://localhost:3000/admin` di Chrome/Edge.
+- **Muncul pesan gagal saat klik "Sign In with GitHub" atau "Sign In Using Access Token"** — wajar di tahap ini. Kedua tombol itu butuh repo GitHub asli dan autentikasi yang belum dikonfigurasi. Untuk mengedit di komputer, selalu pakai **Work with Local Repository**.
+- **Tombol "Work with Local Repository" tidak ada atau tidak bisa memilih folder** — pastikan memakai Chrome/Edge terbaru, bukan mode incognito, buka lewat `localhost` (bukan IP), dan folder proyek sudah punya `.git` (sudah disiapkan; kalau terhapus, jalankan `git init` di folder proyek). Jika folder sudah dipilih tetapi CMS tidak muncul, refresh lalu pilih folder sekali lagi dan berikan izin edit.
+- **Perubahan tidak muncul di situs** — pastikan `npm run dev` masih berjalan, lalu refresh keras dengan `Ctrl + Shift + R`.
+- **Build gagal setelah edit** — baca pesan error; biasanya ada field wajib yang kosong atau daftar yang jumlahnya kurang. Kembalikan nilai di CMS lalu simpan ulang.
+- **Ingin membatalkan perubahan terakhir** — lihat `git diff`, lalu `git checkout -- content/` untuk mengembalikan file konten.
+- **Mengubah struktur field** — jangan hapus atau ganti nama field di CMS tanpa menyesuaikan `lib/schema.ts` dan komponen terkait, karena build memvalidasi isi konten.
