@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
+  getClientCredentials,
   isAllowedHost,
   oauthError,
   PROVIDER,
@@ -18,9 +19,9 @@ export function GET(request: NextRequest) {
   if (provider !== PROVIDER) return oauthError("UNSUPPORTED_BACKEND");
   if (!isAllowedHost(siteId)) return oauthError("UNSUPPORTED_DOMAIN");
 
-  const clientId = process.env.GITHUB_CLIENT_ID;
-  const clientSecret = process.env.GITHUB_CLIENT_SECRET;
-  if (!clientId || !clientSecret) return oauthError("MISCONFIGURED_CLIENT");
+  const credentials = getClientCredentials();
+  if (!credentials) return oauthError("MISCONFIGURED_CLIENT");
+  const { clientId } = credentials;
 
   const state = crypto.randomUUID().replaceAll("-", "");
   const authorize = new URL("https://github.com/login/oauth/authorize");

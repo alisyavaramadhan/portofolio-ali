@@ -40,6 +40,18 @@ export function redirectUri(origin: string): string {
   return new URL("/api/oauth/callback", origin).toString();
 }
 
+export function getClientCredentials():
+  | { clientId: string; clientSecret: string }
+  | undefined {
+  const clientId = process.env.GITHUB_CLIENT_ID;
+  // GITHUB_CLIENT_SCRET is accepted as a fallback for a misspelled key that
+  // exists in the Vercel project environment variables.
+  const clientSecret =
+    process.env.GITHUB_CLIENT_SECRET ?? process.env.GITHUB_CLIENT_SCRET;
+  if (!clientId || !clientSecret) return undefined;
+  return { clientId, clientSecret };
+}
+
 function serialize(value: unknown): string {
   return JSON.stringify(value ?? null).replaceAll("<", "\\u003c");
 }

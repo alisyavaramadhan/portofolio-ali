@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
+  getClientCredentials,
   oauthError,
   oauthResponse,
   PROVIDER,
@@ -20,9 +21,9 @@ export async function GET(request: NextRequest) {
     return oauthError("CSRF_DETECTED");
   }
 
-  const clientId = process.env.GITHUB_CLIENT_ID;
-  const clientSecret = process.env.GITHUB_CLIENT_SECRET;
-  if (!clientId || !clientSecret) return oauthError("MISCONFIGURED_CLIENT");
+  const credentials = getClientCredentials();
+  if (!credentials) return oauthError("MISCONFIGURED_CLIENT");
+  const { clientId, clientSecret } = credentials;
 
   let result: { access_token?: string; error?: string } | undefined;
   try {
