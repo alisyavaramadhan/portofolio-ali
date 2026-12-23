@@ -167,8 +167,14 @@ git push -u origin main
 
 Buka `https://domain-kamu/admin`. Kamu bisa masuk dengan dua cara:
 
-- **Cara tercepat:** klik **Sign In with Token**, lalu tempel GitHub Personal Access Token dengan izin tulis ke repo tersebut. Cocok kalau hanya kamu yang mengedit.
-- **Untuk beberapa editor:** daftarkan GitHub App dan deploy [Sveltia CMS Authenticator](https://github.com/sveltia/sveltia-cms-auth) ke Cloudflare Workers, lalu tambahkan `base_url: URL_WORKER_KAMU` di bawah `backend` pada `config.yml`.
+- **Sign In with GitHub:** situs ini sudah punya relay OAuth sendiri di `/api/oauth/auth` dan `/api/oauth/callback`. Supaya tombolnya bekerja, buat satu GitHub OAuth App sekali saja:
+  1. Buka https://github.com/settings/applications/new.
+  2. Isi **Application name** bebas, **Homepage URL** dengan `https://portofolio-ali-jet.vercel.app`, dan **Authorization callback URL** dengan `https://portofolio-ali-jet.vercel.app/api/oauth/callback`.
+  3. Klik **Register application**, salin **Client ID**, lalu klik **Generate a new client secret** dan salin secret-nya.
+  4. Di Vercel (Project → Settings → Environment Variables), tambahkan `GITHUB_CLIENT_ID` dan `GITHUB_CLIENT_SECRET` untuk Production, lalu redeploy.
+  5. Buka `/admin` dan klik **Sign In with GitHub**. Popup akan membuka halaman izin GitHub lalu kembali dan otomatis masuk.
+  Kalau nama domain berubah, perbarui callback URL di GitHub dan `base_url` di `public/admin/config.yml`.
+- **Sign In Using Access Token:** buat GitHub Personal Access Token dengan izin tulis ke repo (classic: scope `repo`; fine-grained: Contents dan Pull requests Read and write), lalu tempel di kotak yang muncul. Cocok kalau hanya kamu yang mengedit dan belum ingin membuat OAuth App.
 
 Setelah masuk, setiap perubahan di CMS akan di-commit ke GitHub dan Vercel otomatis menerbitkan ulang situs.
 
@@ -177,7 +183,7 @@ Setelah masuk, setiap perubahan di CMS akan di-commit ke GitHub dan Vercel otoma
 ## 8. Masalah yang sering muncul
 
 - **Halaman `localhost:3000/admin` tidak bisa dibuka / "This site can't be reached"** — server dev belum berjalan. Jalankan `npm run dev` di folder proyek, tunggu sampai muncul `Ready`, biarkan terminal itu terbuka, lalu buka `http://localhost:3000/admin` di Chrome/Edge.
-- **Muncul pesan gagal saat klik "Sign In with GitHub" atau "Sign In Using Access Token"** — wajar di tahap ini. Kedua tombol itu butuh repo GitHub asli dan autentikasi yang belum dikonfigurasi. Untuk mengedit di komputer, selalu pakai **Work with Local Repository**.
+- **Klik "Sign In with GitHub" lalu muncul pesan "Not Found" atau gagal** — pastikan `GITHUB_CLIENT_ID` dan `GITHUB_CLIENT_SECRET` sudah diisi di Vercel dan callback URL GitHub OAuth App adalah `https://portofolio-ali-jet.vercel.app/api/oauth/callback`. Jika belum diatur, pakai **Sign In Using Access Token**. Di komputer lokal, selalu pakai **Work with Local Repository**.
 - **Tombol "Work with Local Repository" tidak ada atau tidak bisa memilih folder** — pastikan memakai Chrome/Edge terbaru, bukan mode incognito, buka lewat `localhost` (bukan IP), dan folder proyek sudah punya `.git` (sudah disiapkan; kalau terhapus, jalankan `git init` di folder proyek). Jika folder sudah dipilih tetapi CMS tidak muncul, refresh lalu pilih folder sekali lagi dan berikan izin edit.
 - **Perubahan tidak muncul di situs** — pastikan `npm run dev` masih berjalan, lalu refresh keras dengan `Ctrl + Shift + R`.
 - **Build gagal setelah edit** — baca pesan error; biasanya ada field wajib yang kosong atau daftar yang jumlahnya kurang. Kembalikan nilai di CMS lalu simpan ulang.

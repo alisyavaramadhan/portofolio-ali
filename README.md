@@ -56,7 +56,7 @@ Konfigurasi ada di `public/admin/config.yml` dan memakai backend GitHub dengan m
 2. Buka `http://localhost:3000/admin` di Chrome atau Edge.
 3. Klik **Work with Local Repository**, lalu pilih folder proyek ini.
 
-Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyavaramadhan/portofolio-ali`. Di produksi, buka `/admin` lalu pilih **Sign In Using Access Token** dengan GitHub Personal Access Token yang punya izin tulis ke repo (atau pasang OAuth GitHub App seperti dijelaskan di `CARA-INPUT.md`).
+Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyavaramadhan/portofolio-ali` dan `base_url` mengarah ke relay OAuth bawaan situs (`/api/oauth`). Di produksi, buka `/admin` lalu pilih **Sign In with GitHub**. Tombol ini butuh GitHub OAuth App yang sudah dihubungkan lewat environment variable `GITHUB_CLIENT_ID` dan `GITHUB_CLIENT_SECRET` di Vercel; langkah pendaftarannya ada di `CARA-INPUT.md` bagian 7d. Alternatif tanpa OAuth App: **Sign In Using Access Token** dengan GitHub Personal Access Token yang punya izin tulis ke repo.
 
 ## Visual 3D
 
