@@ -22,7 +22,8 @@ Buka `http://localhost:3000`. Alamat lain:
 | --- | --- |
 | `/` | dialihkan ke `/en` |
 | `/en`, `/id` | beranda English dan Indonesia |
-| `/en/work/<slug>`, `/id/work/<slug>` | studi kasus: `rubi`, `eq-plus`, `amanah-law`, `blind-chess`, `city-management-simulator`, `recipe-app`, `sigma` |
+| `/en/work`, `/id/work` | daftar lengkap semua proyek |
+| `/en/work/<slug>`, `/id/work/<slug>` | studi kasus: `excellent-quantum`, `rubi`, `eq-plus`, `amanah-law`, `blind-chess`, `city-management-simulator`, `recipe-app`, `sigma` |
 | `/admin` | Sveltia CMS |
 | `/sitemap.xml`, `/robots.txt` | SEO |
 
@@ -65,11 +66,13 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 
 ## Proyek dan sampul
 
-Tujuh proyek di situs adalah proyek nyata: Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
+Delapan proyek di situs adalah proyek nyata: Excellent Quantum, Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
 
-Sampul kartu beranda dan hero halaman studi kasus memakai gambar yang sama di `public/uploads/work/` dengan rasio 3:2:
+Beranda menampilkan tiga proyek (satu proyek unggulan dan dua berikutnya menurut **Urutan**). Halaman `/en/work` dan `/id/work` menampilkan semua proyek dengan kartu yang sama.
 
-- `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli (Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App) yang dibingkai di kanvas Midnight.
+Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai gambar yang sama di `public/uploads/work/` dengan rasio 3:2:
+
+- `excellent-quantum.png`, `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli (situs Excellent Quantum, Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App) yang dibingkai di kanvas Midnight.
 - `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli yang dibingkai di kanvas Midnight.
 
 Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.

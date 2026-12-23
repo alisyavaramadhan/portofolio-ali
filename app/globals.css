@@ -350,6 +350,7 @@ h3 {
   margin-bottom: var(--space-2xl);
 }
 
+.section__head h1,
 .section__head h2 {
   font-size: var(--text-section);
   font-weight: var(--display-weight);
@@ -369,6 +370,15 @@ h3 {
 
 .work {
   padding-top: var(--space-3xl);
+}
+
+.work-page {
+  padding-top: calc(var(--nav-height) + var(--space-xl));
+  padding-bottom: var(--space-3xl);
+}
+
+.work-page .work {
+  padding-top: 0;
 }
 
 .capabilities {
@@ -572,8 +582,16 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
-.work__note {
+.work__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
   margin-top: var(--space-lg);
+}
+
+.work__note {
   font-size: var(--text-sm);
   color: var(--color-muted);
 }

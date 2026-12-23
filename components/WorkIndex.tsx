@@ -6,16 +6,27 @@ export default function WorkIndex({
   locale,
   site,
   work,
+  limit,
+  heading,
+  headingLevel = "h2",
+  allHref,
 }: {
   locale: Locale;
   site: Site;
   work: Work[];
+  limit?: number;
+  heading?: string;
+  headingLevel?: "h1" | "h2";
+  allHref?: string;
 }) {
   const t = ui[locale];
   const flagship = work.find((item) => item.flagship) ?? work[0];
   const rest = work.filter((item) => item.slug !== flagship.slug);
+  const shownRest =
+    typeof limit === "number" ? rest.slice(0, Math.max(0, limit - 1)) : rest;
   const leadFact = flagship.facts[0];
   const nextFact = flagship.facts[1];
+  const title = heading ?? site.work.head;
 
   return (
     <section
@@ -26,7 +37,11 @@ export default function WorkIndex({
     >
       <div className="container">
         <header className="section__head">
-          <h2 id="work-title">{site.work.head}</h2>
+          {headingLevel === "h1" ? (
+            <h1 id="work-title">{title}</h1>
+          ) : (
+            <h2 id="work-title">{title}</h2>
+          )}
           <p className="section__line">{site.work.line}</p>
         </header>
 
@@ -99,9 +114,9 @@ export default function WorkIndex({
           </div>
         </article>
 
-        {rest.length > 0 ? (
+        {shownRest.length > 0 ? (
           <div className="work-list">
-            {rest.map((item) => (
+            {shownRest.map((item) => (
               <article
                 className={
                   item.cover ? "work-row" : "work-row work-row--no-media"
@@ -151,7 +166,14 @@ export default function WorkIndex({
           </div>
         ) : null}
 
-        <p className="work__note">{site.work.note}</p>
+        <div className="work__foot">
+          <p className="work__note">{site.work.note}</p>
+          {allHref ? (
+            <Link className="text-link" href={allHref}>
+              {t.backToWork}
+            </Link>
+          ) : null}
+        </div>
       </div>
     </section>
   );

@@ -50,7 +50,7 @@ collections:
         i18n: duplicate
       - name: flagship
         label: Proyek unggulan
-        hint: Hanya satu proyek yang sebaiknya menyala.
+        hint: Hanya satu proyek yang sebaiknya menyala. Beranda menampilkan proyek unggulan ditambah dua proyek berikutnya; halaman /work menampilkan semua proyek.
         widget: boolean
         default: false
         i18n: duplicate

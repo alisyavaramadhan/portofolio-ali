@@ -20,7 +20,7 @@ export default function Nav({
           <span className="nav__name-short">Ali Syava</span>
         </Link>
         <nav className="nav__links" aria-label={t.navLabel}>
-          <Link className="nav__link" href={`/${locale}#work`}>
+          <Link className="nav__link" href={`/${locale}/work`}>
             {t.work}
           </Link>
           <Link

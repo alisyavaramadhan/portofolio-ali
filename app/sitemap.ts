@@ -21,6 +21,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     });
 
+    entries.push({
+      url: absoluteUrl(`/${locale}/work`),
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: {
+        languages: {
+          en: absoluteUrl("/en/work"),
+          id: absoluteUrl("/id/work"),
+        },
+      },
+    });
+
     for (const work of getWork(locale)) {
       const path = `/work/${work.slug}`;
       entries.push({

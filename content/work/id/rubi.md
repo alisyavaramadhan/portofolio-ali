@@ -3,7 +3,7 @@ title: Rubi
 summary: Forum komunitas dengan thread, vote, moderasi, polling, dan acara.
 cover: /uploads/work/rubi.png
 sample: false
-flagship: true
+flagship: false
 year: "2025"
 role: Proyek kelompok, full-stack
 timeline: Semester 3

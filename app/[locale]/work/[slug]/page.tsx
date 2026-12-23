@@ -196,7 +196,7 @@ export default async function WorkPage({ params }: Props) {
                   <span />
                 )}
                 <nav className="case__nav" aria-label={t.linksLabel}>
-                  <Link className="text-link" href={`/${locale}#work`}>
+                  <Link className="text-link" href={`/${locale}/work`}>
                     {t.backToWork}
                   </Link>
                   {hasNext ? (

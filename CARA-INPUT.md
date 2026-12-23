@@ -44,7 +44,7 @@ Di sidebar CMS ada empat koleksi:
 
 | Koleksi | Isi | File di proyek |
 | --- | --- | --- |
-| **Proyek** | Studi kasus: Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, Sigma | `content/work/<bahasa>/<slug>.md` |
+| **Proyek** | Studi kasus: Excellent Quantum, Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, Sigma | `content/work/<bahasa>/<slug>.md` |
 | **Pengalaman** | Pekerjaan, riset, magang | `content/experience/<bahasa>/<slug>.md` |
 | **Kursus dan penghargaan** | Kursus dan lomba | `content/credentials/<bahasa>/<slug>.md` |
 | **Halaman → Situs dan beranda** | Judul hero, fakta singkat, bagian-bagian beranda, kontak, footer | `content/pages/<bahasa>/site.md` |
@@ -53,10 +53,10 @@ Di sidebar CMS ada empat koleksi:
 
 Setiap proyek punya:
 
-- **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda dan di kepala halaman studi kasus.
-- **Gambar kartu**: gambar landscape untuk kartu beranda dan hero halaman studi kasus. Gunakan rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan tampil lebar penuh di beranda, proyek lain tampil sebagai thumbnail. Kalau dikosongkan, kartu tampil tanpa gambar dan hero studi kasus memakai visual 3D abstrak.
+- **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda, halaman `/work`, dan di kepala halaman studi kasus.
+- **Gambar kartu**: gambar landscape untuk kartu beranda, halaman `/work`, dan hero halaman studi kasus. Gunakan rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan tampil lebar penuh, proyek lain tampil sebagai thumbnail. Kalau dikosongkan, kartu tampil tanpa gambar dan hero studi kasus memakai visual 3D abstrak.
 - **Fakta singkat**: daftar fakta (nama dan isi) yang tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan. Isi dengan fakta yang bisa diverifikasi, misalnya jumlah model, migrasi, atau baris kode. Jangan mengarang metrik atau persentase.
-- **URL repository dan URL demo**: opsional, boleh dikosongkan.
+- **URL repository dan URL demo**: opsional, boleh dikosongkan. Tombol hanya muncul bila field-nya terisi.
 - **Visual 3D**: pilih pola abstrak heatmap, waveform, atau grid sebagai visual cadangan di hero studi kasus saat gambar kartu kosong. Polanya bukan data proyek.
 - **Caption visual**: satu kalimat di bawah visual 3D cadangan. Sebut polanya abstrak.
 - **Urutan**: angka kecil tampil lebih dulu.
@@ -86,7 +86,7 @@ Semua teks beranda ada di satu file, dibagi per bagian: Hero, Karya, Kemampuan, 
 
 ## 4. Mengelola proyek nyata
 
-Ketujuh proyek di situs adalah proyek nyata dan sakelar **Proyek contoh** semuanya mati. Rubi adalah satu-satunya proyek unggulan. Fakta singkat diisi dari repo atau artefak yang bisa dicek, jadi tidak ada metrik karangan.
+Delapan proyek di situs adalah proyek nyata dan sakelar **Proyek contoh** semuanya mati. Excellent Quantum adalah satu-satunya proyek unggulan dan tampil paling besar di beranda; beranda hanya menampilkan tiga proyek, sedangkan semua proyek ada di halaman `/en/work` dan `/id/work`. Fakta singkat diisi dari repo atau artefak yang bisa dicek, jadi tidak ada metrik karangan.
 
 Untuk mengubah proyek:
 
@@ -94,7 +94,7 @@ Untuk mengubah proyek:
 2. Perbarui judul, ringkasan, peran, durasi, stack, hasil utama, dan isi studi kasus di bahasa English dan Indonesia.
 3. Perbarui **Fakta singkat** dengan angka atau keterangan yang bisa diverifikasi. Minimal satu baris. Fakta pertama dan kedua tampil di kartu proyek unggulan.
 4. Isi **URL repository** dan **URL demo** bila ada. Kosongkan bila belum ada.
-5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama yang tampil besar.
+5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama yang tampil besar. Tiga proyek teratas menurut **Urutan** yang tampil di beranda, termasuk proyek unggulan.
 6. Ganti **Gambar kartu** dengan tangkapan layar atau ilustrasi proyek (rasio 3:2, lebar minimal 1200 px).
 7. Sesuaikan **Caption visual** dengan pola 3D cadangan yang dipilih.
 
@@ -108,7 +108,7 @@ Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titi
 
 Gambar kartu proyek diisi lewat field **Gambar kartu** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai gambar landscape rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
 
-Gambar kartu yang sama tampil di kartu beranda dan hero halaman studi kasus. Bila gambar kartu kosong, hero studi kasus memakai visual 3D abstrak yang digambar browser (field **Visual 3D**). Tujuh gambar kartu saat ini ada di `public/uploads/work/`: Rubi, Amanah Law, dan Recipe App memakai PNG tangkapan layar asli yang dibingkai; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai SVG tangkapan layar asli yang dibingkai. Ganti dengan gambar proyek asli terbaru saat sudah siap.
+Gambar kartu yang sama tampil di kartu beranda, halaman `/work`, dan hero halaman studi kasus. Bila gambar kartu kosong, hero studi kasus memakai visual 3D abstrak yang digambar browser (field **Visual 3D**). Delapan gambar kartu saat ini ada di `public/uploads/work/`: Excellent Quantum, Rubi, Amanah Law, dan Recipe App memakai PNG tangkapan layar asli yang dibingkai; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai SVG tangkapan layar asli yang dibingkai. Ganti dengan gambar proyek asli terbaru saat sudah siap.
 
 CV ada di `public/cv/Ali-Syava-Ramadhan-CV.pdf`. Untuk menggantinya, timpa file itu dengan nama yang sama. Jika nama file berubah, ubah field **Path CV** di Halaman.
 

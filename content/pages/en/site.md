@@ -1,7 +1,7 @@
 ---
 name: Ali Syava Ramadhan
 role: Full-stack web developer
-metaDescription: Portfolio of Ali Syava Ramadhan, informatics student at UNESA and full-stack web developer in Surabaya. Seven projects across Laravel, React, Django, and C++.
+metaDescription: Portfolio of Ali Syava Ramadhan, informatics student at UNESA and full-stack web developer in Surabaya. Eight projects across Laravel, React, Next.js, Django, and C++.
 email: alisyavaramadhan@gmail.com
 github: https://github.com/alisyavaramadhan
 linkedin: https://linkedin.com/in/ali-syava-ramadhan
@@ -22,11 +22,11 @@ hero:
       value: B.Informatics, UNESA, expected 2027
 work:
   head: Selected work
-  line: Seven projects across web platforms, management tools, games, and design.
+  line: Eight projects across web platforms, management tools, games, and design.
   note: Repositories are linked where a public repo exists.
 capabilities:
   head: What I work with
-  line: Four areas from seven projects.
+  line: Four areas from eight projects.
   items:
     - name: Full-stack web
       body: Laravel, Inertia React, and Django apps.
@@ -44,7 +44,7 @@ about:
   head: How I work
   paragraphs:
     - >-
-      I study Informatics at UNESA and work as a teaching assistant at Camel LAB. I studied Software Engineering at SMK Negeri 2 Surabaya and interned at Mcflyon.
+      I study Informatics at UNESA and assist teaching at Camel LAB. I studied Software Engineering at SMK Negeri 2 Surabaya and interned at Mcflyon.
   principles:
     - Model data first.
     - Readable beats clever.

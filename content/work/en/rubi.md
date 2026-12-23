@@ -3,7 +3,7 @@ title: Rubi
 summary: A community forum with threads, voting, moderation, polls, and events.
 cover: /uploads/work/rubi.png
 sample: false
-flagship: true
+flagship: false
 year: "2025"
 role: Group project, full-stack
 timeline: Semester 3

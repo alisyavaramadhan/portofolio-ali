@@ -1,7 +1,7 @@
 ---
 name: Ali Syava Ramadhan
 role: Pengembang web full-stack
-metaDescription: Portofolio Ali Syava Ramadhan, mahasiswa Informatika UNESA dan pengembang web full-stack di Surabaya. Tujuh proyek dengan Laravel, React, Django, dan C++.
+metaDescription: Portofolio Ali Syava Ramadhan, mahasiswa Informatika UNESA dan pengembang web full-stack di Surabaya. Delapan proyek dengan Laravel, React, Next.js, Django, dan C++.
 email: alisyavaramadhan@gmail.com
 github: https://github.com/alisyavaramadhan
 linkedin: https://linkedin.com/in/ali-syava-ramadhan
@@ -22,11 +22,11 @@ hero:
       value: S1 Informatika, UNESA, target 2027
 work:
   head: Karya pilihan
-  line: Tujuh proyek di bidang platform web, alat manajemen, gim, dan desain.
+  line: Delapan proyek di bidang platform web, alat manajemen, gim, dan desain.
   note: Repositori ditautkan bila repositori publik tersedia.
 capabilities:
   head: Yang saya kerjakan
-  line: Empat area, tujuh proyek.
+  line: Empat area, delapan proyek.
   items:
     - name: Web full-stack
       body: Aplikasi Laravel, Inertia React, dan Django.
@@ -44,7 +44,7 @@ about:
   head: Cara saya bekerja
   paragraphs:
     - >-
-      Saya studi Informatika di UNESA dan menjadi asisten pengajar di Camel LAB. Saya belajar Rekayasa Perangkat Lunak di SMK Negeri 2 Surabaya dan magang di Mcflyon.
+      Saya studi Informatika di UNESA dan asisten pengajar di Camel LAB. Saya belajar Rekayasa Perangkat Lunak di SMKN 2 Surabaya dan magang di Mcflyon.
   principles:
     - Rancang data dulu.
     - Lebih mudah dibaca.

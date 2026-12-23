@@ -51,7 +51,13 @@ export default async function HomePage({ params }: Props) {
       <SceneRoot />
       <main id="main" className="page">
         <Hero locale={locale} site={site} />
-        <WorkIndex locale={locale} site={site} work={work} />
+        <WorkIndex
+          locale={locale}
+          site={site}
+          work={work}
+          limit={3}
+          allHref={`/${locale}/work`}
+        />
         <Capabilities locale={locale} site={site} />
         <About site={site} />
         <Experience
