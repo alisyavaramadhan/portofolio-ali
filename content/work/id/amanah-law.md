@@ -1,7 +1,7 @@
 ---
 title: Amanah Law
-summary: Panel admin untuk profil tim firma hukum, riwayat pendidikan, dan layanan.
-cover: /uploads/work/amanah-law.svg
+summary: Halaman publik firma hukum dengan panel admin untuk profil tim, riwayat pendidikan, dan layanan.
+cover: /uploads/work/amanah-law.png
 sample: false
 flagship: false
 year: "2026"
@@ -12,7 +12,7 @@ stack:
   - Blade
   - Tailwind CSS
   - Vite
-result: CRUD terautentikasi untuk pengguna, anggota tim, dan layanan, dengan unggah gambar.
+result: Halaman publik firma hukum dan CRUD terautentikasi untuk pengguna, anggota tim, dan layanan.
 facts:
   - label: Model domain
     value: "4"
@@ -28,9 +28,9 @@ sceneCaption: Kisi titik abstrak, digambar langsung di browser.
 order: 3
 ---
 
-## Sisi admin untuk situs firma hukum
+## Situs firma dan panel adminnya
 
-Amanah Law adalah panel admin Laravel 12 untuk mengelola konten yang dibutuhkan situs firma hukum: anggota tim, riwayat pendidikan mereka, layanan, dan akun pengguna. Dibangun di atas scaffold autentikasi Laravel Breeze dengan Blade, Tailwind CSS, dan Vite.
+Amanah Law adalah situs firma hukum. Sampul menampilkan halaman publiknya. Repositori yang ditautkan di sini berisi panel admin: pengelolaan konten untuk anggota tim, riwayat pendidikan mereka, layanan, dan akun pengguna. Panel dibangun di atas scaffold autentikasi Laravel Breeze dengan Blade, Tailwind CSS, dan Vite.
 
 ## Empat model, enam migrasi
 
@@ -40,6 +40,6 @@ Skemanya kecil dan langsung. User menyimpan field level. Team menyimpan nama, sl
 
 Pengguna, tim, dan layanan masing-masing punya sumber daya CRUD terautentikasi. Form tim memvalidasi nama, slogan, gambar hingga 2 MB, dan daftar entri pendidikan dalam satu permintaan. Gambar yang diunggah disimpan di disk publik. Saat tim diperbarui, baris pendidikannya diganti, dan gambar baru menghapus berkas lama.
 
-## Yang tidak ada di repositori
+## Cakupan di repositori
 
-Rute root publik masih halaman selamat datang bawaan Laravel. Repositori hanya berisi sisi admin: belum ada halaman publik firma hukum, belum ada konten publik dari seeder, dan belum ada demo yang ditautkan di sini. Berikutnya saya ingin menambah halaman publik, policy otorisasi di luar autentikasi sederhana, dan feature test untuk alur unggah tim.
+Repositori yang ditautkan di sini hanya mencakup panel admin. Halaman publik yang tampil di sampul bukan bagian dari repo tersebut, dan belum ada demo yang dihosting yang ditautkan. Berikutnya saya ingin menyatukan halaman publik di repo yang sama, menambah policy otorisasi di luar autentikasi sederhana, dan feature test untuk alur unggah tim.

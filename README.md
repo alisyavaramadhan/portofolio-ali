@@ -69,7 +69,7 @@ Tujuh proyek di situs adalah proyek nyata: Rubi, EQ+, Amanah Law, Blind Chess, C
 
 Sampul kartu beranda ada di `public/uploads/work/` dengan rasio 3:2:
 
-- `rubi.svg`, `amanah-law.svg`, `recipe-app.svg`: ilustrasi antarmuka bergaya Midnight.
+- `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli (Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App) yang dibingkai di kanvas Midnight.
 - `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli yang dibingkai di kanvas Midnight.
 
 Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
@@ -77,8 +77,8 @@ Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yan
 ## Sebelum menerbitkan
 
 - Periksa kembali tahun, peran, dan durasi tiap proyek. Beberapa diisi dari bukti repo, jadi koreksi bila ada yang lebih tepat.
-- Recipe App masih berupa catatan konsep UI/UX tanpa repo atau layar asli; lengkapi bila berkas desainnya sudah ada.
-- Amanah Law baru berisi panel admin dan belum punya halaman publik atau demo.
+- Recipe App berisi empat layar konsep UI/UX di sampul, tanpa repo atau build; tahun dan detail prosesnya masih perlu dikonfirmasi.
+- Repo Amanah Law hanya berisi panel admin; halaman publik di sampul belum ada di repo tersebut dan belum ada demo yang dihosting.
 - `NEXT_PUBLIC_SITE_URL` di Vercel sudah diset ke `https://portofolio-ali-jet.vercel.app`; perbarui bila memakai domain kustom, lalu deploy ulang.
 - Ganti CV di `public/cv/Ali-Syava-Ramadhan-CV.pdf` bila sudah ada versi baru.
 - Periksa kembali email, GitHub, dan LinkedIn di `content/pages/{en,id}/site.md`.

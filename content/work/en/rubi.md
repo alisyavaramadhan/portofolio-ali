@@ -1,7 +1,7 @@
 ---
 title: Rubi
 summary: A community forum with threads, voting, moderation, polls, and events.
-cover: /uploads/work/rubi.svg
+cover: /uploads/work/rubi.png
 sample: false
 flagship: true
 year: "2025"

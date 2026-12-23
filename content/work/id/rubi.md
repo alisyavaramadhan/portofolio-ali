@@ -1,7 +1,7 @@
 ---
 title: Rubi
 summary: Forum komunitas dengan thread, vote, moderasi, polling, dan acara.
-cover: /uploads/work/rubi.svg
+cover: /uploads/work/rubi.png
 sample: false
 flagship: true
 year: "2025"

@@ -1,7 +1,7 @@
 ---
 title: Recipe App
-summary: Proyek UI/UX tim yang mengeksplorasi aplikasi resep masakan.
-cover: /uploads/work/recipe-app.svg
+summary: Konsep UI/UX tim untuk aplikasi resep masakan, tampil dalam empat layar ponsel.
+cover: /uploads/work/recipe-app.png
 sample: false
 flagship: false
 year: "2024"
@@ -9,33 +9,33 @@ role: Proyek kelompok, UI/UX
 timeline: Awal semester
 stack:
   - UI/UX
-result: Konsep UI/UX tim untuk aplikasi resep masakan.
+result: Empat layar ponsel untuk melihat, menyaring, menambah, dan membaca resep.
 facts:
   - label: Jenis
     value: Konsep UI/UX
+  - label: Layar
+    value: "4"
   - label: Format
     value: Proyek kelompok
   - label: Bidang
     value: Resep masakan
-  - label: Repositori publik
-    value: Belum ada
 scene: heatmap
 sceneCaption: Kisi titik abstrak, digambar langsung di browser.
 order: 6
 ---
 
-## Tugasnya
+## Aplikasi memasak dalam empat layar
 
-Ini adalah proyek UI/UX tim untuk aplikasi resep masakan. Subjeknya masakan sehari-hari: bagaimana seseorang mencari hidangan dan memutuskan apa yang akan dimasak.
+Ini adalah proyek UI/UX tim untuk aplikasi resep masakan. Desainnya mencakup empat layar ponsel: beranda, filter bahan dan alat, form tambah resep, dan halaman detail resep. Layarnya tampil di sampul.
 
-## Bentuk proyeknya
+## Fungsi tiap layar
 
-Pekerjaannya berupa konsep desain, bukan aplikasi yang sudah dikodekan. Tidak ada repositori publik atau build yang dihosting untuk proyek ini, jadi halaman ini mencatat pekerjaan desainnya, bukan studi kasus perangkat lunak.
+Layar beranda menyapa pengguna dan menampilkan hidangan seperti sate ayam madura, rendang daging, ayam goreng tepung, nasi kuning, dan gado-gado. Layar filter memungkinkan pengguna mencentang alat dan bahan yang dimiliki, seperti panci, beras, telur, atau mangga. Layar tambah memuat placeholder foto, judul, alat, bahan, dan langkah. Layar detail menampilkan hidangan dengan kalori, porsi, alat, bahan, dan langkah bernomor.
 
 ## Peran saya
 
-Saya mengerjakan konsep ini sebagai bagian dari tim. Pekerjaan berfokus pada UI dan UX, bukan implementasi, dan belum ada berkas desain yang ditautkan di situs ini.
+Saya mengerjakan konsep ini sebagai bagian dari tim. Pekerjaannya UI dan UX, bukan implementasi, jadi tidak ada repositori publik atau build yang dihosting; layar di sampul adalah hasil desain yang ditautkan di situs ini.
 
 ## Langkah berikutnya
 
-Saya ingin menambahkan layar aslinya saat sudah siap, bersama user flow, wireframe, dan apa yang berubah dari pengujian. Sampai saat itu, halaman ini tetap menjadi catatan singkat dan jujur tentang konsepnya.
+Saya ingin menambahkan user flow dan wireframe, serta mencatat apa yang berubah dari pengujian kegunaan. Sampai saat itu, halaman ini mencatat konsepnya apa adanya.

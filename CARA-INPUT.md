@@ -99,7 +99,7 @@ Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titi
 
 Gambar kartu proyek diisi lewat field **Gambar kartu** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai gambar landscape rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
 
-Sampul di halaman studi kasus tetap memakai visual 3D yang digambar browser (field **Visual 3D**), bukan gambar kartu. Tujuh gambar kartu saat ini ada di `public/uploads/work/`: Rubi, Amanah Law, dan Recipe App memakai ilustrasi bergaya Midnight; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai tangkapan layar asli yang dibingkai. Ganti dengan gambar proyek asli terbaru saat sudah siap.
+Sampul di halaman studi kasus tetap memakai visual 3D yang digambar browser (field **Visual 3D**), bukan gambar kartu. Tujuh gambar kartu saat ini ada di `public/uploads/work/`: Rubi, Amanah Law, dan Recipe App memakai PNG tangkapan layar asli yang dibingkai; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai SVG tangkapan layar asli yang dibingkai. Ganti dengan gambar proyek asli terbaru saat sudah siap.
 
 CV ada di `public/cv/Ali-Syava-Ramadhan-CV.pdf`. Untuk menggantinya, timpa file itu dengan nama yang sama. Jika nama file berubah, ubah field **Path CV** di Halaman.
 

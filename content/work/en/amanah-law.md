@@ -1,7 +1,7 @@
 ---
 title: Amanah Law
-summary: An admin panel for a law firm's team profiles, education history, and services.
-cover: /uploads/work/amanah-law.svg
+summary: A law firm homepage with an admin panel for team profiles, education history, and services.
+cover: /uploads/work/amanah-law.png
 sample: false
 flagship: false
 year: "2026"
@@ -12,7 +12,7 @@ stack:
   - Blade
   - Tailwind CSS
   - Vite
-result: Authenticated CRUD for users, team members, and services, with image uploads.
+result: Law firm homepage and authenticated CRUD for users, team members, and services.
 facts:
   - label: Domain models
     value: "4"
@@ -28,9 +28,9 @@ sceneCaption: Abstract dot lattice, drawn live in the browser.
 order: 3
 ---
 
-## The admin side of a law firm site
+## The firm site and its admin panel
 
-Amanah Law is a Laravel 12 admin panel for managing the content a law firm site needs: team members, their education history, services, and user accounts. It is built on the Laravel Breeze authentication scaffold with Blade, Tailwind CSS, and Vite.
+Amanah Law is a law firm website. The cover shows the public homepage. The repository linked here holds the admin panel: content management for team members, their education history, services, and user accounts. It is built on the Laravel Breeze authentication scaffold with Blade, Tailwind CSS, and Vite.
 
 ## Four models, six migrations
 
@@ -40,6 +40,6 @@ The schema is small and direct. User carries a level field. Team stores a name, 
 
 Users, teams, and services each have an authenticated CRUD resource. The team form validates the name, slogan, an image up to 2 MB, and a list of education entries in one request. Uploaded images are stored on the public disk. Editing a team replaces its education rows, and a new image deletes the old file.
 
-## What the repository does not include
+## Scope in the repository
 
-The public root route is still the default Laravel welcome page. The repository holds the admin side only: there are no public-facing law firm pages, no seeded public content, and no hosted demo linked here. Next I would add the public pages, authorization policies beyond simple authentication, and feature tests for the team upload flow.
+The repository linked here covers the admin panel only. The public homepage shown in the cover is not part of that repo, and no hosted demo is linked. Next I would bring the public pages into the same repo, add authorization policies beyond simple authentication, and add feature tests for the team upload flow.

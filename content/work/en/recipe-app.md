@@ -1,7 +1,7 @@
 ---
 title: Recipe App
-summary: A team UI/UX project exploring a cooking recipe app.
-cover: /uploads/work/recipe-app.svg
+summary: A team UI/UX concept for a cooking recipe app, shown in four mobile screens.
+cover: /uploads/work/recipe-app.png
 sample: false
 flagship: false
 year: "2024"
@@ -9,33 +9,33 @@ role: Group project, UI/UX
 timeline: Early semester
 stack:
   - UI/UX
-result: A team UI/UX concept for a cooking recipe app.
+result: Four mobile screens covering recipe discovery, filtering, adding, and reading a dish.
 facts:
   - label: Type
     value: UI/UX concept
+  - label: Screens
+    value: "4"
   - label: Format
     value: Group project
   - label: Domain
     value: Cooking recipes
-  - label: Public repo
-    value: None
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.
 order: 6
 ---
 
-## The brief
+## A cooking app on four screens
 
-This was a team UI/UX project for a cooking recipe app. The subject was everyday cooking: how someone finds a dish and decides what to make.
+This was a team UI/UX project for a cooking recipe app. The design covers four mobile screens: a home feed, an ingredient and tool filter, a form to add a recipe, and a recipe detail page. The screens are shown in the cover.
 
-## What it is
+## What each screen does
 
-The work was a design concept, not a coded application. There is no public repository or hosted build for this project, so this page is a record of the design work rather than a software case study.
+The home screen greets the user and lists dishes such as sate ayam madura, rendang daging, ayam goreng tepung, nasi kuning, and gado-gado. The filter screen lets someone tick the tools and ingredients they have, such as a pan, rice, eggs, or mango. The add screen holds a photo placeholder, title, tools, ingredients, and steps. The detail screen shows a dish with calories, portions, tools, ingredients, and numbered steps.
 
 ## My part
 
-I joined the concept as part of a team. The work was focused on UI and UX rather than implementation, and no design files are linked on this site yet.
+I worked on the concept as part of a team. The work was UI and UX rather than implementation, so there is no public repository or hosted build; the screens in the cover are the design output linked on this site.
 
 ## What comes next
 
-I want to add the original screens when they are ready, along with the user flow, wireframes, and what testing changed. Until then, this page stays a short and honest record of the concept.
+I want to add the user flow and wireframes, and note what usability testing changed. Until then, this page records the concept as it stands.
