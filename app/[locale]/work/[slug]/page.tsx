@@ -111,10 +111,21 @@ export default async function WorkPage({ params }: Props) {
               </div>
 
               <figure className="case__figure">
-                <div className="case__canvas">
-                  <CaseScene scene={work.scene} />
-                </div>
-                {work.sceneCaption ? (
+                {work.cover ? (
+                  <div className="case__cover">
+                    <img
+                      src={work.cover}
+                      alt={`${t.coverImage}: ${work.title}`}
+                      fetchPriority="high"
+                      decoding="async"
+                    />
+                  </div>
+                ) : (
+                  <div className="case__canvas">
+                    <CaseScene scene={work.scene} />
+                  </div>
+                )}
+                {!work.cover && work.sceneCaption ? (
                   <figcaption className="case__caption">
                     {work.sceneCaption}
                   </figcaption>

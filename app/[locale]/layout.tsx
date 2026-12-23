@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
+import BackToTop from "@/components/BackToTop";
 import Nav from "@/components/Nav";
 import { getSite } from "@/lib/content";
 import { isLocale, locales, ui, type Locale } from "@/lib/i18n";
@@ -49,6 +50,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         </a>
         <Nav locale={locale} site={site} />
         {children}
+        <BackToTop label={t.backToTop} />
       </body>
     </html>
   );

@@ -60,14 +60,14 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 ## Visual 3D
 
 - Beranda memakai satu canvas WebGL fixed di belakang konten. Polanya berganti tiap chapter saat scroll: wave, drift, lattice, orbit, helix, bloom.
-- Halaman studi kasus memakai canvas WebGL sendiri dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
+- Halaman studi kasus memakai gambar sampul (field **Gambar kartu**) yang sama dengan kartu beranda sebagai hero. Bila gambar kartu kosong, hero memakai canvas WebGL dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
 - `prefers-reduced-motion`, `navigator.connection.saveData`, dan perangkat tanpa WebGL mendapat bidikan statis.
 
 ## Proyek dan sampul
 
 Tujuh proyek di situs adalah proyek nyata: Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
 
-Sampul kartu beranda ada di `public/uploads/work/` dengan rasio 3:2:
+Sampul kartu beranda dan hero halaman studi kasus memakai gambar yang sama di `public/uploads/work/` dengan rasio 3:2:
 
 - `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli (Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App) yang dibingkai di kanvas Midnight.
 - `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli yang dibingkai di kanvas Midnight.
