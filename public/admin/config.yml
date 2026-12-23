@@ -8,7 +8,7 @@ backend:
   branch: main
   # OAuth relay bawaan situs ini (app/api/oauth). Isi GITHUB_CLIENT_ID dan
   # GITHUB_CLIENT_SECRET dari GitHub OAuth App di environment Vercel.
-  base_url: https://portofolio-ali-jet.vercel.app/api/oauth
+  base_url: https://alisyavaramadhan.my.id/api/oauth
 
 media_folder: public/uploads
 public_folder: /uploads
