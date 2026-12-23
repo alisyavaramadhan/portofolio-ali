@@ -17,7 +17,8 @@ export function GET(request: NextRequest) {
   const siteId = searchParams.get("site_id") ?? "";
 
   if (provider !== PROVIDER) return oauthError("UNSUPPORTED_BACKEND");
-  if (!isAllowedHost(siteId)) return oauthError("UNSUPPORTED_DOMAIN");
+  const ownHost = (request.headers.get("host") ?? "").split(":")[0];
+  if (!isAllowedHost(siteId, ownHost)) return oauthError("UNSUPPORTED_DOMAIN");
 
   const credentials = getClientCredentials();
   if (!credentials) return oauthError("MISCONFIGURED_CLIENT");

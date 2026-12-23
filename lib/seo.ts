@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import type { Locale } from "./i18n";
 
+// VERCEL_PROJECT_PRODUCTION_URL diisi otomatis oleh Vercel (tanpa https://).
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://ali-syava.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (vercelHost ? `https://${vercelHost}` : "http://localhost:3000")
 ).replace(/\/$/, "");
 
 export function absoluteUrl(path: string) {

@@ -3,28 +3,22 @@ import { NextResponse } from "next/server";
 export const PROVIDER = "github";
 export const STATE_COOKIE = "oauth_state";
 
-const DEFAULT_ALLOWED_HOSTS = [
-  "alisyavaramadhan.my.id",
-  "localhost",
-  "127.0.0.1",
-];
-
 const GITHUB_SCOPES = {
   default: "repo,user",
   allowed: ["repo", "public_repo", "user", "read:user", "user:email"],
 };
 
+// Domain situs sendiri selalu diizinkan. OAUTH_ALLOWED_HOSTS hanya untuk
+// domain tambahan.
 export function getAllowedHosts(): string[] {
-  const configured = process.env.OAUTH_ALLOWED_HOSTS;
-  if (!configured) return DEFAULT_ALLOWED_HOSTS;
-  return configured
+  return (process.env.OAUTH_ALLOWED_HOSTS ?? "")
     .split(",")
     .map((value) => value.trim())
     .filter(Boolean);
 }
 
-export function isAllowedHost(host: string): boolean {
-  return getAllowedHosts().includes(host);
+export function isAllowedHost(host: string, ownHost: string): boolean {
+  return host === ownHost || getAllowedHosts().includes(host);
 }
 
 export function resolveScope(requested: string | null): string {
@@ -83,7 +77,10 @@ export function oauthResponse({
       const isTrusted = (origin) => {
         try {
           const hostname = new URL(origin).hostname;
-          return allowedHosts.includes(hostname);
+          return (
+            hostname === window.location.hostname ||
+            allowedHosts.includes(hostname)
+          );
         } catch {
           return false;
         }
