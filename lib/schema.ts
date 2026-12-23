@@ -3,11 +3,9 @@ import { z } from "zod";
 export const scenes = ["heatmap", "waveform", "grid"] as const;
 export const sceneSchema = z.enum(scenes);
 
-export const metricSchema = z.object({
+export const factSchema = z.object({
   label: z.string(),
-  baseline: z.string(),
-  mine: z.string(),
-  delta: z.string(),
+  value: z.string(),
 });
 
 export const workSchema = z.object({
@@ -21,7 +19,7 @@ export const workSchema = z.object({
   timeline: z.string(),
   stack: z.array(z.string()).min(1),
   result: z.string(),
-  metrics: z.array(metricSchema).min(1),
+  facts: z.array(factSchema).min(1),
   repo: z.string().optional(),
   demo: z.string().optional(),
   order: z.number(),
@@ -110,7 +108,7 @@ export const siteSchema = z.object({
   }),
 });
 
-export type Metric = z.infer<typeof metricSchema>;
+export type Fact = z.infer<typeof factSchema>;
 export type Work = z.infer<typeof workSchema> & { slug: string };
 export type Experience = z.infer<typeof experienceSchema>;
 export type Credential = z.infer<typeof credentialSchema>;

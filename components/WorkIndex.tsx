@@ -14,7 +14,8 @@ export default function WorkIndex({
   const t = ui[locale];
   const flagship = work.find((item) => item.flagship) ?? work[0];
   const rest = work.filter((item) => item.slug !== flagship.slug);
-  const leadMetric = flagship.metrics[0];
+  const leadFact = flagship.facts[0];
+  const nextFact = flagship.facts[1];
 
   return (
     <section
@@ -86,12 +87,14 @@ export default function WorkIndex({
 
             <div className="work-feature__figure">
               <span className="figure work-feature__value">
-                {leadMetric.mine}
+                {leadFact.value}
               </span>
-              <span className="work-feature__label">{leadMetric.label}</span>
-              <span className="work-feature__baseline">
-                {t.baseline} {leadMetric.baseline}
-              </span>
+              <span className="work-feature__label">{leadFact.label}</span>
+              {nextFact ? (
+                <span className="work-feature__baseline">
+                  {nextFact.value} {nextFact.label.toLowerCase()}
+                </span>
+              ) : null}
             </div>
           </div>
         </article>

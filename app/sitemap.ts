@@ -4,7 +4,7 @@ import { locales } from "@/lib/i18n";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-19");
+  const lastModified = new Date("2026-12-23");
   const entries: MetadataRoute.Sitemap = [];
 
   for (const locale of locales) {

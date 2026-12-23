@@ -44,9 +44,9 @@ collections:
         i18n: duplicate
       - name: sample
         label: Proyek contoh
-        hint: Tampilkan label Sample/Contoh. Matikan setelah diganti proyek asli.
+        hint: Tampilkan label Contoh. Biarkan mati untuk proyek asli.
         widget: boolean
-        default: true
+        default: false
         i18n: duplicate
       - name: flagship
         label: Proyek unggulan
@@ -76,32 +76,26 @@ collections:
         hint: Satu kalimat hasil, dipakai di kartu dan halaman.
         widget: string
         i18n: true
-      - name: metrics
-        label: Metrik
-        label_singular: Metrik
+      - name: facts
+        label: Fakta singkat
+        label_singular: Fakta
+        hint: Tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan.
         widget: list
         i18n: true
         min: 1
         fields:
           - name: label
-            label: Nama metrik
+            label: Nama fakta
             widget: string
             i18n: true
-          - name: baseline
-            label: Baseline
-            widget: string
-            i18n: true
-          - name: mine
-            label: Hasil proyek
-            widget: string
-            i18n: true
-          - name: delta
-            label: Selisih
+          - name: value
+            label: Isi
+            hint: Angka atau teks singkat, misalnya 18, 29, atau Django.
             widget: string
             i18n: true
       - name: repo
         label: URL repository
-        hint: Opsional. Isi URL asli saat proyek sudah nyata.
+        hint: Opsional. Isi URL repo publik bila ada.
         widget: string
         required: false
         i18n: duplicate
@@ -113,18 +107,19 @@ collections:
         i18n: duplicate
       - name: scene
         label: Visual 3D
-        hint: Pola yang muncul di atas studi kasus.
+        hint: Pola abstrak yang muncul di atas studi kasus.
         widget: select
         options:
-          - label: Heatmap (deteksi)
+          - label: Heatmap (kisi titik)
             value: heatmap
-          - label: Waveform (audio)
+          - label: Waveform (empat lajur)
             value: waveform
-          - label: Grid (inventaris)
+          - label: Grid (baris dan sel)
             value: grid
         i18n: duplicate
       - name: sceneCaption
         label: Caption visual
+        hint: Jelaskan bahwa polanya abstrak, bukan data proyek.
         widget: string
         required: false
         i18n: true
@@ -136,7 +131,7 @@ collections:
         i18n: duplicate
       - name: body
         label: Isi studi kasus
-        hint: Tulis dengan heading, paragraf, dan daftar. Hasil metrik di atas tabel sudah otomatis.
+        hint: Tulis dengan heading, paragraf, dan daftar. Fakta singkat di atas sudah otomatis.
         widget: markdown
         i18n: true
 
@@ -341,7 +336,7 @@ collections:
                     i18n: true
                   - name: evidence
                     label: Bukti
-                    hint: Nama proyek yang relevan.
+                    hint: Nama proyek atau organisasi yang relevan.
                     widget: string
                     i18n: true
           - name: about

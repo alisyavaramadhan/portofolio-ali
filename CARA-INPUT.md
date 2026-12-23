@@ -44,7 +44,7 @@ Di sidebar CMS ada empat koleksi:
 
 | Koleksi | Isi | File di proyek |
 | --- | --- | --- |
-| **Proyek** | Studi kasus: CrackScan, Siren, LabLog | `content/work/<bahasa>/<slug>.md` |
+| **Proyek** | Studi kasus: Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, Sigma | `content/work/<bahasa>/<slug>.md` |
 | **Pengalaman** | Pekerjaan, riset, magang | `content/experience/<bahasa>/<slug>.md` |
 | **Kursus dan penghargaan** | Kursus dan lomba | `content/credentials/<bahasa>/<slug>.md` |
 | **Halaman → Situs dan beranda** | Judul hero, fakta singkat, bagian-bagian beranda, kontak, footer | `content/pages/<bahasa>/site.md` |
@@ -55,10 +55,10 @@ Setiap proyek punya:
 
 - **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda dan di kepala halaman studi kasus.
 - **Gambar kartu**: gambar landscape untuk kartu beranda. Gunakan rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan tampil lebar penuh di beranda, proyek lain tampil sebagai thumbnail. Kalau dikosongkan, kartu tampil tanpa gambar.
-- **Metrik**: tabel perbandingan baseline dan hasil proyek (label, baseline, hasil, selisih). Semua metrik di sini dipakai di tabel halaman studi kasus.
+- **Fakta singkat**: daftar fakta (nama dan isi) yang tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan. Isi dengan fakta yang bisa diverifikasi, misalnya jumlah model, migrasi, atau baris kode. Jangan mengarang metrik atau persentase.
 - **URL repository dan URL demo**: opsional, boleh dikosongkan.
-- **Visual 3D**: pilih pola heatmap, waveform, atau grid untuk gambar di atas studi kasus.
-- **Caption visual**: satu kalimat di bawah visual.
+- **Visual 3D**: pilih pola abstrak heatmap, waveform, atau grid untuk gambar di atas studi kasus. Polanya bukan data proyek.
+- **Caption visual**: satu kalimat di bawah visual. Sebut polanya abstrak.
 - **Urutan**: angka kecil tampil lebih dulu.
 - **Isi studi kasus**: paragraf lengkap dengan heading, daftar, dan penekanan. Format Markdown.
 
@@ -75,22 +75,21 @@ Semua teks beranda ada di satu file, dibagi per bagian: Hero, Karya, Kemampuan, 
 
 ---
 
-## 4. Mengganti proyek contoh dengan proyek asli
+## 4. Mengelola proyek nyata
 
-Ketiga proyek saat ini adalah **contoh** (CrackScan, Siren, LabLog). Di situs, kata "Sample"/"Contoh" muncul di kartu dan di halaman studi kasus. Semua tautan mengarah ke `example.com`.
+Ketujuh proyek di situs adalah proyek nyata dan sakelar **Proyek contoh** semuanya mati. Rubi adalah satu-satunya proyek unggulan. Fakta singkat diisi dari repo atau artefak yang bisa dicek, jadi tidak ada metrik karangan.
 
-Langkah menggantinya:
+Untuk mengubah proyek:
 
-1. Buka **Proyek → CrackScan**.
-2. Matikan sakelar **Proyek contoh**. Label "Sample"/"Contoh" dan catatan bahwa proyek ini contoh akan hilang.
-3. Ganti judul, ringkasan, peran, durasi, stack, hasil, dan isi studi kasus dengan data nyata. Lakukan di bahasa English dan Indonesia.
-4. Ganti **URL repository** dan **URL demo** dengan tautan asli. Kosongkan demo kalau tidak ada.
-5. Isi **Metrik** dengan angka nyata: baseline, hasil proyek, dan selisih. Kalau mau menambah atau mengurangi baris metrik, silakan, minimal satu.
-6. Untuk proyek unggulan yang tampil paling besar di beranda, nyalakan **Proyek unggulan** di satu proyek saja dan matikan di yang lain.
-7. Ganti **Gambar kartu** dengan tangkapan layar atau foto proyek asli (rasio 3:2, lebar minimal 1200 px). Proyek contoh saat ini memakai gambar ilustrasi di `public/uploads/work/`.
-8. Ganti **Caption visual** agar sesuai data.
+1. Buka **Proyek**, lalu pilih proyeknya (misalnya **Rubi**).
+2. Perbarui judul, ringkasan, peran, durasi, stack, hasil utama, dan isi studi kasus di bahasa English dan Indonesia.
+3. Perbarui **Fakta singkat** dengan angka atau keterangan yang bisa diverifikasi. Minimal satu baris. Fakta pertama dan kedua tampil di kartu proyek unggulan.
+4. Isi **URL repository** dan **URL demo** bila ada. Kosongkan bila belum ada.
+5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama yang tampil besar.
+6. Ganti **Gambar kartu** dengan tangkapan layar atau ilustrasi proyek (rasio 3:2, lebar minimal 1200 px).
+7. Sesuaikan **Caption visual** dengan pola 3D yang dipilih.
 
-Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titik tiga di editor.
+Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titik tiga di editor. Untuk proyek sementara, nyalakan **Proyek contoh** agar label Contoh muncul.
 
 > **Penting:** nama file adalah slug di URL. Mengubah judul tidak mengubah nama file yang sudah ada. Kalau membuat proyek baru, gunakan nama file huruf kecil tanpa spasi, misalnya `inventory-app`.
 
@@ -100,7 +99,7 @@ Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titi
 
 Gambar kartu proyek diisi lewat field **Gambar kartu** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai gambar landscape rasio 3:2 dengan lebar minimal 1200 px. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
 
-Sampul di halaman studi kasus tetap memakai visual 3D yang digambar browser (field **Visual 3D**), bukan gambar kartu. Tiga proyek contoh memakai ilustrasi contoh di `public/uploads/work/`; ganti dengan gambar proyek asli saat sudah siap.
+Sampul di halaman studi kasus tetap memakai visual 3D yang digambar browser (field **Visual 3D**), bukan gambar kartu. Tujuh gambar kartu saat ini ada di `public/uploads/work/`: Rubi, Amanah Law, dan Recipe App memakai ilustrasi bergaya Midnight; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai tangkapan layar asli yang dibingkai. Ganti dengan gambar proyek asli terbaru saat sudah siap.
 
 CV ada di `public/cv/Ali-Syava-Ramadhan-CV.pdf`. Untuk menggantinya, timpa file itu dengan nama yang sama. Jika nama file berubah, ubah field **Path CV** di Halaman.
 
@@ -129,7 +128,7 @@ Situs ini dirancang untuk di-hosting di Vercel.
 
 ```bash
 git add .
-git commit -m "Ganti konten contoh dengan data asli"
+git commit -m "Perbarui konten proyek"
 git branch -M main
 git remote add origin https://github.com/USERNAME/NAMA-REPO.git
 git push -u origin main

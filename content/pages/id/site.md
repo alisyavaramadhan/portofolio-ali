@@ -1,67 +1,68 @@
 ---
 name: Ali Syava Ramadhan
-role: Sistem computer vision dan audio
-metaDescription: Portofolio Ali Syava Ramadhan, mahasiswa Informatika UNESA dan peneliti junior di Camel LAB. Studi kasus computer vision, audio, dan full-stack ML.
+role: Pengembang web full-stack
+metaDescription: Portofolio Ali Syava Ramadhan, mahasiswa Informatika UNESA dan pengembang web full-stack di Surabaya. Tujuh proyek dengan Laravel, React, Django, dan C++.
 email: alisyavaramadhan@gmail.com
 github: https://github.com/alisyavaramadhan
 linkedin: https://linkedin.com/in/ali-syava-ramadhan
 cv: /cv/Ali-Syava-Ramadhan-CV.pdf
 hero:
-  headline: Model yang keluar dari notebook.
-  sentence: Saya membangun sistem computer vision dan audio di Camel LAB, UNESA.
-  primaryLabel: Baca case study CrackScan
-  primaryHref: /id/work/crackscan
+  headline: Sistem web, dibangun dari awal.
+  sentence: Saya studi Informatika di UNESA dan membangun aplikasi web end to end.
+  primaryLabel: Baca case study Rubi
+  primaryHref: /id/work/rubi
   secondaryLabel: Unduh CV
   secondaryHref: /cv/Ali-Syava-Ramadhan-CV.pdf
   facts:
     - label: IPK
-      value: 3.93/4.00
+      value: 3,93/4,00
     - label: Sekarang
       value: Peneliti junior dan asisten pengajar, Camel LAB
     - label: Studi
       value: S1 Informatika, UNESA, target 2027
 work:
   head: Karya pilihan
-  line: Tiga sistem, masing-masing dengan hasil terukur.
-  note: Proyek contoh.
+  line: Tujuh proyek di bidang platform web, alat manajemen, gim, dan desain.
+  note: Repositori ditautkan bila repositori publik tersedia.
 capabilities:
   head: Yang saya kerjakan
-  line: Empat area, tiga proyek.
+  line: Empat area, tujuh proyek.
   items:
-    - name: Computer vision
-      body: Pipeline deteksi dan evaluasi di luar data training.
-      evidence: CrackScan
-    - name: Audio dan pemrosesan sinyal
-      body: Ekstraksi fitur dan klasifikasi pada audio mentah.
-      evidence: Siren
-    - name: Machine learning
-      body: Kurasi, training, ablation, dan analisis error.
-      evidence: CrackScan, Siren
-    - name: Full-stack
-      body: Laravel, Tailwind, dan API Python di depan model.
-      evidence: LabLog
+    - name: Web full-stack
+      body: Aplikasi Laravel, Inertia React, dan Django.
+      evidence: Rubi, EQ+, Sigma
+    - name: Data dan logika
+      body: Model, migrasi, validasi, dan logika berbasis aturan.
+      evidence: Rubi, Blind Chess, City Management Simulator
+    - name: Antarmuka dan UX
+      body: Tata letak Tailwind, layar React, konsep desain.
+      evidence: EQ+, Recipe App
+    - name: Mengajar dan tim
+      body: Proyek kelompok, mentoring, penjelasan teknis.
+      evidence: Camel LAB, Excellent Quantum
 about:
   head: Cara saya bekerja
   paragraphs:
-    - Di Mcflyon saya membangun halaman responsif dari Figma.
+    - >-
+      Saya studi Informatika di UNESA dan menjadi asisten pengajar di Camel LAB. Saya belajar Rekayasa Perangkat Lunak di SMK Negeri 2 Surabaya dan magang di Mcflyon.
   principles:
-    - Ukur dulu. Setiap hasil punya baseline.
-    - Data lebih menentukan daripada model.
-    - Kirim antarmukanya, bukan hanya notebook-nya.
+    - Rancang data dulu.
+    - Lebih mudah dibaca.
+    - Uji alur nyata.
 education:
   school: Universitas Negeri Surabaya
   degree: S1 Teknik Informatika
   period: Agu 2024 sampai sekarang
-  grade: IPK 3.93/4.00
+  grade: IPK 3,93/4,00
 experience:
   head: Tempat saya bekerja
-  line: Riset, mengajar, satu magang.
+  line: Riset, mengajar, dan satu magang front-end.
   educationHead: Pendidikan
   credentialsHead: Kursus dan penghargaan
 contact:
   head: Mari bicara soal magang.
   body: >-
-    Mencari magang di computer vision, audio, atau full-stack ML,
+    Mencari magang di pengembangan web full-stack atau rekayasa perangkat lunak,
     di Surabaya atau remote, mulai 2027.
   note: Email paling cepat.
 footer:

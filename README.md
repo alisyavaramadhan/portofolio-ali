@@ -1,6 +1,6 @@
 # Portofolio Ali Syava Ramadhan
 
-Situs portofolio dua bahasa untuk Ali Syava Ramadhan, mahasiswa Informatika UNESA yang mencari magang di bidang computer vision, audio, dan full-stack ML.
+Situs portofolio dua bahasa untuk Ali Syava Ramadhan, mahasiswa Informatika UNESA yang mencari magang di bidang pengembangan web full-stack dan rekayasa perangkat lunak.
 
 Dibangun dengan Next.js 16 (App Router, TypeScript), Three.js lewat React Three Fiber, dan CSS tokens bertema Midnight. Konten dikelola lewat Sveltia CMS di `/admin`.
 
@@ -22,7 +22,7 @@ Buka `http://localhost:3000`. Alamat lain:
 | --- | --- |
 | `/` | dialihkan ke `/en` |
 | `/en`, `/id` | beranda English dan Indonesia |
-| `/en/work/<slug>`, `/id/work/<slug>` | studi kasus (`crackscan`, `siren`, `lablog` saat ini contoh) |
+| `/en/work/<slug>`, `/id/work/<slug>` | studi kasus: `rubi`, `eq-plus`, `amanah-law`, `blind-chess`, `city-management-simulator`, `recipe-app`, `sigma` |
 | `/admin` | Sveltia CMS |
 | `/sitemap.xml`, `/robots.txt` | SEO |
 
@@ -60,12 +60,25 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 ## Visual 3D
 
 - Beranda memakai satu canvas WebGL fixed di belakang konten. Polanya berganti tiap chapter saat scroll: wave, drift, lattice, orbit, helix, bloom.
-- Halaman studi kasus memakai canvas WebGL sendiri dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS.
+- Halaman studi kasus memakai canvas WebGL sendiri dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
 - `prefers-reduced-motion`, `navigator.connection.saveData`, dan perangkat tanpa WebGL mendapat bidikan statis.
+
+## Proyek dan sampul
+
+Tujuh proyek di situs adalah proyek nyata: Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
+
+Sampul kartu beranda ada di `public/uploads/work/` dengan rasio 3:2:
+
+- `rubi.svg`, `amanah-law.svg`, `recipe-app.svg`: ilustrasi antarmuka bergaya Midnight.
+- `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli yang dibingkai di kanvas Midnight.
+
+Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
 
 ## Sebelum menerbitkan
 
-- Ganti tiga studi kasus contoh (CrackScan, Siren, LabLog) dengan proyek nyata, lalu matikan sakelar **Proyek contoh** di CMS. Saat ini ketiganya bertanda `sample: true`, berlabel Sample/Contoh, dan tautan `repo`/`demo` mengarah ke `example.com`.
+- Periksa kembali tahun, peran, dan durasi tiap proyek. Beberapa diisi dari bukti repo, jadi koreksi bila ada yang lebih tepat.
+- Recipe App masih berupa catatan konsep UI/UX tanpa repo atau layar asli; lengkapi bila berkas desainnya sudah ada.
+- Amanah Law baru berisi panel admin dan belum punya halaman publik atau demo.
 - `NEXT_PUBLIC_SITE_URL` di Vercel sudah diset ke `https://portofolio-ali-jet.vercel.app`; perbarui bila memakai domain kustom, lalu deploy ulang.
 - Ganti CV di `public/cv/Ali-Syava-Ramadhan-CV.pdf` bila sudah ada versi baru.
 - Periksa kembali email, GitHub, dan LinkedIn di `content/pages/{en,id}/site.md`.

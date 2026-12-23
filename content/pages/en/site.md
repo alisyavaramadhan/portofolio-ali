@@ -1,16 +1,16 @@
 ---
 name: Ali Syava Ramadhan
-role: Computer vision and audio systems
-metaDescription: Portfolio of Ali Syava Ramadhan, informatics student at UNESA and junior researcher at Camel LAB. Computer vision, audio, and full-stack ML case studies.
+role: Full-stack web developer
+metaDescription: Portfolio of Ali Syava Ramadhan, informatics student at UNESA and full-stack web developer in Surabaya. Seven projects across Laravel, React, Django, and C++.
 email: alisyavaramadhan@gmail.com
 github: https://github.com/alisyavaramadhan
 linkedin: https://linkedin.com/in/ali-syava-ramadhan
 cv: /cv/Ali-Syava-Ramadhan-CV.pdf
 hero:
-  headline: Models that leave the notebook.
-  sentence: I build computer vision and audio systems at Camel LAB, UNESA.
-  primaryLabel: Read the CrackScan case study
-  primaryHref: /en/work/crackscan
+  headline: Web systems, built end to end.
+  sentence: I study informatics at UNESA and build web apps end to end.
+  primaryLabel: Read the Rubi case study
+  primaryHref: /en/work/rubi
   secondaryLabel: Download CV
   secondaryHref: /cv/Ali-Syava-Ramadhan-CV.pdf
   facts:
@@ -22,32 +22,33 @@ hero:
       value: B.Informatics, UNESA, expected 2027
 work:
   head: Selected work
-  line: Three systems, each with a measured result.
-  note: Sample projects.
+  line: Seven projects across web platforms, management tools, games, and design.
+  note: Repositories are linked where a public repo exists.
 capabilities:
   head: What I work with
-  line: Four areas, three projects.
+  line: Four areas from seven projects.
   items:
-    - name: Computer vision
-      body: Detection pipelines and evaluation outside the training set.
-      evidence: CrackScan
-    - name: Audio and signal processing
-      body: Feature extraction and classification on raw audio.
-      evidence: Siren
-    - name: Machine learning
-      body: Curation, training, ablations, and error analysis.
-      evidence: CrackScan, Siren
-    - name: Full-stack
-      body: Laravel, Tailwind, and Python APIs in front of the model.
-      evidence: LabLog
+    - name: Full-stack web
+      body: Laravel, Inertia React, and Django apps.
+      evidence: Rubi, EQ+, Sigma
+    - name: Data and logic
+      body: Models, migrations, validation, and rule-heavy logic.
+      evidence: Rubi, Blind Chess, City Management Simulator
+    - name: Interface and UX
+      body: Tailwind layouts, React screens, design concepts.
+      evidence: EQ+, Recipe App
+    - name: Teaching and teamwork
+      body: Group projects, lab mentoring, technical explanations.
+      evidence: Camel LAB, Excellent Quantum
 about:
   head: How I work
   paragraphs:
-    - At Mcflyon I built responsive pages from Figma.
+    - >-
+      I study Informatics at UNESA and work as a teaching assistant at Camel LAB. I studied Software Engineering at SMK Negeri 2 Surabaya and interned at Mcflyon.
   principles:
-    - Measure first. Every result has a baseline.
-    - Data decides more than the model.
-    - Ship the interface, not just the notebook.
+    - Model data first.
+    - Readable beats clever.
+    - Test real paths.
 education:
   school: Universitas Negeri Surabaya
   degree: B.Informatics
@@ -55,13 +56,13 @@ education:
   grade: GPA 3.93/4.00
 experience:
   head: Where I have worked
-  line: Research, teaching, one internship.
+  line: Research, teaching, and one front-end internship.
   educationHead: Education
   credentialsHead: Courses and honors
 contact:
   head: Let us talk internships.
   body: >-
-    Looking for an internship in computer vision, audio, or full-stack ML,
+    Looking for an internship in full-stack web or software engineering,
     in Surabaya or remote, starting 2027.
   note: Email is fastest.
 footer:

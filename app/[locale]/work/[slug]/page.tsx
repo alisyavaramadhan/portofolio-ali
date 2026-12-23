@@ -123,43 +123,19 @@ export default async function WorkPage({ params }: Props) {
             </div>
           </section>
 
-          <section className="case-results" aria-labelledby="case-results-title">
+          <section className="case-results" aria-labelledby="case-facts-title">
             <div className="container case-results__grid">
               <div className="case-results__head">
-                <h2 id="case-results-title">{t.results}</h2>
+                <h2 id="case-facts-title">{t.glance}</h2>
               </div>
-              <div className="metrics-wrap">
-                <table className="metrics">
-                  <caption className="visually-hidden">{t.results}</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">{t.metric}</th>
-                      <th scope="col">{t.baseline}</th>
-                      <th scope="col">{t.mine}</th>
-                      <th scope="col">{t.delta}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {work.metrics.map((metric) => (
-                      <tr key={metric.label}>
-                        <th scope="row">{metric.label}</th>
-                        <td className="num" data-label={t.baseline}>
-                          {metric.baseline}
-                        </td>
-                        <td className="num" data-label={t.mine}>
-                          {metric.mine}
-                        </td>
-                        <td
-                          className="num metrics__delta"
-                          data-label={t.delta}
-                        >
-                          {metric.delta}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <dl className="facts">
+                {work.facts.map((fact) => (
+                  <div className="facts__row" key={fact.label}>
+                    <dt>{fact.label}</dt>
+                    <dd>{fact.value}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </section>
 
