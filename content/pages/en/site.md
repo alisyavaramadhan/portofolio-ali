@@ -9,8 +9,6 @@ cv: /cv/Ali-Syava-Ramadhan-CV.pdf
 hero:
   headline: Web systems, built end to end.
   sentence: I study informatics at UNESA and build web apps end to end.
-  primaryLabel: Read the Rubi case study
-  primaryHref: /en/work/rubi
   secondaryLabel: Download CV
   secondaryHref: /cv/Ali-Syava-Ramadhan-CV.pdf
   facts:

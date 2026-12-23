@@ -27,12 +27,6 @@ export default function Hero({
           <p className="hero__sentence">{site.hero.sentence}</p>
           <div className="hero__actions">
             <SmartLink
-              className="btn btn--primary"
-              href={site.hero.primaryHref}
-            >
-              {site.hero.primaryLabel}
-            </SmartLink>
-            <SmartLink
               className="btn btn--secondary"
               href={site.hero.secondaryHref}
               download={secondaryDownloads || undefined}

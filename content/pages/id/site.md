@@ -9,8 +9,6 @@ cv: /cv/Ali-Syava-Ramadhan-CV.pdf
 hero:
   headline: Sistem web, dibangun dari awal.
   sentence: Saya studi Informatika di UNESA dan membangun aplikasi web end to end.
-  primaryLabel: Baca case study Rubi
-  primaryHref: /id/work/rubi
   secondaryLabel: Unduh CV
   secondaryHref: /cv/Ali-Syava-Ramadhan-CV.pdf
   facts:

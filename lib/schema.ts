@@ -56,8 +56,6 @@ export const siteSchema = z.object({
   hero: z.object({
     headline: z.string(),
     sentence: z.string(),
-    primaryLabel: z.string(),
-    primaryHref: z.string(),
     secondaryLabel: z.string(),
     secondaryHref: z.string(),
     facts: z

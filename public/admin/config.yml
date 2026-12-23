@@ -264,21 +264,13 @@ collections:
                 hint: Maksimal dua belas kata.
                 widget: string
                 i18n: true
-              - name: primaryLabel
-                label: Label tombol utama
-                widget: string
-                i18n: true
-              - name: primaryHref
-                label: Tautan tombol utama
-                hint: Gunakan /en/... untuk English dan /id/... untuk Indonesia.
-                widget: string
-                i18n: true
               - name: secondaryLabel
-                label: Label tombol kedua
+                label: Label tombol
                 widget: string
                 i18n: true
               - name: secondaryHref
-                label: Tautan tombol kedua
+                label: Tautan tombol
+                hint: Gunakan /en/... untuk English dan /id/... untuk Indonesia.
                 widget: string
                 i18n: duplicate
               - name: facts

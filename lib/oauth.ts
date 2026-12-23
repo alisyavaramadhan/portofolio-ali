@@ -4,7 +4,7 @@ export const PROVIDER = "github";
 export const STATE_COOKIE = "oauth_state";
 
 const DEFAULT_ALLOWED_HOSTS = [
-  "portofolio-ali-jet.vercel.app",
+  "alisyavaramadhan.my.id",
   "localhost",
   "127.0.0.1",
 ];

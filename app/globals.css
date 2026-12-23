@@ -397,6 +397,7 @@ h3 {
 
 .contact {
   padding-top: var(--section-gap-l);
+  padding-bottom: var(--section-gap-l);
 }
 
 /* ---------- work ---------- */
