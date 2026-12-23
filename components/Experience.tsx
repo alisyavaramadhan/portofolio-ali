@@ -29,20 +29,34 @@ export default function Experience({
           <div className="jobs">
             {jobs.map((job) => (
               <article className="job" key={`${job.org}-${job.order}`}>
-                <div className="job__top">
-                  <h3>{job.org}</h3>
-                  <p className="job__period num">{job.period}</p>
+                <div className="job__head">
+                  {job.logo ? (
+                    <span className="job__logo" aria-hidden="true">
+                      <img
+                        src={job.logo}
+                        alt=""
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </span>
+                  ) : null}
+                  <div className="job__main">
+                    <div className="job__top">
+                      <h3>{job.org}</h3>
+                      <p className="job__period num">{job.period}</p>
+                    </div>
+                    <p className="job__role">
+                      {job.role}, {job.location}
+                    </p>
+                    {job.bullets.length > 0 ? (
+                      <ul className="job__bullets">
+                        {job.bullets.map((bullet) => (
+                          <li key={bullet}>{bullet}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+                  </div>
                 </div>
-                <p className="job__role">
-                  {job.role}, {job.location}
-                </p>
-                {job.bullets.length > 0 ? (
-                  <ul className="job__bullets">
-                    {job.bullets.map((bullet) => (
-                      <li key={bullet}>{bullet}</li>
-                    ))}
-                  </ul>
-                ) : null}
               </article>
             ))}
           </div>

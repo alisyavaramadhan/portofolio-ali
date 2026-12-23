@@ -161,6 +161,12 @@ collections:
         label: Lokasi
         widget: string
         i18n: true
+      - name: logo
+        label: Logo organisasi
+        hint: Opsional. PNG transparan persegi, tampil di samping nama organisasi. Kosongkan bila tidak ada.
+        widget: image
+        required: false
+        i18n: duplicate
       - name: order
         label: Urutan
         widget: number

@@ -33,6 +33,7 @@ export const experienceSchema = z.object({
   role: z.string(),
   period: z.string(),
   location: z.string(),
+  logo: z.string().optional(),
   order: z.number(),
   bullets: z.array(z.string()).default([]),
 });

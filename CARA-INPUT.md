@@ -62,6 +62,15 @@ Setiap proyek punya:
 - **Urutan**: angka kecil tampil lebih dulu.
 - **Isi studi kasus**: paragraf lengkap dengan heading, daftar, dan penekanan. Format Markdown.
 
+### Pengalaman
+
+Setiap pengalaman punya:
+
+- **Organisasi, peran, periode, lokasi.** Tampil di daftar pengalaman pada beranda.
+- **Logo organisasi**: opsional. Unggah PNG transparan persegi; logo tampil di pelat terang di samping nama organisasi. Kosongkan bila tidak ada.
+- **Poin pekerjaan**: opsional, daftar singkat pencapaian atau tanggung jawab.
+- **Urutan**: angka kecil tampil lebih dulu.
+
 ### Halaman
 
 Semua teks beranda ada di satu file, dibagi per bagian: Hero, Karya, Kemampuan, Tentang, Pengalaman, Pendidikan, Kontak, Footer. Perhatikan *hint* di tiap field. Beberapa aturan supaya desain tetap rapi:

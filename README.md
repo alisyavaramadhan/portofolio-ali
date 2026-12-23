@@ -74,6 +74,8 @@ Sampul kartu beranda dan hero halaman studi kasus memakai gambar yang sama di `p
 
 Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
 
+Logo perusahaan untuk bagian pengalaman ada di `public/uploads/logos/` (`camel-lab.png` dan `mcflyon.png`), masing-masing kanvas persegi 512 px dengan latar transparan. Tampil di atas pelat terang agar warna asli logo tetap terbaca di tema Midnight.
+
 ## Sebelum menerbitkan
 
 - Periksa kembali tahun, peran, dan durasi tiap proyek. Beberapa diisi dari bukti repo, jadi koreksi bila ada yang lebih tepat.

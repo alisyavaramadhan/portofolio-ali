@@ -698,6 +698,35 @@ h3 {
   border-top: 1px solid var(--color-rule);
 }
 
+.job__head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-lg);
+}
+
+.job__logo {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: clamp(56px, 5.5vw, 80px);
+  aspect-ratio: 1;
+  padding: var(--space-xs);
+  background-color: var(--color-ink);
+  border: 1px solid var(--color-rule-2);
+}
+
+.job__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.job__main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
 .job__top {
   display: flex;
   align-items: center;
@@ -1366,6 +1395,10 @@ h3 {
   .case-cover {
     padding-top: calc(var(--nav-height) + var(--space-xl));
     padding-bottom: var(--space-2xl);
+  }
+
+  .job__head {
+    gap: var(--space-md);
   }
 
   .case-cover .case__figure {
