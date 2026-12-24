@@ -22,7 +22,7 @@ const CHAPTERS = [
 
 const INTENSITY = [1, 0.5, 0.58, 0.42, 0.55, 0.85];
 
-const LOGO_HOLD = 5;
+const LOGO_HOLD = 10;
 const LOGO_DURATION = 1.4;
 const CHAPTER_SETTLE = 0.3;
 const REVEAL_DURATION = 0.6;
@@ -69,19 +69,33 @@ void main() {
   vec3 wave = waveShape(s, uTime);
   vec3 from = mix(position, wave, uWaveFrom);
   vec2 p = mix(from.xy, aTo.xy, e);
-  float angle = TAU * uSpin * e + (s.x - 0.5) * 1.05 * bulge;
-  float radius = 1.0 + 0.09 * bulge * (0.4 + s.y);
+  float angle = TAU * uSpin * e + (s.x - 0.5) * 0.3 * bulge;
+  float radius = 1.0 + 0.035 * bulge * (0.4 + s.y);
   float c = cos(angle);
   float sn = sin(angle);
   p = vec2(p.x * c - p.y * sn, p.x * sn + p.y * c) * radius;
+
+  float live = smoothstep(0.9, 1.0, e);
+  float sway = (0.055 * sin(uTime * 0.38) + 0.018 * sin(uTime * 0.83 + 0.6)) * live;
+  float sc = cos(sway);
+  float ss = sin(sway);
+  p = vec2(p.x * sc - p.y * ss, p.x * ss + p.y * sc);
+  p *= 1.0 + live * (0.02 * sin(uTime * 0.46 + 0.4) + 0.01 * sin(uTime * 0.95));
+  p += live * 0.006 * vec2(-sin(uTime * 0.55), cos(uTime * 0.55));
+  p.y += live * 0.016 * sin(uTime * 0.41 + 0.8);
+
   float z = mix(from.z, aTo.z, e) * uDepth + uZCenter
-    + bulge * (0.24 + 0.34 * s.z);
+    + bulge * (0.18 + 0.24 * s.z);
+  z += live * (
+    0.022 * sin(p.x * 4.6 + p.y * 3.2 + uTime * 0.85)
+    + 0.01 * sin(uTime * 0.55 + s.x * TAU)
+  );
   vec3 world = vec3(p * uLogoSize + uLogoCenter, z);
   vec4 mv = modelViewMatrix * vec4(world, 1.0);
   gl_Position = projectionMatrix * mv;
-  float twinkle = 0.74 + 0.26 * sin(uTime * 0.8 + s.x * 40.0 + s.y * 17.0);
+  float twinkle = 0.86 + 0.14 * sin(uTime * 0.8 + s.x * 40.0 + s.y * 17.0);
   float depth = clamp(1.25 - (-mv.z - 3.0) * 0.22, 0.4, 1.15);
-  float a = mix(0.34 + 0.5 * s.z, 0.18 + 0.56 * s.z, uWaveFrom);
+  float a = mix(0.46 + 0.36 * s.z, 0.18 + 0.56 * s.z, uWaveFrom);
   vAlpha = a * depth * twinkle * uIntensity * uReveal;
   vHi = step(0.9, fract(sin(dot(s, vec3(91.7, 37.3, 53.1))) * 43758.5453));
   float sz = uSize * uScale * (5.2 / max(0.4, -mv.z));
@@ -159,13 +173,13 @@ function Field({
           uTime: { value: 0 },
           uMorph: { value: 0 },
           uSpin: { value: 1 },
-          uSize: { value: 3.9 },
+          uSize: { value: 3.5 },
           uScale: { value: 1 },
           uIntensity: { value: 1 },
           uReveal: { value: 1 },
           uWaveFrom: { value: 1 },
           uLogoSize: { value: 2.9 },
-          uDepth: { value: 0.55 },
+          uDepth: { value: 0.1 },
           uZCenter: { value: LOGO_Z },
           uLogoCenter: { value: new THREE.Vector2(2.05, 0) },
           uColorInk: { value: new THREE.Vector3(0.741, 0.862, 0.969) },

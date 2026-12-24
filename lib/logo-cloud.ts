@@ -63,17 +63,12 @@ function sampleLogo(
   let minY = height;
   let maxX = -1;
   let maxY = -1;
-  let luminanceSum = 0;
 
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       const offset = (y * width + x) * 4;
       if (data[offset + 3] < ALPHA_THRESHOLD) continue;
       pixels.push(y * width + x);
-      luminanceSum +=
-        0.299 * data[offset] +
-        0.587 * data[offset + 1] +
-        0.114 * data[offset + 2];
       if (x < minX) minX = x;
       if (x > maxX) maxX = x;
       if (y < minY) minY = y;
@@ -82,7 +77,6 @@ function sampleLogo(
   }
 
   if (!pixels.length) return null;
-  const meanLuminance = luminanceSum / pixels.length;
 
   const boxWidth = maxX - minX + 1;
   const boxHeight = maxY - minY + 1;
@@ -112,27 +106,20 @@ function sampleLogo(
 
   const rng = mulberry32(seed);
 
-  // Weight silhouette and color edges, then bright or dark accents, and keep
-  // only a sparse fill so lettering and emblem outlines stay legible.
+  // Keep particles on silhouette and color edges so outlines and lettering
+  // stay crisp, and leave only a light dusting inside the fill.
   const pool: number[] = [];
   for (const pixel of pixels) {
     const px = pixel % width;
     const py = Math.floor(pixel / width);
-    const offset = pixel * 4;
     const edge =
       differsAt(px, py, px - 1, py) ||
       differsAt(px, py, px + 1, py) ||
       differsAt(px, py, px, py - 1) ||
       differsAt(px, py, px, py + 1);
-    const luminance =
-      0.299 * data[offset] +
-      0.587 * data[offset + 1] +
-      0.114 * data[offset + 2];
     if (edge) {
       pool.push(pixel, pixel, pixel);
-    } else if (Math.abs(luminance - meanLuminance) > 40) {
-      pool.push(pixel, pixel);
-    } else if (rng() < 0.25) {
+    } else if (rng() < 0.05) {
       pool.push(pixel);
     }
   }
@@ -150,7 +137,7 @@ function sampleLogo(
     const pixel = pool[i % pool.length];
     const px = pixel % width;
     const py = Math.floor(pixel / width);
-    const jitterScale = reusable ? 0.8 : 0.4;
+    const jitterScale = reusable ? 0.36 : 0.16;
     const jitterX = (rng() - 0.5) * jitterScale;
     const jitterY = (rng() - 0.5) * jitterScale;
     raw[i * 3] = (px + 0.5 + jitterX - centerX) / boxMax;
@@ -158,16 +145,26 @@ function sampleLogo(
     raw[i * 3 + 2] = rng() - 0.5;
   }
 
-  // Sort by polar angle so particles travel in a coherent vortex between logos.
+  // Sort by angular sector, then radius, so particles travel in a tight,
+  // coherent vortex between logos without crossing paths.
+  const SECTORS = 240;
+  const sectorOf = (index: number) => {
+    const x = raw[index * 3];
+    const y = raw[index * 3 + 1];
+    const turn = (Math.atan2(y, x) + Math.PI) / (Math.PI * 2);
+    return Math.min(SECTORS - 1, Math.floor(turn * SECTORS));
+  };
   const order = Array.from({ length: count }, (_, index) => index);
   order.sort((a, b) => {
+    const sectorDiff = sectorOf(a) - sectorOf(b);
+    if (sectorDiff !== 0) return sectorDiff;
     const ax = raw[a * 3];
     const ay = raw[a * 3 + 1];
     const bx = raw[b * 3];
     const by = raw[b * 3 + 1];
-    const angleDiff = Math.atan2(ay, ax) - Math.atan2(by, bx);
-    if (Math.abs(angleDiff) > 1e-6) return angleDiff;
-    return ax * ax + ay * ay - (bx * bx + by * by);
+    const radiusDiff = ax * ax + ay * ay - (bx * bx + by * by);
+    if (Math.abs(radiusDiff) > 1e-8) return radiusDiff;
+    return a - b;
   });
 
   const sorted = new Float32Array(count * 3);
