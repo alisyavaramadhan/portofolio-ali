@@ -4,7 +4,7 @@ Situs portofolio dua bahasa untuk Ali Syava Ramadhan, mahasiswa Informatika UNES
 
 Dibangun dengan Next.js 16 (App Router, TypeScript), Three.js lewat React Three Fiber, dan CSS tokens bertema Midnight. Konten dikelola lewat Sveltia CMS di `/admin`.
 
-- **Situs live:** https://portofolio-ali-jet.vercel.app
+- **Situs live:** https://www.alisyavaramadhan.my.id
 - **Repo GitHub:** https://github.com/alisyavaramadhan/portofolio-ali
 
 ## Menjalankan
@@ -84,6 +84,6 @@ Logo perusahaan untuk bagian pengalaman ada di `public/uploads/logos/` (`camel-l
 - Periksa kembali tahun, peran, dan durasi tiap proyek. Beberapa diisi dari bukti repo, jadi koreksi bila ada yang lebih tepat.
 - Recipe App berisi empat layar konsep UI/UX di sampul, tanpa repo atau build; tahun dan detail prosesnya masih perlu dikonfirmasi.
 - Repo Amanah Law hanya berisi panel admin; halaman publik di sampul belum ada di repo tersebut dan belum ada demo yang dihosting.
-- `NEXT_PUBLIC_SITE_URL` di Vercel sudah diset ke `https://portofolio-ali-jet.vercel.app`; perbarui bila memakai domain kustom, lalu deploy ulang.
+- `NEXT_PUBLIC_SITE_URL` di Vercel diset ke `https://www.alisyavaramadhan.my.id`; perbarui bila domain berubah, lalu deploy ulang.
 - Ganti CV di `public/cv/Ali-Syava-Ramadhan-CV.pdf` bila sudah ada versi baru.
 - Periksa kembali email, GitHub, dan LinkedIn di `content/pages/{en,id}/site.md`.
