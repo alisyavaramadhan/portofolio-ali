@@ -45,10 +45,23 @@ export default async function HomePage({ params }: Props) {
   const work = getWork(locale);
   const jobs = getExperience(locale);
   const credentials = getCredentials(locale);
+  // Hero sequence: UNESA, Camel LAB, SMK Negeri 2 Surabaya, then Mcflyon.
+  // Extra logos added via the CMS append after these and are deduped.
+  const logoCandidates = [
+    site.education[0]?.logo,
+    jobs[0]?.logo,
+    site.education[1]?.logo,
+    jobs[1]?.logo,
+    ...site.education.map((entry) => entry.logo),
+    ...jobs.map((job) => job.logo),
+  ];
+  const logos = [
+    ...new Set(logoCandidates.filter((logo): logo is string => Boolean(logo))),
+  ];
 
   return (
     <>
-      <SceneRoot />
+      <SceneRoot logos={logos} />
       <main id="main" className="page">
         <Hero locale={locale} site={site} />
         <WorkIndex

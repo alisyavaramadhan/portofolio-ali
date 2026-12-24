@@ -77,6 +77,8 @@ Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai gamb
 
 Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
 
+3D field di latar beranda menampilkan awan partikel berbentuk logo institusi pendidikan dan tempat kerja dari konten (`/uploads/logos/`). Logo berganti tiap 5 detik dan saat berpindah section, dengan transisi pusaran partikel; warna partikel tetap memakai palet Midnight.
+
 Logo perusahaan untuk bagian pengalaman ada di `public/uploads/logos/` (`camel-lab.png` dan `mcflyon.png`), masing-masing kanvas persegi 512 px dengan latar transparan. Logo institusi pendidikan (`unesa.png` dan `smkn-2-surabaya.png`) memakai format yang sama. Semua logo tampil di atas pelat terang agar warna aslinya tetap terbaca di tema Midnight.
 
 ## Sebelum menerbitkan
