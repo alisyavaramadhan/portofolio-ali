@@ -64,10 +64,30 @@ export default function Experience({
           <div className="experience__side">
             <div className="education">
               <h3 className="side-head">{site.experience.educationHead}</h3>
-              <p className="education__school">{site.education.school}</p>
-              <p>{site.education.degree}</p>
-              <p className="education__meta num">{site.education.period}</p>
-              <p className="education__meta num">{site.education.grade}</p>
+              <ul className="education__list">
+                {site.education.map((entry) => (
+                  <li className="education__item" key={entry.school}>
+                    {entry.logo ? (
+                      <span className="education__logo" aria-hidden="true">
+                        <img
+                          src={entry.logo}
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </span>
+                    ) : null}
+                    <div className="education__main">
+                      <p className="education__school">{entry.school}</p>
+                      <p>{entry.degree}</p>
+                      <p className="education__meta num">{entry.period}</p>
+                      {entry.grade ? (
+                        <p className="education__meta num">{entry.grade}</p>
+                      ) : null}
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="credentials">

@@ -48,10 +48,15 @@ about:
     - Lebih mudah dibaca.
     - Uji alur nyata.
 education:
-  school: Universitas Negeri Surabaya
-  degree: S1 Teknik Informatika
-  period: Agu 2024 sampai sekarang
-  grade: IPK 3,93/4,00
+  - school: Universitas Negeri Surabaya
+    degree: S1 Teknik Informatika
+    period: Agu 2024 sampai sekarang
+    grade: IPK 3,93/4,00
+    logo: /uploads/logos/unesa.png
+  - school: SMK Negeri 2 Surabaya
+    degree: Rekayasa Perangkat Lunak
+    period: 2021 sampai 2024
+    logo: /uploads/logos/smkn-2-surabaya.png
 experience:
   head: Tempat saya bekerja
   line: Riset, mengajar, dan satu magang front-end.

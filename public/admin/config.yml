@@ -364,15 +364,17 @@ collections:
                 max: 1
           - name: education
             label: Pendidikan
-            widget: object
+            hint: Urutkan dari pendidikan terbaru. Logo opsional, PNG transparan persegi.
+            widget: list
             i18n: true
+            min: 1
             fields:
               - name: school
-                label: Kampus
+                label: Institusi
                 widget: string
                 i18n: true
               - name: degree
-                label: Program studi
+                label: Program studi atau jurusan
                 widget: string
                 i18n: true
               - name: period
@@ -381,8 +383,16 @@ collections:
                 i18n: true
               - name: grade
                 label: IPK
+                hint: Opsional. Kosongkan bila tidak perlu.
                 widget: string
+                required: false
                 i18n: true
+              - name: logo
+                label: Logo institusi
+                hint: Opsional. PNG transparan persegi, tampil di samping nama institusi. Kosongkan bila tidak ada.
+                widget: image
+                required: false
+                i18n: duplicate
           - name: experience
             label: Judul bagian pengalaman
             widget: object

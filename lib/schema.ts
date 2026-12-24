@@ -85,12 +85,17 @@ export const siteSchema = z.object({
     paragraphs: z.array(z.string()).min(1),
     principles: z.array(z.string()).min(3),
   }),
-  education: z.object({
-    school: z.string(),
-    degree: z.string(),
-    period: z.string(),
-    grade: z.string(),
-  }),
+  education: z
+    .array(
+      z.object({
+        school: z.string(),
+        degree: z.string(),
+        period: z.string(),
+        grade: z.string().optional(),
+        logo: z.string().optional(),
+      }),
+    )
+    .min(1),
   experience: z.object({
     head: z.string(),
     line: z.string(),

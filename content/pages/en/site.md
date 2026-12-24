@@ -48,10 +48,15 @@ about:
     - Readable beats clever.
     - Test real paths.
 education:
-  school: Universitas Negeri Surabaya
-  degree: B.Informatics
-  period: Aug 2024 to present
-  grade: GPA 3.93/4.00
+  - school: Universitas Negeri Surabaya
+    degree: B.Informatics
+    period: Aug 2024 to present
+    grade: GPA 3.93/4.00
+    logo: /uploads/logos/unesa.png
+  - school: SMK Negeri 2 Surabaya
+    degree: Software Engineering
+    period: 2021 to 2024
+    logo: /uploads/logos/smkn-2-surabaya.png
 experience:
   head: Where I have worked
   line: Research, teaching, and one front-end internship.
