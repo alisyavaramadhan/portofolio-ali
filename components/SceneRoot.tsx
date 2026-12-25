@@ -23,7 +23,7 @@ const CHAPTERS = [
 const INTENSITY = [1, 0.5, 0.58, 0.42, 0.55, 0.85];
 
 const LOGO_HOLD = 10;
-const LOGO_DURATION = 1.4;
+const LOGO_DURATION = 1;
 const CHAPTER_SETTLE = 0.3;
 const REVEAL_DURATION = 0.6;
 const CAMERA_Z = 5;
@@ -68,12 +68,38 @@ void main() {
   float bulge = sin(PI * e);
   vec3 wave = waveShape(s, uTime);
   vec3 from = mix(position, wave, uWaveFrom);
+
+  // Spin progress eases to a slow glide in the middle of the transition.
+  float spin = m + (0.8 / TAU) * sin(TAU * m);
+  float angle = TAU * uSpin * spin;
+  float twist = (s.x - 0.5) * 0.45 * bulge;
+
   vec2 p = mix(from.xy, aTo.xy, e);
-  float angle = TAU * uSpin * e + (s.x - 0.5) * 0.3 * bulge;
-  float radius = 1.0 + 0.035 * bulge * (0.4 + s.y);
-  float c = cos(angle);
-  float sn = sin(angle);
-  p = vec2(p.x * c - p.y * sn, p.x * sn + p.y * c) * radius;
+  float c = cos(angle + twist);
+  float sn = sin(angle + twist);
+  p = vec2(p.x * c - p.y * sn, p.x * sn + p.y * c);
+  p *= 1.0 + 0.055 * bulge * (0.5 + s.y);
+
+  // Expand into a tumbling ball that spins around three axes, then collapse
+  // into the next logo.
+  float phi = acos(1.0 - 2.0 * s.y);
+  float theta = s.x * TAU;
+  float sp = sin(phi);
+  vec3 ball = vec3(sp * cos(theta), cos(phi), sp * sin(theta));
+  float cy = cos(angle);
+  float sy = sin(angle);
+  ball.xz = vec2(ball.x * cy - ball.z * sy, ball.x * sy + ball.z * cy);
+  float cx = cos(angle * 0.62);
+  float sx = sin(angle * 0.62);
+  ball.yz = vec2(ball.y * cx - ball.z * sx, ball.y * sx + ball.z * cx);
+  float rzc = cos(angle * 0.27);
+  float rzs = sin(angle * 0.27);
+  ball.xy = vec2(ball.x * rzc - ball.y * rzs, ball.x * rzs + ball.y * rzc);
+  ball *= 0.5;
+
+  p = mix(p, ball.xy, bulge);
+  float zMorph = mix(from.z, aTo.z, e) * uDepth + uZCenter;
+  float z = mix(zMorph, ball.z * uLogoSize + uZCenter, bulge);
 
   float live = smoothstep(0.9, 1.0, e);
   float sway = (0.055 * sin(uTime * 0.38) + 0.018 * sin(uTime * 0.83 + 0.6)) * live;
@@ -83,14 +109,12 @@ void main() {
   p *= 1.0 + live * (0.02 * sin(uTime * 0.46 + 0.4) + 0.01 * sin(uTime * 0.95));
   p += live * 0.006 * vec2(-sin(uTime * 0.55), cos(uTime * 0.55));
   p.y += live * 0.016 * sin(uTime * 0.41 + 0.8);
-
-  float z = mix(from.z, aTo.z, e) * uDepth + uZCenter
-    + bulge * (0.18 + 0.24 * s.z);
   z += live * (
     0.022 * sin(p.x * 4.6 + p.y * 3.2 + uTime * 0.85)
     + 0.01 * sin(uTime * 0.55 + s.x * TAU)
   );
-  vec3 world = vec3(p * uLogoSize + uLogoCenter, z);
+  vec2 center = uLogoCenter * (1.0 - 0.55 * bulge);
+  vec3 world = vec3(p * uLogoSize + center, z);
   vec4 mv = modelViewMatrix * vec4(world, 1.0);
   gl_Position = projectionMatrix * mv;
   float twinkle = 0.86 + 0.14 * sin(uTime * 0.8 + s.x * 40.0 + s.y * 17.0);
