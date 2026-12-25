@@ -70,8 +70,8 @@ void main() {
   vec3 from = mix(position, wave, uWaveFrom);
 
   // Spin progress eases to a slow glide in the middle of the transition.
-  float spin = m + (0.8 / TAU) * sin(TAU * m);
-  float angle = TAU * uSpin * spin;
+  float spin = m + (0.62 / TAU) * sin(TAU * m);
+  float angle = TAU * 2.0 * uSpin * spin;
   float twist = (s.x - 0.5) * 0.45 * bulge;
 
   vec2 p = mix(from.xy, aTo.xy, e);
@@ -95,7 +95,7 @@ void main() {
   float rzc = cos(angle * 0.27);
   float rzs = sin(angle * 0.27);
   ball.xy = vec2(ball.x * rzc - ball.y * rzs, ball.x * rzs + ball.y * rzc);
-  ball *= 0.5;
+  ball *= 0.37;
 
   p = mix(p, ball.xy, bulge);
   float zMorph = mix(from.z, aTo.z, e) * uDepth + uZCenter;
@@ -113,7 +113,7 @@ void main() {
     0.022 * sin(p.x * 4.6 + p.y * 3.2 + uTime * 0.85)
     + 0.01 * sin(uTime * 0.55 + s.x * TAU)
   );
-  vec2 center = uLogoCenter * (1.0 - 0.55 * bulge);
+  vec2 center = uLogoCenter * (1.0 - 0.04 * bulge);
   vec3 world = vec3(p * uLogoSize + center, z);
   vec4 mv = modelViewMatrix * vec4(world, 1.0);
   gl_Position = projectionMatrix * mv;
