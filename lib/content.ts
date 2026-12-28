@@ -48,8 +48,19 @@ export const getWork = cache((locale: Locale) => {
       const parsed = workSchema.safeParse({ ...data, body: content });
       if (!parsed.success)
         throw new Error(formatIssues(fullPath, parsed.error.issues));
+      const facts = parsed.data.facts
+        .map((fact, index) => ({ fact, index }))
+        .filter(({ fact }) => fact.visible !== false)
+        .sort(
+          (a, b) =>
+            (a.fact.order ?? Number.POSITIVE_INFINITY) -
+              (b.fact.order ?? Number.POSITIVE_INFINITY) ||
+            a.index - b.index,
+        )
+        .map(({ fact }) => fact);
       return {
         ...parsed.data,
+        facts,
         slug: file.replace(/\.md$/, ""),
       };
     })

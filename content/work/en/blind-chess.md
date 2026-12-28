@@ -2,24 +2,34 @@
 title: Blind Chess
 summary: A console chess game entered in algebraic notation, with the board hidden until the end.
 cover: /uploads/work/blind-chess.svg
+frame:
+  kicker: PROJECT 05 / 08
+  meta: C++ / CONSOLE APP
+  title: Blind Chess
+  label: TERMINAL SESSION
 sample: false
 flagship: false
 year: "2025"
+projectType: course
 role: Individual project, C++
 timeline: Data Structures final project
 stack:
   - C++
   - CLI
-result: Full legal move rules in 2,324 lines of C++, from castling to checkmate.
+result: Full legal move rules in C++, from castling to checkmate.
 facts:
   - label: Lines of C++
     value: "2,324"
+    visible: false
   - label: Piece types
     value: "6"
+    visible: false
   - label: Source files
     value: "1"
+    visible: false
   - label: Board
     value: 8 x 8
+    visible: false
 repo: https://github.com/alisyavaramadhan/Blind-Chess
 scene: grid
 sceneCaption: Abstract grid of rows, drawn live in the browser.

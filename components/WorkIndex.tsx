@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ProjectFrame from "@/components/ProjectFrame";
 import { ui, type Locale } from "@/lib/i18n";
 import type { Site, Work } from "@/lib/schema";
 
@@ -21,6 +22,7 @@ export default function WorkIndex({
 }) {
   const t = ui[locale];
   const flagship = work.find((item) => item.flagship) ?? work[0];
+  const flagshipIndex = work.findIndex((item) => item.slug === flagship.slug);
   const rest = work.filter((item) => item.slug !== flagship.slug);
   const shownRest =
     typeof limit === "number" ? rest.slice(0, Math.max(0, limit - 1)) : rest;
@@ -47,11 +49,18 @@ export default function WorkIndex({
 
         <article className="work-feature">
           {flagship.cover ? (
-            <Link
-              className="work-feature__media"
+            <ProjectFrame
               href={`/${locale}/work/${flagship.slug}`}
-              tabIndex={-1}
-              aria-hidden="true"
+              tone="soft"
+              interactive
+              decorative
+              details={{
+                frame: flagship.frame,
+                title: flagship.title,
+                stack: flagship.stack,
+                index: flagshipIndex,
+                total: work.length,
+              }}
             >
               <img
                 src={flagship.cover}
@@ -59,7 +68,7 @@ export default function WorkIndex({
                 loading="lazy"
                 decoding="async"
               />
-            </Link>
+            </ProjectFrame>
           ) : null}
 
           <div className="work-feature__body">
@@ -73,6 +82,11 @@ export default function WorkIndex({
                     {flagship.title}
                   </Link>
                 </h3>
+                {flagship.projectType ? (
+                  <span className="tag tag--type">
+                    {t.projectTypes[flagship.projectType]}
+                  </span>
+                ) : null}
                 {flagship.sample ? (
                   <span className="tag">{t.sample}</span>
                 ) : null}
@@ -100,17 +114,19 @@ export default function WorkIndex({
               </Link>
             </div>
 
-            <div className="work-feature__figure">
-              <span className="figure work-feature__value">
-                {leadFact.value}
-              </span>
-              <span className="work-feature__label">{leadFact.label}</span>
-              {nextFact ? (
-                <span className="work-feature__baseline">
-                  {nextFact.value} {nextFact.label.toLowerCase()}
+            {leadFact ? (
+              <div className="work-feature__figure">
+                <span className="figure work-feature__value">
+                  {leadFact.value}
                 </span>
-              ) : null}
-            </div>
+                <span className="work-feature__label">{leadFact.label}</span>
+                {nextFact ? (
+                  <span className="work-feature__baseline">
+                    {nextFact.value} {nextFact.label.toLowerCase()}
+                  </span>
+                ) : null}
+              </div>
+            ) : null}
           </div>
         </article>
 
@@ -124,11 +140,20 @@ export default function WorkIndex({
                 key={item.slug}
               >
                 {item.cover ? (
-                  <Link
-                    className="work-row__media"
+                  <ProjectFrame
                     href={`/${locale}/work/${item.slug}`}
-                    tabIndex={-1}
-                    aria-hidden="true"
+                    tone="soft"
+                    interactive
+                    decorative
+                    details={{
+                      frame: item.frame,
+                      title: item.title,
+                      stack: item.stack,
+                      index: work.findIndex(
+                        (entry) => entry.slug === item.slug,
+                      ),
+                      total: work.length,
+                    }}
                   >
                     <img
                       src={item.cover}
@@ -136,7 +161,7 @@ export default function WorkIndex({
                       loading="lazy"
                       decoding="async"
                     />
-                  </Link>
+                  </ProjectFrame>
                 ) : null}
                 <div className="work-row__body">
                   <div className="work__title-row">
@@ -148,6 +173,11 @@ export default function WorkIndex({
                         {item.title}
                       </Link>
                     </h3>
+                    {item.projectType ? (
+                      <span className="tag tag--type">
+                        {t.projectTypes[item.projectType]}
+                      </span>
+                    ) : null}
                     {item.sample ? (
                       <span className="tag">{t.sample}</span>
                     ) : null}
@@ -169,8 +199,8 @@ export default function WorkIndex({
         <div className="work__foot">
           <p className="work__note">{site.work.note}</p>
           {allHref ? (
-            <Link className="text-link" href={allHref}>
-              {t.backToWork}
+            <Link className="btn btn--secondary work__all" href={allHref}>
+              {t.allWork} ({work.length})
             </Link>
           ) : null}
         </div>

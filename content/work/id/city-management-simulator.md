@@ -2,9 +2,15 @@
 title: City Management Simulator
 summary: Gim strategi konsol tentang menjaga kota tetap berjalan selama sepuluh hari.
 cover: /uploads/work/city-management-simulator.svg
+frame:
+  kicker: PROJECT 06 / 08
+  meta: C++ / CONSOLE APP
+  title: City Management Simulator
+  label: TERMINAL SESSION
 sample: false
 flagship: false
 year: "2024"
+projectType: course
 role: Proyek kelompok, C++
 timeline: Proyek akhir Semester 1
 stack:
@@ -20,6 +26,7 @@ facts:
     value: "2"
   - label: Pilihan menu
     value: "4"
+    visible: false
 scene: waveform
 sceneCaption: Waveform abstrak empat lajur, satu untuk tiap komoditas utama.
 order: 5

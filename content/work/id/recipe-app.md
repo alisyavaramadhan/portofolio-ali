@@ -2,6 +2,11 @@
 title: Recipe App
 summary: Konsep UI/UX tim untuk aplikasi resep masakan, tampil dalam empat layar ponsel.
 cover: /uploads/work/recipe-app.png
+frame:
+  kicker: PROJECT 07 / 08
+  meta: UI/UX CONCEPT / TEAM PROJECT
+  title: Recipe App
+  label: DESIGN SCREENS
 sample: false
 flagship: false
 year: "2024"

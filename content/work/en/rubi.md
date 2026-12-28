@@ -2,9 +2,15 @@
 title: Rubi
 summary: A community forum with threads, voting, moderation, polls, and events.
 cover: /uploads/work/rubi.png
+frame:
+  kicker: PROJECT 02 / 08
+  meta: LARAVEL 12 / BLADE / TAILWIND CSS
+  title: Rubi
+  label: APP SCREENSHOT
 sample: false
 flagship: false
 year: "2025"
+projectType: course
 role: Group project, full-stack
 timeline: Semester 3
 stack:
@@ -12,14 +18,17 @@ stack:
   - Blade
   - Tailwind CSS
   - Alpine.js
-result: Forum platform with 18 models, role-based moderation, polls, and events.
+result: Forum platform with role-based moderation, polls, and events.
 facts:
   - label: Domain models
     value: "18"
+    visible: false
   - label: Migrations
     value: "29"
+    visible: false
   - label: Blade views
     value: "58"
+    visible: false
   - label: Roles
     value: "3"
 repo: https://github.com/alisyavaramadhan/rubi

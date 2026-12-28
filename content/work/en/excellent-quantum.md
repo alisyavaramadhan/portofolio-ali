@@ -2,6 +2,11 @@
 title: Excellent Quantum
 summary: A tutoring institution site with five pages, program brochures, gallery and article feeds, and WhatsApp registration.
 cover: /uploads/work/excellent-quantum.png
+frame:
+  kicker: PROJECT 01 / 08
+  meta: NEXT.JS 14 / REACT / TAILWIND CSS
+  title: Excellent Quantum
+  label: SITE SCREENSHOT
 sample: false
 flagship: true
 year: "2026"
@@ -20,8 +25,10 @@ facts:
     value: "5"
   - label: Brochure slides
     value: "3"
+    visible: false
   - label: FAQ entries
     value: "4"
+    visible: false
 demo: https://excellent-quantum.vercel.app/
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.

@@ -2,6 +2,11 @@
 title: Sigma
 summary: A social feed built with Django, with posts, chat, and friend lists.
 cover: /uploads/work/sigma.svg
+frame:
+  kicker: PROJECT 08 / 08
+  meta: DJANGO / PYTHON / HTML / CSS / JS
+  title: Sigma
+  label: APP SCREENSHOT
 sample: false
 flagship: false
 year: "2025"

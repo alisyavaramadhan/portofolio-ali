@@ -40,11 +40,42 @@ collections:
         widget: string
         i18n: true
       - name: cover
-        label: Gambar kartu
-        hint: Tampil di kartu beranda dan hero halaman studi kasus. Gunakan gambar landscape 3:2, lebar minimal 1200 px. Kosongkan untuk kartu tanpa gambar.
+        label: Gambar screenshot
+        hint: Tampil di kartu beranda dan hero halaman studi kasus. Unggah screenshot bersih tanpa bingkai; bingkai proyek dibuat otomatis oleh situs. Gunakan gambar landscape, lebar minimal 1200 px. Kosongkan untuk kartu tanpa gambar.
         widget: image
         required: false
         i18n: duplicate
+      - name: frame
+        label: Bingkai screenshot
+        hint: Teks di bagian atas dan bawah bingkai screenshot. Semua kolom opsional; kosongkan teks untuk memakai nilai otomatis dari data proyek atau menyembunyikan label.
+        widget: object
+        required: false
+        i18n: true
+        fields:
+          - name: kicker
+            label: Teks kiri atas
+            hint: Kosongkan untuk nomor otomatis, misalnya PROJECT 01 / 08.
+            widget: string
+            required: false
+            i18n: true
+          - name: meta
+            label: Teks kanan atas
+            hint: Kosongkan untuk memakai daftar teknologi, dipisah garis miring.
+            widget: string
+            required: false
+            i18n: true
+          - name: title
+            label: Judul kiri bawah
+            hint: Kosongkan untuk memakai judul proyek.
+            widget: string
+            required: false
+            i18n: true
+          - name: label
+            label: Label kanan bawah
+            hint: Opsional. Contoh SITE SCREENSHOT atau APP SCREENSHOT. Kosongkan untuk menyembunyikan label.
+            widget: string
+            required: false
+            i18n: true
       - name: sample
         label: Proyek contoh
         hint: Tampilkan label Contoh. Biarkan mati untuk proyek asli.
@@ -61,31 +92,70 @@ collections:
         label: Tahun
         widget: string
         i18n: duplicate
+      - name: projectType
+        label: Jenis proyek
+        hint: Opsional. Pilih klien, kuliah, sekolah, atau pribadi. Kosongkan bila belum pasti.
+        widget: select
+        required: false
+        options:
+          - label: Proyek klien
+            value: client
+          - label: Proyek kuliah
+            value: course
+          - label: Proyek sekolah
+            value: school
+          - label: Proyek pribadi
+            value: personal
+        i18n: duplicate
       - name: role
-        label: Peran
+        label: Peran saya
         widget: string
+        i18n: true
+      - name: teamSize
+        label: Ukuran tim
+        hint: Opsional. Contoh, 4 orang atau sendiri. Kosongkan bila tidak relevan.
+        widget: string
+        required: false
         i18n: true
       - name: timeline
         label: Durasi
         widget: string
         i18n: true
       - name: stack
-        label: Tech stack
+        label: Teknologi
         widget: list
         i18n: duplicate
         min: 1
       - name: result
-        label: Hasil utama
+        label: Hasil
         hint: Satu kalimat hasil, dipakai di kartu dan halaman.
         widget: string
+        i18n: true
+      - name: problem
+        label: Masalah
+        hint: Opsional. Jelaskan masalah atau kebutuhan yang dijawab proyek ini.
+        widget: text
+        required: false
+        i18n: true
+      - name: contribution
+        label: Kontribusi pribadi
+        hint: Opsional. Khusus proyek kelompok, jelaskan bagian yang saya kerjakan sendiri.
+        widget: text
+        required: false
+        i18n: true
+      - name: solution
+        label: Solusi
+        hint: Opsional. Jelaskan pendekatan atau solusi yang dibangun.
+        widget: text
+        required: false
         i18n: true
       - name: facts
         label: Fakta singkat
         label_singular: Fakta
-        hint: Tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan.
+        hint: Tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan. Matikan "Tampilkan" untuk menyembunyikan fakta yang tidak relevan; urutan mengikuti daftar atau kolom Urutan. Jika semua disembunyikan, blok Sekilas tidak tampil.
         widget: list
+        required: false
         i18n: true
-        min: 1
         fields:
           - name: label
             label: Nama fakta
@@ -93,9 +163,52 @@ collections:
             i18n: true
           - name: value
             label: Isi
-            hint: Angka atau teks singkat, misalnya 18, 29, atau Django.
+            hint: Teks singkat yang bisa diverifikasi, misalnya Django atau 10 hari.
             widget: string
             i18n: true
+          - name: visible
+            label: Tampilkan
+            hint: Matikan untuk menyembunyikan fakta ini dari halaman publik.
+            widget: boolean
+            default: true
+            i18n: duplicate
+          - name: order
+            label: Urutan
+            hint: Opsional. Angka kecil tampil lebih dulu; kosongkan untuk memakai urutan daftar.
+            widget: number
+            value_type: int
+            required: false
+            i18n: duplicate
+      - name: gallery
+        label: Galeri tangkapan layar
+        label_singular: Gambar
+        hint: Opsional. Tambahkan beberapa gambar beserta keterangan dan teks alternatif. Urutkan dengan menarik baris di CMS.
+        widget: list
+        required: false
+        i18n: true
+        fields:
+          - name: image
+            label: Gambar
+            widget: image
+            i18n: duplicate
+          - name: alt
+            label: Teks alternatif
+            hint: Jelaskan isi gambar untuk pembaca layar. Kosongkan untuk memakai judul proyek.
+            widget: string
+            required: false
+            i18n: true
+          - name: caption
+            label: Keterangan
+            hint: Opsional. Satu kalimat di bawah gambar.
+            widget: string
+            required: false
+            i18n: true
+      - name: video
+        label: URL video demo
+        hint: Opsional. URL video demo atau tautan YouTube/Vimeo. Kosongkan bila tidak ada.
+        widget: string
+        required: false
+        i18n: duplicate
       - name: repo
         label: URL repository
         hint: Opsional. Isi URL repo publik bila ada.
@@ -175,9 +288,21 @@ collections:
         widget: number
         value_type: int
         i18n: duplicate
+      - name: description
+        label: Uraian tugas
+        hint: Opsional. Jelaskan tanggung jawab atau fokus riset, misalnya riset di Camel LAB.
+        widget: text
+        required: false
+        i18n: true
       - name: bullets
         label: Poin pekerjaan
         hint: Opsional. Kosongkan kalau tidak perlu daftar.
+        widget: list
+        required: false
+        i18n: true
+      - name: results
+        label: Hasil
+        hint: Opsional. Daftar hasil atau pencapaian nyata. Kosongkan bila belum ada.
         widget: list
         required: false
         i18n: true
@@ -204,6 +329,18 @@ collections:
       - name: year
         label: Tahun
         widget: string
+        i18n: duplicate
+      - name: url
+        label: URL sertifikat atau tautan
+        hint: Opsional. Isi tautan bukti atau halaman sertifikat bila ada.
+        widget: string
+        required: false
+        i18n: duplicate
+      - name: certificateNumber
+        label: Nomor sertifikat
+        hint: Opsional. Kosongkan bila tidak ada.
+        widget: string
+        required: false
         i18n: duplicate
       - name: order
         label: Urutan
@@ -340,6 +477,36 @@ collections:
                     hint: Nama proyek atau organisasi yang relevan.
                     widget: string
                     i18n: true
+          - name: skills
+            label: Daftar keahlian
+            hint: Opsional. Kelompokkan teknologi menjadi bahasa, framework, basis data, dan alat. Kosongkan kelompok bila tidak ada isinya.
+            widget: object
+            required: false
+            i18n: true
+            fields:
+              - name: head
+                label: Judul bagian
+                widget: string
+                i18n: true
+              - name: line
+                label: Kalimat pengantar
+                widget: string
+                required: false
+                i18n: true
+              - name: groups
+                label: Kelompok keahlian
+                widget: list
+                i18n: true
+                fields:
+                  - name: name
+                    label: Nama kelompok
+                    hint: Misalnya Bahasa, Framework, Basis data, Alat.
+                    widget: string
+                    i18n: true
+                  - name: items
+                    label: Daftar teknologi
+                    widget: list
+                    i18n: true
           - name: about
             label: Bagian tentang
             widget: object
@@ -414,6 +581,43 @@ collections:
                 label: Judul kursus dan penghargaan
                 widget: string
                 i18n: true
+              - name: organizationsHead
+                label: Judul organisasi
+                hint: Opsional. Bagian organisasi disembunyikan selama daftar organisasi kosong.
+                widget: string
+                required: false
+                i18n: true
+          - name: organizations
+            label: Organisasi
+            hint: Opsional. Bagian organisasi di beranda tersembunyi selama daftar ini kosong.
+            widget: list
+            required: false
+            i18n: true
+            fields:
+              - name: name
+                label: Nama organisasi
+                widget: string
+                i18n: true
+              - name: role
+                label: Peran
+                widget: string
+                i18n: true
+              - name: period
+                label: Periode
+                widget: string
+                i18n: true
+              - name: description
+                label: Keterangan
+                hint: Opsional. Uraian singkat kegiatan atau kontribusi.
+                widget: text
+                required: false
+                i18n: true
+              - name: url
+                label: URL
+                hint: Opsional. Tautan organisasi bila ada.
+                widget: string
+                required: false
+                i18n: duplicate
           - name: contact
             label: Bagian kontak
             widget: object

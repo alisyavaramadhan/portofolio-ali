@@ -2,6 +2,11 @@
 title: Excellent Quantum
 summary: Situs lembaga bimbingan belajar dengan lima halaman, brosur program, galeri dan artikel, serta pendaftaran via WhatsApp.
 cover: /uploads/work/excellent-quantum.png
+frame:
+  kicker: PROJECT 01 / 08
+  meta: NEXT.JS 14 / REACT / TAILWIND CSS
+  title: Excellent Quantum
+  label: SITE SCREENSHOT
 sample: false
 flagship: true
 year: "2026"
@@ -20,8 +25,10 @@ facts:
     value: "5"
   - label: Slide brosur
     value: "3"
+    visible: false
   - label: Entri FAQ
     value: "4"
+    visible: false
 demo: https://excellent-quantum.vercel.app/
 scene: heatmap
 sceneCaption: Kisi titik abstrak, digambar langsung di browser.

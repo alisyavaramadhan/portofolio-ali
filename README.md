@@ -61,7 +61,7 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 ## Visual 3D
 
 - Beranda memakai satu canvas WebGL fixed di belakang konten. Polanya berganti tiap chapter saat scroll: wave, drift, lattice, orbit, helix, bloom.
-- Halaman studi kasus memakai gambar sampul (field **Gambar kartu**) yang sama dengan kartu beranda sebagai hero. Bila gambar kartu kosong, hero memakai canvas WebGL dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
+- Halaman studi kasus memakai gambar sampul (field **Gambar screenshot**) yang sama dengan kartu beranda sebagai hero. Bila gambar kartu kosong, hero memakai canvas WebGL dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
 - `prefers-reduced-motion`, `navigator.connection.saveData`, dan perangkat tanpa WebGL mendapat bidikan statis.
 
 ## Proyek dan sampul
@@ -70,12 +70,12 @@ Delapan proyek di situs adalah proyek nyata: Excellent Quantum, Rubi, EQ+, Amana
 
 Beranda menampilkan tiga proyek (satu proyek unggulan dan dua berikutnya menurut **Urutan**). Halaman `/en/work` dan `/id/work` menampilkan semua proyek dengan kartu yang sama.
 
-Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai gambar yang sama di `public/uploads/work/` dengan rasio 3:2:
+Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai screenshot bersih yang sama di `public/uploads/work/` dengan rasio 3:2. Bingkai screenshot (nomor proyek, teknologi, judul, dan label jenis screenshot) dirender oleh komponen `ProjectFrame` dari field **Bingkai screenshot** di CMS, bukan menempel di file gambar. Screenshot bersihnya:
 
-- `excellent-quantum.png`, `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli (situs Excellent Quantum, Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App) yang dibingkai di kanvas Midnight.
-- `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli yang dibingkai di kanvas Midnight.
+- `excellent-quantum.png`, `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli situs Excellent Quantum, Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App.
+- `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli EQ+, Blind Chess, City Management Simulator, dan Sigma tanpa bingkai.
 
-Ganti dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
+Ganti screenshot bersih dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
 
 3D field di latar beranda menampilkan awan partikel berbentuk logo institusi pendidikan dan tempat kerja dari konten (`/uploads/logos/`). Logo berganti tiap 10 detik dan saat berpindah section. Transisi 1 detik membentuk pusaran bola partikel 3D yang berputar ke segala arah, melambat di tengah, lalu menyusun logo berikutnya; saat tampil, logo tidak diam dan bergerak halus di tempat. Warna partikel tetap memakai palet Midnight.
 

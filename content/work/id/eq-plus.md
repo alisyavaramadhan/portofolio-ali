@@ -2,9 +2,15 @@
 title: EQ+
 summary: Manajemen bimbingan belajar dengan peran cabang, kelas, dan materi.
 cover: /uploads/work/eq-plus.svg
+frame:
+  kicker: PROJECT 03 / 08
+  meta: LARAVEL / INERTIA REACT / TAILWIND CSS
+  title: EQ+
+  label: APP SCREENSHOT
 sample: false
 flagship: false
 year: "2024"
+projectType: school
 role: Proyek akhir, full-stack
 timeline: Proyek akhir SMK
 stack:
@@ -16,10 +22,13 @@ result: Admin bimbingan belajar berbasis peran untuk cabang, kelas, materi, dan 
 facts:
   - label: Model domain
     value: "12"
+    visible: false
   - label: Halaman Inertia
     value: "30"
+    visible: false
   - label: Controller
     value: "14"
+    visible: false
   - label: Tingkat akses
     value: "4"
 repo: https://github.com/alisyavaramadhan/EQplus

@@ -2,24 +2,34 @@
 title: Blind Chess
 summary: Gim catur konsol yang dimainkan dengan notasi aljabar, papannya tersembunyi sampai akhir.
 cover: /uploads/work/blind-chess.svg
+frame:
+  kicker: PROJECT 05 / 08
+  meta: C++ / CONSOLE APP
+  title: Blind Chess
+  label: TERMINAL SESSION
 sample: false
 flagship: false
 year: "2025"
+projectType: course
 role: Proyek individu, C++
 timeline: Proyek akhir Struktur Data
 stack:
   - C++
   - CLI
-result: Aturan langkah legal lengkap dalam 2.324 baris C++, dari rokade sampai skakmat.
+result: Aturan langkah legal lengkap dalam C++, dari rokade sampai skakmat.
 facts:
   - label: Baris C++
     value: "2.324"
+    visible: false
   - label: Jenis bidak
     value: "6"
+    visible: false
   - label: Berkas sumber
     value: "1"
+    visible: false
   - label: Papan
     value: 8 x 8
+    visible: false
 repo: https://github.com/alisyavaramadhan/Blind-Chess
 scene: grid
 sceneCaption: Grid baris abstrak, digambar langsung di browser.

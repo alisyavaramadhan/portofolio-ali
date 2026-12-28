@@ -2,9 +2,15 @@
 title: City Management Simulator
 summary: A console strategy game about keeping a city running for ten days.
 cover: /uploads/work/city-management-simulator.svg
+frame:
+  kicker: PROJECT 06 / 08
+  meta: C++ / CONSOLE APP
+  title: City Management Simulator
+  label: TERMINAL SESSION
 sample: false
 flagship: false
 year: "2024"
+projectType: course
 role: Group project, C++
 timeline: Semester 1 final project
 stack:
@@ -20,6 +26,7 @@ facts:
     value: "2"
   - label: Menu options
     value: "4"
+    visible: false
 scene: waveform
 sceneCaption: Abstract waveform in four lanes, one per core resource.
 order: 5

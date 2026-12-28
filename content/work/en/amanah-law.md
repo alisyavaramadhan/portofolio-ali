@@ -2,6 +2,11 @@
 title: Amanah Law
 summary: A law firm homepage with an admin panel for team profiles, education history, and services.
 cover: /uploads/work/amanah-law.png
+frame:
+  kicker: PROJECT 04 / 08
+  meta: LARAVEL 12 / BLADE / TAILWIND CSS / VITE
+  title: Amanah Law
+  label: SITE SCREENSHOT
 sample: false
 flagship: false
 year: "2026"
@@ -16,12 +21,15 @@ result: Law firm homepage and authenticated CRUD for users, team members, and se
 facts:
   - label: Domain models
     value: "4"
+    visible: false
   - label: Migrations
     value: "6"
+    visible: false
   - label: CRUD resources
     value: "3"
   - label: Image limit
     value: 2 MB
+    visible: false
 repo: https://github.com/alisyavaramadhan/amanahlaw
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.

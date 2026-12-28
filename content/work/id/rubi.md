@@ -2,9 +2,15 @@
 title: Rubi
 summary: Forum komunitas dengan thread, vote, moderasi, polling, dan acara.
 cover: /uploads/work/rubi.png
+frame:
+  kicker: PROJECT 02 / 08
+  meta: LARAVEL 12 / BLADE / TAILWIND CSS
+  title: Rubi
+  label: APP SCREENSHOT
 sample: false
 flagship: false
 year: "2025"
+projectType: course
 role: Proyek kelompok, full-stack
 timeline: Semester 3
 stack:
@@ -12,14 +18,17 @@ stack:
   - Blade
   - Tailwind CSS
   - Alpine.js
-result: Platform forum dengan 18 model, moderasi berbasis peran, polling, dan acara.
+result: Platform forum dengan moderasi berbasis peran, polling, dan acara.
 facts:
   - label: Model domain
     value: "18"
+    visible: false
   - label: Migrasi
     value: "29"
+    visible: false
   - label: Tampilan Blade
     value: "58"
+    visible: false
   - label: Peran
     value: "3"
 repo: https://github.com/alisyavaramadhan/rubi

@@ -2,9 +2,15 @@
 title: EQ+
 summary: Tutoring management with branch roles, classes, and study materials.
 cover: /uploads/work/eq-plus.svg
+frame:
+  kicker: PROJECT 03 / 08
+  meta: LARAVEL / INERTIA REACT / TAILWIND CSS
+  title: EQ+
+  label: APP SCREENSHOT
 sample: false
 flagship: false
 year: "2024"
+projectType: school
 role: Final project, full-stack
 timeline: SMK final project
 stack:
@@ -16,10 +22,13 @@ result: Role-based tutoring admin for branches, classes, materials, and prospect
 facts:
   - label: Domain models
     value: "12"
+    visible: false
   - label: Inertia pages
     value: "30"
+    visible: false
   - label: Controllers
     value: "14"
+    visible: false
   - label: Access levels
     value: "4"
 repo: https://github.com/alisyavaramadhan/EQplus

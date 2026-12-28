@@ -38,6 +38,34 @@ capabilities:
     - name: Mengajar dan tim
       body: Proyek kelompok, mentoring, penjelasan teknis.
       evidence: Camel LAB, Excellent Quantum
+skills:
+  head: Keahlian
+  line: Dikelompokkan berdasarkan jenis.
+  groups:
+    - name: Bahasa
+      items:
+        - JavaScript
+        - C++
+        - Python
+        - HTML
+        - CSS
+    - name: Framework
+      items:
+        - Next.js
+        - React
+        - Laravel
+        - Django
+        - Inertia React
+        - Tailwind CSS
+        - Alpine.js
+        - Blade
+    - name: Basis data
+      items:
+        - MySQL
+    - name: Alat
+      items:
+        - Vite
+        - Vercel
 about:
   head: Cara saya bekerja
   paragraphs:
@@ -62,6 +90,8 @@ experience:
   line: Riset, mengajar, dan satu magang front-end.
   educationHead: Pendidikan
   credentialsHead: Kursus dan penghargaan
+  organizationsHead: Organisasi
+organizations: []
 contact:
   head: Mari bicara soal magang.
   body: >-

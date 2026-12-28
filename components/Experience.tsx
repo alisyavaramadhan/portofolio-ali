@@ -48,10 +48,20 @@ export default function Experience({
                     <p className="job__role">
                       {job.role}, {job.location}
                     </p>
+                    {job.description ? (
+                      <p className="job__description">{job.description}</p>
+                    ) : null}
                     {job.bullets.length > 0 ? (
                       <ul className="job__bullets">
                         {job.bullets.map((bullet) => (
                           <li key={bullet}>{bullet}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+                    {job.results.length > 0 ? (
+                      <ul className="job__bullets job__results">
+                        {job.results.map((result) => (
+                          <li key={result}>{result}</li>
                         ))}
                       </ul>
                     ) : null}
@@ -97,7 +107,24 @@ export default function Experience({
               <ul className="credentials__list">
                 {credentials.map((credential) => (
                   <li key={`${credential.title}-${credential.year}`}>
-                    <span>{credential.title}</span>
+                    <span className="credentials__main">
+                      {credential.url ? (
+                        <a
+                          href={credential.url}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {credential.title}
+                        </a>
+                      ) : (
+                        credential.title
+                      )}
+                      {credential.certificateNumber ? (
+                        <span className="credentials__number num">
+                          {credential.certificateNumber}
+                        </span>
+                      ) : null}
+                    </span>
                     <span className="credentials__meta num">
                       {credential.detail}, {credential.year}
                     </span>
@@ -105,6 +132,44 @@ export default function Experience({
                 ))}
               </ul>
             </div>
+
+            {site.organizations.length > 0 ? (
+              <div className="organizations">
+                <h3 className="side-head">
+                  {site.experience.organizationsHead ?? "Organisasi"}
+                </h3>
+                <ul className="organizations__list">
+                  {site.organizations.map((organization) => (
+                    <li
+                      className="organizations__item"
+                      key={`${organization.name}-${organization.period}`}
+                    >
+                      <p className="organizations__name">
+                        {organization.url ? (
+                          <a
+                            href={organization.url}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            {organization.name}
+                          </a>
+                        ) : (
+                          organization.name
+                        )}
+                      </p>
+                      <p className="organizations__meta">
+                        {organization.role}, {organization.period}
+                      </p>
+                      {organization.description ? (
+                        <p className="organizations__description">
+                          {organization.description}
+                        </p>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
           </div>
         </div>
       </div>

@@ -2,6 +2,11 @@
 title: Amanah Law
 summary: Halaman publik firma hukum dengan panel admin untuk profil tim, riwayat pendidikan, dan layanan.
 cover: /uploads/work/amanah-law.png
+frame:
+  kicker: PROJECT 04 / 08
+  meta: LARAVEL 12 / BLADE / TAILWIND CSS / VITE
+  title: Amanah Law
+  label: SITE SCREENSHOT
 sample: false
 flagship: false
 year: "2026"
@@ -16,12 +21,15 @@ result: Halaman publik firma hukum dan CRUD terautentikasi untuk pengguna, anggo
 facts:
   - label: Model domain
     value: "4"
+    visible: false
   - label: Migrasi
     value: "6"
+    visible: false
   - label: Sumber daya CRUD
     value: "3"
   - label: Batas gambar
     value: 2 MB
+    visible: false
 repo: https://github.com/alisyavaramadhan/amanahlaw
 scene: heatmap
 sceneCaption: Kisi titik abstrak, digambar langsung di browser.

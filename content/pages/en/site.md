@@ -38,6 +38,34 @@ capabilities:
     - name: Teaching and teamwork
       body: Group projects, lab mentoring, technical explanations.
       evidence: Camel LAB, Excellent Quantum
+skills:
+  head: Skills
+  line: Grouped by kind.
+  groups:
+    - name: Languages
+      items:
+        - JavaScript
+        - C++
+        - Python
+        - HTML
+        - CSS
+    - name: Frameworks
+      items:
+        - Next.js
+        - React
+        - Laravel
+        - Django
+        - Inertia React
+        - Tailwind CSS
+        - Alpine.js
+        - Blade
+    - name: Databases
+      items:
+        - MySQL
+    - name: Tools
+      items:
+        - Vite
+        - Vercel
 about:
   head: How I work
   paragraphs:
@@ -62,6 +90,8 @@ experience:
   line: Research, teaching, and one front-end internship.
   educationHead: Education
   credentialsHead: Courses and honors
+  organizationsHead: Organizations
+organizations: []
 contact:
   head: Let us talk internships.
   body: >-
