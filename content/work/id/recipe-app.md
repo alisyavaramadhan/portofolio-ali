@@ -8,21 +8,38 @@ frame:
   label: DESIGN SCREENS
 sample: false
 flagship: false
-year: "2024"
+year: '2024'
+projectType: course
 role: Proyek kelompok, UI/UX
+teamSize: ''
 timeline: Awal semester
 stack:
   - UI/UX
 result: Empat layar ponsel untuk melihat, menyaring, menambah, dan membaca resep.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Jenis
     value: Konsep UI/UX
+    visible: true
+    order: null
   - label: Layar
-    value: "4"
+    value: '4'
+    visible: true
+    order: null
   - label: Format
     value: Proyek kelompok
+    visible: true
+    order: null
   - label: Bidang
     value: Resep masakan
+    visible: true
+    order: null
+gallery: []
+video: ''
+repo: ''
+demo: ''
 scene: heatmap
 sceneCaption: Kisi titik abstrak, digambar langsung di browser.
 order: 6

@@ -8,21 +8,38 @@ frame:
   label: DESIGN SCREENS
 sample: false
 flagship: false
-year: "2024"
+year: '2024'
+projectType: course
 role: Group project, UI/UX
+teamSize: ''
 timeline: Early semester
 stack:
   - UI/UX
 result: Four mobile screens covering recipe discovery, filtering, adding, and reading a dish.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Type
     value: UI/UX concept
+    visible: true
+    order: null
   - label: Screens
-    value: "4"
+    value: '4'
+    visible: true
+    order: null
   - label: Format
     value: Group project
+    visible: true
+    order: null
   - label: Domain
     value: Cooking recipes
+    visible: true
+    order: null
+gallery: []
+video: ''
+repo: ''
+demo: ''
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.
 order: 6
