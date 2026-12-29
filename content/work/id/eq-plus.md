@@ -9,9 +9,10 @@ frame:
   label: APP SCREENSHOT
 sample: false
 flagship: false
-year: "2024"
+year: '2024'
 projectType: school
 role: Proyek akhir, full-stack
+teamSize: ''
 timeline: Proyek akhir SMK
 stack:
   - Laravel
@@ -19,19 +20,30 @@ stack:
   - Tailwind CSS
   - MySQL
 result: Admin bimbingan belajar berbasis peran untuk cabang, kelas, materi, dan calon anggota.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Model domain
-    value: "12"
+    value: '12'
     visible: false
+    order: null
   - label: Halaman Inertia
-    value: "30"
+    value: '30'
     visible: false
+    order: null
   - label: Controller
-    value: "14"
+    value: '14'
     visible: false
+    order: null
   - label: Tingkat akses
-    value: "4"
+    value: '4'
+    visible: true
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/EQplus
+demo: ''
 scene: waveform
 sceneCaption: Waveform abstrak empat lajur, satu untuk tiap tingkat akses.
 order: 2
