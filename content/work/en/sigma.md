@@ -5,12 +5,15 @@ cover: /uploads/work/sigma.svg
 frame:
   meta: DJANGO / PYTHON / HTML / CSS / JS
   title: Sigma
-  label: APP SCREENSHOT
+  label: SITE SCREENSHOT
+  kicker: PROJECT 08 / 08
 sample: false
 flagship: false
-year: "2025"
+year: '2025'
+projectType: course
 role: Full-stack developer
-timeline: "2025"
+teamSize: ''
+timeline: '2025'
 stack:
   - Django
   - Python
@@ -18,15 +21,30 @@ stack:
   - CSS
   - JavaScript
 result: A Django social feed with posts, chat, and friend lists.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Back end
     value: Django
+    visible: true
+    order: null
   - label: Language
     value: Python
+    visible: true
+    order: null
   - label: Front end
     value: HTML, CSS, JS
+    visible: true
+    order: null
   - label: Public demo
     value: Not linked
+    visible: true
+    order: null
+gallery: []
+video: ''
+repo: ''
+demo: ''
 scene: grid
 sceneCaption: Abstract grid of rows, drawn live in the browser.
 order: 7

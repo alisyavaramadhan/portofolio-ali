@@ -6,11 +6,14 @@ frame:
   meta: DJANGO / PYTHON / HTML / CSS / JS
   title: Sigma
   label: APP SCREENSHOT
+  kicker: PROJECT 08 / 08
 sample: false
 flagship: false
-year: "2025"
+year: '2025'
+projectType: course
 role: Pengembang full-stack
-timeline: "2025"
+teamSize: ''
+timeline: '2025'
 stack:
   - Django
   - Python
@@ -18,15 +21,30 @@ stack:
   - CSS
   - JavaScript
 result: Feed sosial Django dengan postingan, chat, dan daftar teman.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Back end
     value: Django
+    visible: true
+    order: null
   - label: Bahasa
     value: Python
+    visible: true
+    order: null
   - label: Front end
     value: HTML, CSS, JS
+    visible: true
+    order: null
   - label: Demo publik
     value: Belum ditautkan
+    visible: true
+    order: null
+gallery: []
+video: ''
+repo: ''
+demo: ''
 scene: grid
 sceneCaption: Grid baris abstrak, digambar langsung di browser.
 order: 7
