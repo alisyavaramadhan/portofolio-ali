@@ -387,7 +387,7 @@ h3 {
 }
 
 .capabilities {
-  padding-top: var(--section-gap);
+  padding-block: var(--section-gap) var(--space-3xl);
 }
 
 .about {
@@ -1735,7 +1735,7 @@ h3 {
   }
 
   .capabilities {
-    padding-top: var(--section-gap-s);
+    padding-block: var(--section-gap-s) var(--space-2xl);
   }
 
   .work-row {
