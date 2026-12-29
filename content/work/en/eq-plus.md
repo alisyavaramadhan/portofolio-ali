@@ -6,12 +6,13 @@ frame:
   kicker: PROJECT 03 / 08
   meta: LARAVEL / INERTIA REACT / TAILWIND CSS
   title: EQ+
-  label: APP SCREENSHOT
+  label: SITE SCREENSHOT
 sample: false
 flagship: false
-year: "2024"
+year: '2024'
 projectType: school
 role: Final project, full-stack
+teamSize: ''
 timeline: SMK final project
 stack:
   - Laravel
@@ -19,19 +20,30 @@ stack:
   - Tailwind CSS
   - MySQL
 result: Role-based tutoring admin for branches, classes, materials, and prospective members.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Domain models
-    value: "12"
+    value: '12'
     visible: false
+    order: null
   - label: Inertia pages
-    value: "30"
+    value: '30'
     visible: false
+    order: null
   - label: Controllers
-    value: "14"
+    value: '14'
     visible: false
+    order: null
   - label: Access levels
-    value: "4"
+    value: '4'
+    visible: true
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/EQplus
+demo: ''
 scene: waveform
 sceneCaption: Abstract waveform in four lanes, one per access level.
 order: 2
