@@ -235,7 +235,7 @@ collections:
         i18n: true
       - name: order
         label: Urutan dalam tahun yang sama
-        hint: Proyek diurutkan secara kronologis dari tahun terlama ke terbaru. Untuk proyek dengan tahun yang sama, angka kecil tampil lebih dulu.
+        hint: Nomor proyek mengikuti urutan kronologis dari tahun terlama ke terbaru. Untuk tahun yang sama, angka kecil menandai proyek yang lebih awal. Di halaman /work, proyek selain unggulan ditampilkan dari yang terbaru ke terlama.
         widget: number
         value_type: int
         i18n: duplicate

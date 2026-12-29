@@ -60,7 +60,7 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 
 ## Visual 3D
 
-- Beranda memakai satu canvas WebGL fixed di belakang konten. Polanya berganti tiap chapter saat scroll: wave, drift, lattice, orbit, helix, bloom.
+- Beranda dan halaman `/en/work` serta `/id/work` memakai satu canvas WebGL fixed di belakang konten. Di beranda polanya berganti tiap chapter saat scroll: wave, drift, lattice, orbit, helix, bloom; di halaman `/work` partikel logo tetap tampil di belakang daftar proyek.
 - Halaman studi kasus memakai gambar sampul (field **Gambar screenshot**) yang sama dengan kartu beranda sebagai hero. Bila gambar kartu kosong, hero memakai canvas WebGL dengan pola `heatmap`, `waveform`, atau `grid` sesuai field **Visual 3D** di CMS. Pola ini abstrak dan bukan visualisasi data proyek.
 - `prefers-reduced-motion`, `navigator.connection.saveData`, dan perangkat tanpa WebGL mendapat bidikan statis.
 
@@ -68,7 +68,7 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 
 Delapan proyek di situs adalah proyek nyata: Excellent Quantum, Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
 
-Proyek diurutkan secara kronologis dari tahun terlama ke terbaru; untuk tahun yang sama, **Urutan** kecil tampil lebih dulu. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan. Halaman `/en/work` dan `/id/work` menampilkan semua proyek dengan kartu yang sama.
+Nomor proyek dihitung kronologis dari tahun terlama ke terbaru; untuk tahun yang sama, **Urutan** kecil tampil lebih dulu. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan. Halaman `/en/work` dan `/id/work` menampilkan proyek unggulan lebih dulu, lalu proyek lain dari yang terbaru ke terlama, sementara nomor di bingkai tetap mengikuti urutan kronologis.
 
 Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai screenshot bersih yang sama di `public/uploads/work/` dengan rasio 3:2. Bingkai screenshot (nomor proyek, teknologi, judul, dan label jenis screenshot) dirender oleh komponen `ProjectFrame` dari data proyek, bukan menempel di file gambar. Nomor di kiri atas (misalnya `PROJECT 01 / 08`) dihitung otomatis dari urutan kronologis dan jumlah proyek; teknologi, judul, dan label jenis screenshot diatur lewat field **Bingkai screenshot** di CMS. Screenshot bersihnya:
 
@@ -77,7 +77,7 @@ Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai scre
 
 Ganti screenshot bersih dengan tangkapan layar asli terbaru saat tersedia. Foto lain atau demo yang belum ditautkan bisa ditambahkan lewat field **URL repository** dan **URL demo** di CMS.
 
-3D field di latar beranda menampilkan awan partikel berbentuk logo institusi pendidikan dan tempat kerja dari konten (`/uploads/logos/`). Logo berganti tiap 10 detik dan saat berpindah section. Transisi 1 detik membentuk pusaran bola partikel 3D yang berputar ke segala arah, melambat di tengah, lalu menyusun logo berikutnya; saat tampil, logo tidak diam dan bergerak halus di tempat. Warna partikel tetap memakai palet Midnight.
+3D field di latar beranda dan halaman `/work` menampilkan awan partikel berbentuk logo institusi pendidikan dan tempat kerja dari konten (`/uploads/logos/`). Logo berganti tiap 10 detik dan saat berpindah section. Transisi 1 detik membentuk pusaran bola partikel 3D yang berputar ke segala arah, melambat di tengah, lalu menyusun logo berikutnya; saat tampil, logo tidak diam dan bergerak halus di tempat. Warna partikel tetap memakai palet Midnight.
 
 Logo perusahaan untuk bagian pengalaman ada di `public/uploads/logos/` (`camel-lab.png` dan `mcflyon.png`), masing-masing kanvas persegi 512 px dengan latar transparan. Logo institusi pendidikan (`unesa.png` dan `smkn-2-surabaya.png`) memakai format yang sama. Semua logo tampil di atas pelat terang agar warna aslinya tetap terbaca di tema Midnight.
 

@@ -11,6 +11,7 @@ export default function WorkIndex({
   heading,
   headingLevel = "h2",
   allHref,
+  restOrder = "oldest-first",
 }: {
   locale: Locale;
   site: Site;
@@ -19,11 +20,20 @@ export default function WorkIndex({
   heading?: string;
   headingLevel?: "h1" | "h2";
   allHref?: string;
+  restOrder?: "oldest-first" | "newest-first";
 }) {
   const t = ui[locale];
   const flagship = work.find((item) => item.flagship) ?? work[0];
   const flagshipIndex = work.findIndex((item) => item.slug === flagship.slug);
-  const rest = work.filter((item) => item.slug !== flagship.slug);
+  const restWithIndex = work
+    .map((item, index) => ({ item, index }))
+    .filter(({ item }) => item.slug !== flagship.slug);
+  const rest =
+    restOrder === "newest-first"
+      ? restWithIndex
+          .sort((a, b) => b.index - a.index)
+          .map(({ item }) => item)
+      : restWithIndex.map(({ item }) => item);
   const shownRest =
     typeof limit === "number" ? rest.slice(0, Math.max(0, limit - 1)) : rest;
   const leadFact = flagship.facts[0];

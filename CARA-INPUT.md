@@ -60,7 +60,7 @@ Setiap proyek punya:
 - **URL repository dan URL demo**: opsional, boleh dikosongkan. Tombol hanya muncul bila field-nya terisi.
 - **Visual 3D**: pilih pola abstrak heatmap, waveform, atau grid sebagai visual cadangan di hero studi kasus saat gambar kartu kosong. Polanya bukan data proyek.
 - **Caption visual**: satu kalimat di bawah visual 3D cadangan. Sebut polanya abstrak.
-- **Urutan dalam tahun yang sama**: proyek diurutkan otomatis secara kronologis dari tahun terlama ke terbaru. Untuk proyek dengan tahun yang sama, angka kecil tampil lebih dulu.
+- **Urutan dalam tahun yang sama**: nomor proyek mengikuti urutan kronologis dari tahun terlama ke terbaru. Untuk proyek dengan tahun yang sama, angka **Urutan** kecil menandai proyek yang lebih awal. Di halaman `/work`, proyek selain unggulan ditampilkan dari yang terbaru ke terlama.
 - **Isi studi kasus**: paragraf lengkap dengan heading, daftar, dan penekanan. Format Markdown.
 
 ### Pengalaman
@@ -95,7 +95,7 @@ Untuk mengubah proyek:
 2. Perbarui judul, ringkasan, peran, durasi, stack, hasil utama, dan isi studi kasus di bahasa English dan Indonesia.
 3. Perbarui **Fakta singkat** dengan angka atau keterangan yang bisa diverifikasi. Minimal satu baris. Fakta pertama dan kedua tampil di kartu proyek unggulan.
 4. Isi **URL repository** dan **URL demo** bila ada. Kosongkan bila belum ada.
-5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama menurut urutan kronologis yang tampil besar. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan (tahun terlama lebih dulu, lalu **Urutan dalam tahun yang sama**).
+5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama menurut urutan kronologis yang tampil besar. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan (tahun terlama lebih dulu, lalu **Urutan dalam tahun yang sama**). Halaman `/work` menampilkan proyek unggulan lebih dulu, lalu proyek lain dari yang terbaru ke terlama.
 6. Ganti **Gambar screenshot** dengan tangkapan layar bersih proyek (tanpa bingkai, rasio 3:2, lebar minimal 1200 px), lalu sesuaikan teks **Bingkai screenshot** bila perlu. Nomor proyek di bingkai dihitung otomatis.
 7. Sesuaikan **Caption visual** dengan pola 3D cadangan yang dipilih.
 

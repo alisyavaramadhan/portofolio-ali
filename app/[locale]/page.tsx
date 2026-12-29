@@ -15,6 +15,7 @@ import {
   getWork,
 } from "@/lib/content";
 import { isLocale, locales, type Locale } from "@/lib/i18n";
+import { sceneLogos } from "@/lib/scene-logos";
 import { pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -45,19 +46,7 @@ export default async function HomePage({ params }: Props) {
   const work = getWork(locale);
   const jobs = getExperience(locale);
   const credentials = getCredentials(locale);
-  // Hero sequence: UNESA, Camel LAB, SMK Negeri 2 Surabaya, then Mcflyon.
-  // Extra logos added via the CMS append after these and are deduped.
-  const logoCandidates = [
-    site.education[0]?.logo,
-    jobs[0]?.logo,
-    site.education[1]?.logo,
-    jobs[1]?.logo,
-    ...site.education.map((entry) => entry.logo),
-    ...jobs.map((job) => job.logo),
-  ];
-  const logos = [
-    ...new Set(logoCandidates.filter((logo): logo is string => Boolean(logo))),
-  ];
+  const logos = sceneLogos(site, jobs);
 
   return (
     <>
