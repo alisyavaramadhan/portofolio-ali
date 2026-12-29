@@ -7,7 +7,7 @@ export const factSchema = z.object({
   label: z.string(),
   value: z.string(),
   visible: z.boolean().default(true),
-  order: z.number().optional(),
+  order: z.number().nullish(),
 });
 
 export const galleryItemSchema = z.object({
