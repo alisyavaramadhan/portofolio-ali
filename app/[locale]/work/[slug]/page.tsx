@@ -75,8 +75,6 @@ export default async function WorkPage({ params }: Props) {
   const site = getSite(locale);
   const t = ui[locale];
   const index = works.findIndex((item) => item.slug === slug);
-  const next = works[(index + 1) % works.length];
-  const hasNext = next.slug !== work.slug;
   const blocks = splitBlocks(work.body);
   const details: { label: string; value: string | undefined }[] = [
     { label: t.problem, value: work.problem },
@@ -294,14 +292,6 @@ export default async function WorkPage({ params }: Props) {
                   <Link className="text-link" href={`/${locale}/work`}>
                     {t.backToWork}
                   </Link>
-                  {hasNext ? (
-                    <Link
-                      className="text-link"
-                      href={`/${locale}/work/${next.slug}`}
-                    >
-                      {t.nextCase}: {next.title}
-                    </Link>
-                  ) : null}
                 </nav>
               </div>
             </div>
