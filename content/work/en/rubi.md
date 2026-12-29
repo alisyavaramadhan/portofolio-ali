@@ -6,12 +6,13 @@ frame:
   kicker: PROJECT 02 / 08
   meta: LARAVEL 12 / BLADE / TAILWIND CSS
   title: Rubi
-  label: APP SCREENSHOT
+  label: SITE SCREENSHOT
 sample: false
 flagship: false
-year: "2025"
+year: '2025'
 projectType: course
 role: Group project, full-stack
+teamSize: ''
 timeline: Semester 3
 stack:
   - Laravel 12
@@ -19,19 +20,30 @@ stack:
   - Tailwind CSS
   - Alpine.js
 result: Forum platform with role-based moderation, polls, and events.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Domain models
-    value: "18"
+    value: '18'
     visible: false
+    order: null
   - label: Migrations
-    value: "29"
+    value: '29'
     visible: false
+    order: null
   - label: Blade views
-    value: "58"
+    value: '58'
     visible: false
+    order: null
   - label: Roles
-    value: "3"
+    value: '3'
+    visible: true
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/rubi
+demo: ''
 scene: grid
 sceneCaption: Abstract row grid, drawn live in the browser.
 order: 1

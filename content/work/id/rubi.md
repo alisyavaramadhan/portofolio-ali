@@ -9,9 +9,10 @@ frame:
   label: APP SCREENSHOT
 sample: false
 flagship: false
-year: "2025"
+year: '2025'
 projectType: course
 role: Proyek kelompok, full-stack
+teamSize: ''
 timeline: Semester 3
 stack:
   - Laravel 12
@@ -19,19 +20,30 @@ stack:
   - Tailwind CSS
   - Alpine.js
 result: Platform forum dengan moderasi berbasis peran, polling, dan acara.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Model domain
-    value: "18"
+    value: '18'
     visible: false
+    order: null
   - label: Migrasi
-    value: "29"
+    value: '29'
     visible: false
+    order: null
   - label: Tampilan Blade
-    value: "58"
+    value: '58'
     visible: false
+    order: null
   - label: Peran
-    value: "3"
+    value: '3'
+    visible: true
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/rubi
+demo: ''
 scene: grid
 sceneCaption: Grid baris abstrak, digambar langsung di browser.
 order: 1
