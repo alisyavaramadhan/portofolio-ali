@@ -9,26 +9,40 @@ frame:
   label: SITE SCREENSHOT
 sample: false
 flagship: true
-year: "2026"
+year: '2026'
+projectType: client
 role: Full-stack developer
-timeline: "2026"
+teamSize: ''
+timeline: '2026'
 stack:
   - Next.js 14
   - React
   - Tailwind CSS
   - Vercel
 result: Five-page site with a brochure carousel, API-backed gallery and article views, map, FAQ, and prefilled WhatsApp registration.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Study programs
-    value: "5"
+    value: '5'
+    visible: true
+    order: null
   - label: Pages
-    value: "5"
+    value: '5'
+    visible: true
+    order: null
   - label: Brochure slides
-    value: "3"
+    value: '3'
     visible: false
+    order: null
   - label: FAQ entries
-    value: "4"
+    value: '4'
     visible: false
+    order: null
+gallery: []
+video: ''
+repo: ''
 demo: https://excellent-quantum.vercel.app/
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.
