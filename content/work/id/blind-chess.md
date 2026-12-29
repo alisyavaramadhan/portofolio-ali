@@ -3,7 +3,6 @@ title: Blind Chess
 summary: Gim catur konsol yang dimainkan dengan notasi aljabar, papannya tersembunyi sampai akhir.
 cover: /uploads/work/blind-chess.svg
 frame:
-  kicker: PROJECT 05 / 08
   meta: C++ / CONSOLE APP
   title: Blind Chess
   label: TERMINAL SESSION

@@ -3,7 +3,6 @@ title: Rubi
 summary: Forum komunitas dengan thread, vote, moderasi, polling, dan acara.
 cover: /uploads/work/rubi.png
 frame:
-  kicker: PROJECT 02 / 08
   meta: LARAVEL 12 / BLADE / TAILWIND CSS
   title: Rubi
   label: APP SCREENSHOT

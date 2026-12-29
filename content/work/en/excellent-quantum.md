@@ -3,7 +3,6 @@ title: Excellent Quantum
 summary: A tutoring institution site with five pages, program brochures, gallery and article feeds, and WhatsApp registration.
 cover: /uploads/work/excellent-quantum.png
 frame:
-  kicker: PROJECT 01 / 08
   meta: NEXT.JS 14 / REACT / TAILWIND CSS
   title: Excellent Quantum
   label: SITE SCREENSHOT

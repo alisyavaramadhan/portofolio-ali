@@ -3,7 +3,6 @@ title: City Management Simulator
 summary: Gim strategi konsol tentang menjaga kota tetap berjalan selama sepuluh hari.
 cover: /uploads/work/city-management-simulator.svg
 frame:
-  kicker: PROJECT 06 / 08
   meta: C++ / CONSOLE APP
   title: City Management Simulator
   label: TERMINAL SESSION

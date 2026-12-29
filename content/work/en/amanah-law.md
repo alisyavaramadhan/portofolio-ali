@@ -3,7 +3,6 @@ title: Amanah Law
 summary: A law firm homepage with an admin panel for team profiles, education history, and services.
 cover: /uploads/work/amanah-law.png
 frame:
-  kicker: PROJECT 04 / 08
   meta: LARAVEL 12 / BLADE / TAILWIND CSS / VITE
   title: Amanah Law
   label: SITE SCREENSHOT

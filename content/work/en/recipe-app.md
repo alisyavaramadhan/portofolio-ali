@@ -3,7 +3,6 @@ title: Recipe App
 summary: A team UI/UX concept for a cooking recipe app, shown in four mobile screens.
 cover: /uploads/work/recipe-app.png
 frame:
-  kicker: PROJECT 07 / 08
   meta: UI/UX CONCEPT / TEAM PROJECT
   title: Recipe App
   label: DESIGN SCREENS

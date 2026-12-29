@@ -3,13 +3,12 @@ title: EQ+
 summary: Tutoring management with branch roles, classes, and study materials.
 cover: /uploads/work/eq-plus.svg
 frame:
-  kicker: PROJECT 03 / 08
   meta: LARAVEL / INERTIA REACT / TAILWIND CSS
   title: EQ+
   label: SITE SCREENSHOT
 sample: false
 flagship: false
-year: '2024'
+year: '2023'
 projectType: school
 role: Final project, full-stack
 teamSize: ''

@@ -53,7 +53,7 @@ export default function ProjectFrame({
   const classes = ["project-frame", className].filter(Boolean).join(" ");
   const chrome = details
     ? {
-        kicker: details.frame?.kicker?.trim() || projectNumber(details),
+        kicker: projectNumber(details),
         meta:
           details.frame?.meta?.trim() ||
           details.stack.join(" / ").toUpperCase(),

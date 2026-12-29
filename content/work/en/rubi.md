@@ -3,7 +3,6 @@ title: Rubi
 summary: A community forum with threads, voting, moderation, polls, and events.
 cover: /uploads/work/rubi.png
 frame:
-  kicker: PROJECT 02 / 08
   meta: LARAVEL 12 / BLADE / TAILWIND CSS
   title: Rubi
   label: SITE SCREENSHOT

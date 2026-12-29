@@ -55,12 +55,12 @@ Setiap proyek punya:
 
 - **Judul, ringkasan satu kalimat, tahun, peran, durasi, tech stack, hasil utama.** Tampil di kartu beranda, halaman `/work`, dan di kepala halaman studi kasus.
 - **Gambar screenshot**: gambar landscape untuk kartu beranda, halaman `/work`, dan hero halaman studi kasus. Unggah screenshot bersih tanpa bingkai, rasio 3:2, lebar minimal 1200 px. Bingkai proyek dibuat otomatis oleh situs. Proyek unggulan tampil lebar penuh, proyek lain tampil sebagai thumbnail. Kalau dikosongkan, kartu tampil tanpa gambar dan hero studi kasus memakai visual 3D abstrak.
-- **Bingkai screenshot**: teks yang tampil di bingkai screenshot: kiri atas (nomor proyek), kanan atas (teknologi), kiri bawah (judul), dan kanan bawah (label jenis screenshot). Semua opsional; kosongkan untuk memakai nilai otomatis dari data proyek atau menyembunyikan label.
+- **Bingkai screenshot**: teks yang tampil di bingkai screenshot: kanan atas (teknologi), kiri bawah (judul), dan kanan bawah (label jenis screenshot). Ketiganya opsional; kosongkan untuk memakai nilai otomatis dari data proyek atau menyembunyikan label. Nomor proyek di kiri atas (misalnya `PROJECT 01 / 08`) dibuat otomatis dari urutan kronologis dan jumlah proyek, jadi tidak perlu diisi manual.
 - **Fakta singkat**: daftar fakta (nama dan isi) yang tampil di bagian Sekilas pada halaman studi kasus. Fakta pertama dan kedua juga tampil di kartu proyek unggulan. Isi dengan fakta yang bisa diverifikasi, misalnya jumlah model, migrasi, atau baris kode. Jangan mengarang metrik atau persentase.
 - **URL repository dan URL demo**: opsional, boleh dikosongkan. Tombol hanya muncul bila field-nya terisi.
 - **Visual 3D**: pilih pola abstrak heatmap, waveform, atau grid sebagai visual cadangan di hero studi kasus saat gambar kartu kosong. Polanya bukan data proyek.
 - **Caption visual**: satu kalimat di bawah visual 3D cadangan. Sebut polanya abstrak.
-- **Urutan**: angka kecil tampil lebih dulu.
+- **Urutan dalam tahun yang sama**: proyek diurutkan otomatis secara kronologis dari tahun terlama ke terbaru. Untuk proyek dengan tahun yang sama, angka kecil tampil lebih dulu.
 - **Isi studi kasus**: paragraf lengkap dengan heading, daftar, dan penekanan. Format Markdown.
 
 ### Pengalaman
@@ -95,8 +95,8 @@ Untuk mengubah proyek:
 2. Perbarui judul, ringkasan, peran, durasi, stack, hasil utama, dan isi studi kasus di bahasa English dan Indonesia.
 3. Perbarui **Fakta singkat** dengan angka atau keterangan yang bisa diverifikasi. Minimal satu baris. Fakta pertama dan kedua tampil di kartu proyek unggulan.
 4. Isi **URL repository** dan **URL demo** bila ada. Kosongkan bila belum ada.
-5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama yang tampil besar. Tiga proyek teratas menurut **Urutan** yang tampil di beranda, termasuk proyek unggulan.
-6. Ganti **Gambar screenshot** dengan tangkapan layar bersih proyek (tanpa bingkai, rasio 3:2, lebar minimal 1200 px), lalu sesuaikan teks **Bingkai screenshot** bila perlu.
+5. Biarkan **Proyek unggulan** menyala di satu proyek saja. Kalau tidak ada yang menyala, proyek pertama menurut urutan kronologis yang tampil besar. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan (tahun terlama lebih dulu, lalu **Urutan dalam tahun yang sama**).
+6. Ganti **Gambar screenshot** dengan tangkapan layar bersih proyek (tanpa bingkai, rasio 3:2, lebar minimal 1200 px), lalu sesuaikan teks **Bingkai screenshot** bila perlu. Nomor proyek di bingkai dihitung otomatis.
 7. Sesuaikan **Caption visual** dengan pola 3D cadangan yang dipilih.
 
 Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titik tiga di editor. Untuk proyek sementara, nyalakan **Proyek contoh** agar label Contoh muncul.
@@ -107,7 +107,7 @@ Untuk menambah proyek baru, klik **New Proyek**. Untuk menghapus, buka menu titi
 
 ## 5. Gambar dan file
 
-Gambar screenshot proyek diisi lewat field **Gambar screenshot** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai screenshot bersih tanpa bingkai dengan lebar minimal 1200 px. Bingkai di sekeliling screenshot dirender otomatis oleh situs dari field **Bingkai screenshot**, jadi tidak perlu lagi menempelkan border atau teks proyek ke file gambar. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
+Gambar screenshot proyek diisi lewat field **Gambar screenshot** di koleksi Proyek. Saat mengunggah dari CMS, file masuk ke `public/uploads/` dan rujukannya ditulis otomatis sebagai `/uploads/nama-file`. Pakai screenshot bersih tanpa bingkai dengan lebar minimal 1200 px. Bingkai di sekeliling screenshot dirender otomatis oleh situs dari data proyek dan field **Bingkai screenshot**, jadi tidak perlu lagi menempelkan border atau teks proyek ke file gambar. Nomor proyek di bingkai mengikuti jumlah proyek dan urutan kronologis secara otomatis. Proyek unggulan dan proyek lain sama-sama tampil utuh 3:2, hanya berbeda ukuran.
 
 Gambar screenshot yang sama tampil di kartu beranda, halaman `/work`, dan hero halaman studi kasus. Bila gambar screenshot kosong, hero studi kasus memakai visual 3D abstrak yang digambar browser (field **Visual 3D**). Delapan screenshot bersih saat ini ada di `public/uploads/work/`: Excellent Quantum, Rubi, Amanah Law, dan Recipe App memakai PNG; EQ+, Blind Chess, City Management Simulator, dan Sigma memakai SVG. Semua sudah tanpa bingkai. Ganti dengan tangkapan layar proyek asli terbaru saat sudah siap.
 

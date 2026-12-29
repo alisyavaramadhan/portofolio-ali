@@ -3,7 +3,6 @@ title: City Management Simulator
 summary: A console strategy game about keeping a city running for ten days.
 cover: /uploads/work/city-management-simulator.svg
 frame:
-  kicker: PROJECT 06 / 08
   meta: C++ / CONSOLE APP
   title: City Management Simulator
   label: TERMINAL SESSION

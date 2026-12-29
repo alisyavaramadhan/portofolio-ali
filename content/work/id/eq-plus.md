@@ -3,13 +3,12 @@ title: EQ+
 summary: Manajemen bimbingan belajar dengan peran cabang, kelas, dan materi.
 cover: /uploads/work/eq-plus.svg
 frame:
-  kicker: PROJECT 03 / 08
   meta: LARAVEL / INERTIA REACT / TAILWIND CSS
   title: EQ+
   label: APP SCREENSHOT
 sample: false
 flagship: false
-year: '2024'
+year: '2023'
 projectType: school
 role: Proyek akhir, full-stack
 teamSize: ''

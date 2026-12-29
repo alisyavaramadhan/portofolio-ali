@@ -68,9 +68,9 @@ Untuk CMS online, `repo` di `public/admin/config.yml` sudah mengarah ke `alisyav
 
 Delapan proyek di situs adalah proyek nyata: Excellent Quantum, Rubi, EQ+, Amanah Law, Blind Chess, City Management Simulator, Recipe App, dan Sigma. Semua bertanda `sample: false`, jadi label Sample/Contoh tidak muncul. Fakta singkat di setiap proyek diambil dari repo atau artefak yang bisa dicek, tanpa metrik karangan.
 
-Beranda menampilkan tiga proyek (satu proyek unggulan dan dua berikutnya menurut **Urutan**). Halaman `/en/work` dan `/id/work` menampilkan semua proyek dengan kartu yang sama.
+Proyek diurutkan secara kronologis dari tahun terlama ke terbaru; untuk tahun yang sama, **Urutan** kecil tampil lebih dulu. Beranda menampilkan proyek unggulan di kartu besar dan dua proyek pertama menurut urutan kronologis di luar proyek unggulan. Halaman `/en/work` dan `/id/work` menampilkan semua proyek dengan kartu yang sama.
 
-Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai screenshot bersih yang sama di `public/uploads/work/` dengan rasio 3:2. Bingkai screenshot (nomor proyek, teknologi, judul, dan label jenis screenshot) dirender oleh komponen `ProjectFrame` dari field **Bingkai screenshot** di CMS, bukan menempel di file gambar. Screenshot bersihnya:
+Sampul kartu beranda, halaman `/work`, dan hero halaman studi kasus memakai screenshot bersih yang sama di `public/uploads/work/` dengan rasio 3:2. Bingkai screenshot (nomor proyek, teknologi, judul, dan label jenis screenshot) dirender oleh komponen `ProjectFrame` dari data proyek, bukan menempel di file gambar. Nomor di kiri atas (misalnya `PROJECT 01 / 08`) dihitung otomatis dari urutan kronologis dan jumlah proyek; teknologi, judul, dan label jenis screenshot diatur lewat field **Bingkai screenshot** di CMS. Screenshot bersihnya:
 
 - `excellent-quantum.png`, `rubi.png`, `amanah-law.png`, `recipe-app.png`: tangkapan layar asli situs Excellent Quantum, Rubi, halaman publik Amanah Law, dan empat layar desain Recipe App.
 - `eq-plus.svg`, `blind-chess.svg`, `city-management-simulator.svg`, `sigma.svg`: tangkapan layar asli EQ+, Blind Chess, City Management Simulator, dan Sigma tanpa bingkai.

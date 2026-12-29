@@ -20,7 +20,6 @@ export const projectTypes = ["client", "course", "school", "personal"] as const;
 export const projectTypeSchema = z.enum(projectTypes);
 
 export const frameSchema = z.object({
-  kicker: z.string().optional(),
   meta: z.string().optional(),
   title: z.string().optional(),
   label: z.string().optional(),

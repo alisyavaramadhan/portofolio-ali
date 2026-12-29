@@ -34,6 +34,11 @@ export const getSite = cache((locale: Locale) => {
   return parsed.data;
 });
 
+function workYear(year: string) {
+  const match = year.match(/\d{4}/);
+  return match ? Number(match[0]) : 0;
+}
+
 export const getWork = cache((locale: Locale) => {
   const dir = path.join(contentRoot, "work", locale);
   const files = fs
@@ -64,7 +69,12 @@ export const getWork = cache((locale: Locale) => {
         slug: file.replace(/\.md$/, ""),
       };
     })
-    .sort((a, b) => a.order - b.order);
+    .sort(
+      (a, b) =>
+        workYear(a.year) - workYear(b.year) ||
+        a.order - b.order ||
+        a.slug.localeCompare(b.slug),
+    );
 });
 
 export const getWorkItem = cache((locale: Locale, slug: string) => {

@@ -3,7 +3,6 @@ title: Blind Chess
 summary: A console chess game entered in algebraic notation, with the board hidden until the end.
 cover: /uploads/work/blind-chess.svg
 frame:
-  kicker: PROJECT 05 / 08
   meta: C++ / CONSOLE APP
   title: Blind Chess
   label: TERMINAL SESSION

@@ -3,7 +3,6 @@ title: Amanah Law
 summary: Halaman publik firma hukum dengan panel admin untuk profil tim, riwayat pendidikan, dan layanan.
 cover: /uploads/work/amanah-law.png
 frame:
-  kicker: PROJECT 04 / 08
   meta: LARAVEL 12 / BLADE / TAILWIND CSS / VITE
   title: Amanah Law
   label: SITE SCREENSHOT
