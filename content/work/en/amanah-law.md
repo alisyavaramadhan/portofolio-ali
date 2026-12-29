@@ -9,8 +9,10 @@ frame:
   label: SITE SCREENSHOT
 sample: false
 flagship: false
-year: "2026"
+year: '2026'
+projectType: client
 role: Full-stack developer
+teamSize: ''
 timeline: April 2026
 stack:
   - Laravel 12
@@ -18,19 +20,30 @@ stack:
   - Tailwind CSS
   - Vite
 result: Law firm homepage and authenticated CRUD for users, team members, and services.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Domain models
-    value: "4"
+    value: '4'
     visible: false
+    order: null
   - label: Migrations
-    value: "6"
+    value: '6'
     visible: false
+    order: null
   - label: CRUD resources
-    value: "3"
+    value: '3'
+    visible: true
+    order: null
   - label: Image limit
     value: 2 MB
     visible: false
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/amanahlaw
+demo: ''
 scene: heatmap
 sceneCaption: Abstract dot lattice, drawn live in the browser.
 order: 3

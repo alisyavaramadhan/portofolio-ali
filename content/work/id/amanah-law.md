@@ -9,8 +9,10 @@ frame:
   label: SITE SCREENSHOT
 sample: false
 flagship: false
-year: "2026"
+year: '2026'
+projectType: client
 role: Pengembang full-stack
+teamSize: ''
 timeline: April 2026
 stack:
   - Laravel 12
@@ -18,19 +20,30 @@ stack:
   - Tailwind CSS
   - Vite
 result: Halaman publik firma hukum dan CRUD terautentikasi untuk pengguna, anggota tim, dan layanan.
+problem: ''
+contribution: ''
+solution: ''
 facts:
   - label: Model domain
-    value: "4"
+    value: '4'
     visible: false
+    order: null
   - label: Migrasi
-    value: "6"
+    value: '6'
     visible: false
+    order: null
   - label: Sumber daya CRUD
-    value: "3"
+    value: '3'
+    visible: true
+    order: null
   - label: Batas gambar
     value: 2 MB
     visible: false
+    order: null
+gallery: []
+video: ''
 repo: https://github.com/alisyavaramadhan/amanahlaw
+demo: ''
 scene: heatmap
 sceneCaption: Kisi titik abstrak, digambar langsung di browser.
 order: 3
