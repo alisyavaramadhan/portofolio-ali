@@ -452,11 +452,11 @@ collections:
                 i18n: true
               - name: items
                 label: Kemampuan
-                hint: Empat area.
+                hint: Tiga area.
                 widget: list
                 i18n: true
-                min: 4
-                max: 4
+                min: 3
+                max: 3
                 fields:
                   - name: name
                     label: Nama

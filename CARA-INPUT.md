@@ -79,7 +79,7 @@ Semua teks beranda ada di satu file, dibagi per bagian: Hero, Karya, Kemampuan, 
 - **Judul hero**: maksimal 7 kata.
 - **Kalimat di bawah judul hero**: maksimal 12 kata.
 - **Fakta singkat**: harus pas 3 baris.
-- **Kemampuan**: harus pas 4 area.
+- **Kemampuan**: harus pas 3 area.
 - **Tentang**: tulis 3 sampai 4 prinsip kerja; satu paragraf pendukung tampil di bawahnya. Jangan ulangi kalimat hero atau fakta singkat di sini.
 - **Tautan tombol hero**: gunakan `/en/...` untuk versi English dan `/id/...` untuk versi Indonesia. Jangan tukar. Tombol di hero hanya satu, yaitu unduhan CV.
 

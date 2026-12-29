@@ -24,7 +24,7 @@ work:
   note: Repositori ditautkan bila repositori publik tersedia.
 capabilities:
   head: Yang saya kerjakan
-  line: Empat area, delapan proyek.
+  line: Tiga area, delapan proyek.
   items:
     - name: Web full-stack
       body: Aplikasi Laravel, Inertia React, dan Django.
@@ -35,9 +35,6 @@ capabilities:
     - name: Antarmuka dan UX
       body: Tata letak Tailwind, layar React, konsep desain.
       evidence: EQ+, Recipe App
-    - name: Mengajar dan tim
-      body: Proyek kelompok, mentoring, penjelasan teknis.
-      evidence: Camel LAB, Excellent Quantum
 skills:
   head: Keahlian
   line: Dikelompokkan berdasarkan jenis.

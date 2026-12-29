@@ -117,7 +117,7 @@ export const siteSchema = z.object({
           evidence: z.string(),
         }),
       )
-      .length(4),
+      .length(3),
   }),
   skills: z
     .object({

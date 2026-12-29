@@ -24,7 +24,7 @@ work:
   note: Repositories are linked where a public repo exists.
 capabilities:
   head: What I work with
-  line: Four areas from eight projects.
+  line: Three areas from eight projects.
   items:
     - name: Full-stack web
       body: Laravel, Inertia React, and Django apps.
@@ -35,9 +35,6 @@ capabilities:
     - name: Interface and UX
       body: Tailwind layouts, React screens, design concepts.
       evidence: EQ+, Recipe App
-    - name: Teaching and teamwork
-      body: Group projects, lab mentoring, technical explanations.
-      evidence: Camel LAB, Excellent Quantum
 skills:
   head: Skills
   line: Grouped by kind.
